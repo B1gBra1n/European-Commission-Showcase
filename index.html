@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>The Path of Excellence — European Commission Desk</title>
+  <title>The Path of Excellence — European Commission Team</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,23 +16,22 @@
     :root {
       --bg-deep: #050C1F;
       --bg-mid: #0B1A3D;
-      --bg-card: rgba(10, 22, 52, 0.78);
-      --bg-card-hover: rgba(14, 30, 68, 0.88);
+      --bg-card: rgba(10, 22, 52, 0.80);
+      --bg-card-hover: rgba(14, 30, 68, 0.90);
       --gold: #D9B35F;
       --gold-bright: #F6DA8B;
-      --gold-dim: rgba(217, 179, 95, 0.25);
       --gold-border: rgba(217, 179, 95, 0.28);
       --alabaster: #F7F5F0;
       --text-muted: rgba(247, 245, 240, 0.68);
-      --text-soft: rgba(247, 245, 240, 0.86);
+      --text-soft: rgba(247, 245, 240, 0.88);
 
       /* Semantic Pillar Accents */
       --pillar-delivery: #E8C266;
-      --pillar-delivery-bg: rgba(232, 194, 102, 0.12);
+      --pillar-delivery-bg: rgba(232, 194, 102, 0.13);
       --pillar-strength: #3CD0A0;
-      --pillar-strength-bg: rgba(60, 208, 160, 0.12);
+      --pillar-strength-bg: rgba(60, 208, 160, 0.13);
       --pillar-push: #6CB2FF;
-      --pillar-push-bg: rgba(108, 178, 255, 0.12);
+      --pillar-push-bg: rgba(108, 178, 255, 0.13);
 
       /* Typography */
       --font-serif: 'Cormorant Garamond', Georgia, serif;
@@ -63,7 +62,7 @@
     }
 
     /* ==========================================================================
-       BACKGROUND LAYERS: AMBIENT CANVAS, PARALLAX & PANORAMIC SVG ROAD
+       BACKGROUND LAYERS: AMBIENT STARLIGHT CANVAS & 2D PANORAMIC SVG ROAD
        ========================================================================== */
     #ambientCanvas {
       position: fixed;
@@ -177,34 +176,11 @@
       inset: 0;
       z-index: 2;
       pointer-events: none;
-      background: radial-gradient(circle at 50% 50%, rgba(5, 12, 31, 0.12) 0%, rgba(5, 12, 31, 0.68) 100%);
+      background: radial-gradient(circle at 50% 50%, rgba(5, 12, 31, 0.14) 0%, rgba(5, 12, 31, 0.68) 100%);
     }
 
     /* ==========================================================================
-       DRAFT BANNER (SHARED MANAGER LINK)
-       ========================================================================== */
-    .draft-banner {
-      position: fixed;
-      top: 66px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 45;
-      display: none;
-      align-items: center;
-      gap: 12px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: rgba(12, 28, 66, 0.94);
-      border: 1px solid var(--gold-bright);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
-      font-size: 12px;
-      color: var(--gold-bright);
-    }
-
-    .draft-banner.show { display: inline-flex; }
-
-    /* ==========================================================================
-       TOP UTILITY BAR
+       TOP UTILITY BAR (CLEAN & MINIMAL)
        ========================================================================== */
     .top-bar {
       position: fixed;
@@ -215,7 +191,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 24px;
+      padding: 15px 26px;
       transition: opacity 0.4s ease, transform 0.4s ease;
     }
 
@@ -243,23 +219,24 @@
     .utility-controls {
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
       flex-wrap: wrap;
       justify-content: flex-end;
     }
 
     .util-btn {
+      position: relative;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      height: 33px;
-      padding: 0 12px;
+      height: 34px;
+      padding: 0 13px;
       border-radius: 999px;
-      background: rgba(10, 22, 52, 0.7);
+      background: rgba(10, 22, 52, 0.74);
       border: 1px solid var(--gold-border);
       color: var(--text-soft);
       font-family: var(--font-sans);
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 500;
       cursor: pointer;
       backdrop-filter: blur(12px);
@@ -279,47 +256,24 @@
       color: var(--gold-bright);
     }
 
-    .util-btn.push-active {
-      background: linear-gradient(135deg, rgba(60, 208, 160, 0.26), rgba(246, 218, 139, 0.18));
-      border-color: var(--pillar-strength);
-      color: var(--pillar-strength);
-      box-shadow: 0 0 18px rgba(60, 208, 160, 0.32);
-    }
-
     .util-btn.primary-util {
       background: linear-gradient(135deg, rgba(217, 179, 95, 0.24), rgba(217, 179, 95, 0.08));
       border-color: rgba(217, 179, 95, 0.55);
       color: var(--gold-bright);
     }
 
-    .lang-pill {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px;
-      height: 33px;
-      border-radius: 999px;
-      background: rgba(10, 22, 52, 0.72);
-      border: 1px solid var(--gold-border);
-      backdrop-filter: blur(12px);
+    .dirty-dot {
+      display: none;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #F59E0B;
+      box-shadow: 0 0 8px #F59E0B;
+      margin-left: 2px;
     }
 
-    .lang-opt {
-      padding: 0 9px;
-      height: 27px;
-      border-radius: 999px;
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .lang-opt.active {
-      background: rgba(217, 179, 95, 0.26);
-      color: var(--gold-bright);
+    .dirty-dot.show {
+      display: inline-block;
     }
 
     .clean-mode-exit {
@@ -337,16 +291,12 @@
       pointer-events: auto;
     }
 
-    body.clean-mode .clean-mode-exit:hover { opacity: 1; }
-
-    .autoplay-ring {
-      width: 15px;
-      height: 15px;
-      transform: rotate(-90deg);
+    body.clean-mode .clean-mode-exit:hover {
+      opacity: 1;
     }
 
     /* ==========================================================================
-       BIRD'S-EYE MAP OVERLAY TOOLTIP & HINT
+       BIRD'S-EYE MAP OVERLAY TOOLTIP & BANNER
        ========================================================================== */
     .map-mode-banner {
       position: fixed;
@@ -356,7 +306,7 @@
       z-index: 35;
       padding: 8px 18px;
       border-radius: 999px;
-      background: rgba(8, 18, 44, 0.9);
+      background: rgba(8, 18, 44, 0.92);
       border: 1px solid var(--gold-bright);
       color: var(--gold-bright);
       font-family: var(--font-mono);
@@ -376,10 +326,10 @@
     .map-tooltip {
       position: fixed;
       z-index: 40;
-      width: 260px;
+      width: 270px;
       padding: 14px 16px;
       border-radius: 16px;
-      background: rgba(7, 16, 40, 0.95);
+      background: rgba(7, 16, 40, 0.96);
       border: 1px solid var(--gold-bright);
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
       backdrop-filter: blur(16px);
@@ -405,7 +355,7 @@
 
     .map-tt-name {
       font-family: var(--font-serif);
-      font-size: 21px;
+      font-size: 22px;
       font-weight: 600;
       color: var(--alabaster);
       line-height: 1.1;
@@ -437,7 +387,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 62px 24px 76px;
+      padding: 64px 26px 78px;
       transition: opacity 0.4s ease, transform 0.4s ease;
     }
 
@@ -449,7 +399,7 @@
 
     .slide-wrapper {
       width: 100%;
-      max-width: 1240px;
+      max-width: 1220px;
       opacity: 1;
       transform: translateY(0) scale(1);
       filter: blur(0px);
@@ -474,7 +424,7 @@
     .stagger-item {
       opacity: 0;
       transform: translateY(16px);
-      animation: staggerReveal 0.62s var(--ease-out-expo) forwards;
+      animation: staggerReveal 0.6s var(--ease-out-expo) forwards;
     }
 
     .stagger-1 { animation-delay: 0.04s; }
@@ -492,19 +442,19 @@
        ========================================================================== */
     .prologue-card {
       text-align: center;
-      max-width: 890px;
+      max-width: 880px;
       margin: 0 auto;
-      padding: 36px 44px;
+      padding: 38px 46px;
       border-radius: 28px;
-      background: linear-gradient(180deg, rgba(10, 22, 52, 0.74) 0%, rgba(7, 15, 38, 0.86) 100%);
+      background: linear-gradient(180deg, rgba(10, 22, 52, 0.78) 0%, rgba(6, 14, 34, 0.88) 100%);
       border: 1px solid var(--gold-border);
       backdrop-filter: blur(20px);
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(246, 218, 139, 0.15);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(246, 218, 139, 0.16);
     }
 
     .constellation-wrap {
-      width: 68px;
-      height: 68px;
+      width: 70px;
+      height: 70px;
       margin: 0 auto 14px;
     }
 
@@ -526,17 +476,17 @@
       padding: 5px 15px;
       border-radius: 999px;
       background: rgba(217, 179, 95, 0.1);
-      border: 1px solid rgba(217, 179, 95, 0.25);
+      border: 1px solid rgba(217, 179, 95, 0.26);
       margin-bottom: 14px;
     }
 
     .prologue-title {
       font-family: var(--font-serif);
-      font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+      font-size: clamp(2.3rem, 4.4vw, 3.7rem);
       font-weight: 600;
       line-height: 1.08;
       color: var(--alabaster);
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .prologue-title span.gold-accent {
@@ -547,34 +497,34 @@
     }
 
     .prologue-subtitle {
-      font-size: 14.5px;
-      line-height: 1.62;
+      font-size: 14.8px;
+      line-height: 1.64;
       color: var(--text-muted);
       max-width: 660px;
-      margin: 0 auto 22px;
+      margin: 0 auto 24px;
     }
 
     .roster-chips {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 9px;
-      margin-bottom: 16px;
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
     .roster-chip {
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      padding: 7px 15px 7px 9px;
+      padding: 7px 16px 7px 9px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(217, 179, 95, 0.22);
+      border: 1px solid rgba(217, 179, 95, 0.24);
       color: var(--text-soft);
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 500;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.24s ease;
     }
 
     .roster-chip:hover {
@@ -584,8 +534,8 @@
     }
 
     .chip-num {
-      width: 21px;
-      height: 21px;
+      width: 22px;
+      height: 22px;
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
@@ -600,30 +550,30 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      padding: 6px 15px;
+      padding: 7px 16px;
       border-radius: 999px;
-      background: linear-gradient(135deg, rgba(217, 179, 95, 0.16), rgba(217, 179, 95, 0.05));
-      border: 1px solid rgba(246, 218, 139, 0.38);
+      background: linear-gradient(135deg, rgba(217, 179, 95, 0.18), rgba(217, 179, 95, 0.05));
+      border: 1px solid rgba(246, 218, 139, 0.4);
       color: var(--gold-bright);
       font-family: var(--font-mono);
       font-size: 10.5px;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.24s ease;
     }
 
     .prologue-deadline-badge:hover {
-      background: rgba(217, 179, 95, 0.26);
+      background: rgba(217, 179, 95, 0.28);
       transform: translateY(-1px);
     }
 
     .cta-journey {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
-      padding: 13px 30px;
+      gap: 10px;
+      padding: 13px 32px;
       border-radius: 999px;
       background: linear-gradient(135deg, #E5C169 0%, #C89E44 100%);
       color: #060D21;
@@ -639,41 +589,41 @@
 
     .cta-journey:hover {
       transform: translateY(-2px) scale(1.02);
-      box-shadow: 0 18px 42px rgba(246, 218, 139, 0.45);
+      box-shadow: 0 18px 42px rgba(246, 218, 139, 0.46);
     }
 
     /* ==========================================================================
-       MEMBER SPOTLIGHT (STOPS 1–4) + BESPOKE WIDGETS + PROOFS
+       MEMBER SPOTLIGHT (STOPS 1–4)
        ========================================================================== */
     .member-spotlight {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 18px;
     }
 
     .member-header {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
+      display: flex;
       align-items: center;
-      gap: 20px;
-      padding: 16px 24px;
-      border-radius: 22px;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 22px 28px;
+      border-radius: 24px;
       background: var(--bg-card);
       border: 1px solid var(--gold-border);
-      backdrop-filter: blur(18px);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.38);
     }
 
     .member-identity {
       display: flex;
       align-items: center;
-      gap: 18px;
+      gap: 20px;
     }
 
     .monogram-crest {
       position: relative;
-      width: 68px;
-      height: 68px;
+      width: 72px;
+      height: 72px;
       flex-shrink: 0;
       display: flex;
       align-items: center;
@@ -687,8 +637,8 @@
     }
 
     .monogram-photo {
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
       object-fit: cover;
       border: 1.5px solid var(--gold-bright);
@@ -697,7 +647,7 @@
 
     .monogram-letters {
       font-family: var(--font-serif);
-      font-size: 26px;
+      font-size: 27px;
       font-weight: 600;
       color: var(--gold-bright);
       letter-spacing: 0.04em;
@@ -705,171 +655,87 @@
 
     .member-meta-tag {
       font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.18em;
+      font-size: 10.5px;
+      letter-spacing: 0.2em;
       color: var(--gold);
       text-transform: uppercase;
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
 
     .member-name {
       font-family: var(--font-serif);
-      font-size: clamp(1.85rem, 2.9vw, 2.45rem);
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
       font-weight: 600;
       line-height: 1.04;
       color: var(--alabaster);
     }
 
     .member-role {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 500;
       color: var(--gold-bright);
-      margin-top: 2px;
+      margin-top: 3px;
     }
 
-    .member-header-right {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 16px;
-      padding-left: 18px;
-      border-left: 1px solid rgba(217, 179, 95, 0.2);
+    .member-quote-box {
+      max-width: 470px;
+      padding-left: 24px;
+      border-left: 1px solid rgba(217, 179, 95, 0.24);
+      text-align: right;
     }
 
     .member-quote {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: 16.5px;
-      line-height: 1.36;
+      font-size: 20px;
+      line-height: 1.42;
       color: var(--text-soft);
-      text-align: right;
     }
 
-    /* Bespoke Member Micro-Widget Container */
-    .member-widget-box {
-      flex-shrink: 0;
-      padding: 10px 13px;
-      border-radius: 14px;
-      background: rgba(5, 12, 31, 0.72);
-      border: 1px solid rgba(217, 179, 95, 0.26);
-      min-width: 196px;
-    }
-
-    .widget-title {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 6px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .widget-stat-highlight {
-      color: var(--pillar-strength);
-      font-weight: 600;
-    }
-
-    .hamza-seg-bar {
-      display: grid;
-      grid-template-columns: repeat(15, 1fr);
-      gap: 2.5px;
-      margin-bottom: 6px;
-    }
-
-    .hamza-seg {
-      height: 12px;
-      border-radius: 2px;
-      background: rgba(255, 255, 255, 0.12);
-    }
-
-    .hamza-seg.done {
-      background: linear-gradient(180deg, var(--gold-bright), var(--gold));
-      box-shadow: 0 0 6px rgba(246, 218, 139, 0.35);
-    }
-
-    .yousra-badges {
-      display: flex;
-      gap: 6px;
-      justify-content: space-between;
-    }
-
-    .yousra-mini-pill {
-      flex: 1;
-      text-align: center;
-      padding: 5px 4px;
-      border-radius: 8px;
-      background: rgba(217, 179, 95, 0.1);
-      border: 1px solid rgba(217, 179, 95, 0.22);
-    }
-
-    .yousra-mini-num {
-      font-family: var(--font-mono);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--gold-bright);
-      line-height: 1;
-    }
-
-    .yousra-mini-lbl {
-      font-size: 8.5px;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    /* Three-Pillar Grid */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 15px;
+      gap: 18px;
     }
 
     .pillar-card {
       position: relative;
-      padding: 18px 20px 20px;
-      border-radius: 20px;
+      padding: 24px 24px 26px;
+      border-radius: 22px;
       background: var(--bg-card);
       border: 1px solid var(--gold-border);
-      backdrop-filter: blur(18px);
+      backdrop-filter: blur(20px);
       cursor: pointer;
       transition: transform 0.35s var(--ease-out-expo),
                   border-color 0.3s ease,
                   opacity 0.35s ease,
-                  box-shadow 0.35s ease;
+                  box-shadow 0.35s ease,
+                  background 0.25s ease;
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 14px;
     }
 
     .pillar-card:hover {
-      transform: translateY(-3px);
+      transform: translateY(-4px);
       background: var(--bg-card-hover);
     }
 
     .pillars-grid.has-focus .pillar-card {
-      opacity: 0.35;
+      opacity: 0.34;
       transform: scale(0.975);
     }
 
     .pillars-grid.has-focus .pillar-card.focused {
       opacity: 1;
-      transform: translateY(-5px) scale(1.02);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      transform: translateY(-6px) scale(1.025);
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.56);
       z-index: 2;
     }
 
-    .pillar-card[data-pillar="delivery"] { border-top: 2px solid var(--pillar-delivery); }
-    .pillar-card[data-pillar="strength"] { border-top: 2px solid var(--pillar-strength); }
-    .pillar-card[data-pillar="push"] { border-top: 2px solid var(--pillar-push); }
-
-    .pillar-card.push-unlocked {
-      border-color: rgba(60, 208, 160, 0.58);
-      border-top: 2px solid var(--pillar-strength);
-      background: linear-gradient(180deg, rgba(16, 44, 62, 0.84) 0%, rgba(10, 22, 52, 0.88) 100%);
-      box-shadow: 0 0 28px rgba(60, 208, 160, 0.22);
-    }
+    .pillar-card[data-pillar="delivery"] { border-top: 2.5px solid var(--pillar-delivery); }
+    .pillar-card[data-pillar="strength"] { border-top: 2.5px solid var(--pillar-strength); }
+    .pillar-card[data-pillar="push"] { border-top: 2.5px solid var(--pillar-push); }
 
     .pillar-top {
       display: flex;
@@ -880,42 +746,26 @@
 
     .pillar-badge {
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 10px;
       font-weight: 600;
-      letter-spacing: 0.13em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      padding: 4px 10px;
+      padding: 4px 11px;
       border-radius: 999px;
     }
 
-    .pillar-card[data-pillar="delivery"] .pillar-badge {
-      background: var(--pillar-delivery-bg);
-      color: var(--pillar-delivery);
-    }
-
-    .pillar-card[data-pillar="strength"] .pillar-badge {
-      background: var(--pillar-strength-bg);
-      color: var(--pillar-strength);
-    }
-
-    .pillar-card[data-pillar="push"] .pillar-badge {
-      background: var(--pillar-push-bg);
-      color: var(--pillar-push);
-    }
-
-    .pillar-card.push-unlocked .pillar-badge {
-      background: rgba(60, 208, 160, 0.22);
-      color: var(--pillar-strength);
-    }
+    .pillar-card[data-pillar="delivery"] .pillar-badge { background: var(--pillar-delivery-bg); color: var(--pillar-delivery); }
+    .pillar-card[data-pillar="strength"] .pillar-badge { background: var(--pillar-strength-bg); color: var(--pillar-strength); }
+    .pillar-card[data-pillar="push"] .pillar-badge { background: var(--pillar-push-bg); color: var(--pillar-push); }
 
     .pillar-focus-hint {
-      font-size: 10.5px;
-      color: rgba(247, 245, 240, 0.35);
+      font-size: 11px;
+      color: rgba(247, 245, 240, 0.36);
     }
 
     .pillar-heading {
       font-family: var(--font-serif);
-      font-size: 20.5px;
+      font-size: 23.5px;
       font-weight: 600;
       color: var(--alabaster);
       line-height: 1.18;
@@ -925,14 +775,14 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 13px;
     }
 
     .pillar-list li {
       position: relative;
-      padding-left: 16px;
-      font-size: 13px;
-      line-height: 1.46;
+      padding-left: 18px;
+      font-size: 14px;
+      line-height: 1.55;
       color: var(--text-soft);
     }
 
@@ -940,291 +790,96 @@
       content: '';
       position: absolute;
       left: 0;
-      top: 7px;
-      width: 5.5px;
-      height: 5.5px;
+      top: 8px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
     }
 
     .pillar-card[data-pillar="delivery"] .pillar-list li::before { background: var(--pillar-delivery); box-shadow: 0 0 8px var(--pillar-delivery); }
     .pillar-card[data-pillar="strength"] .pillar-list li::before { background: var(--pillar-strength); box-shadow: 0 0 8px var(--pillar-strength); }
     .pillar-card[data-pillar="push"] .pillar-list li::before { background: var(--pillar-push); box-shadow: 0 0 8px var(--pillar-push); }
-    .pillar-card.push-unlocked .pillar-list li::before { background: var(--pillar-strength); box-shadow: 0 0 8px var(--pillar-strength); }
-
-    .push-outcome-box {
-      margin-top: auto;
-      padding: 8px 11px;
-      border-radius: 10px;
-      background: rgba(60, 208, 160, 0.14);
-      border: 1px solid rgba(60, 208, 160, 0.4);
-      font-size: 11.5px;
-      line-height: 1.4;
-      color: var(--pillar-strength);
-    }
-
-    /* Evidence Proof Chips Row + Metrics Strip */
-    .member-bottom-bar {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1.25fr;
-      align-items: center;
-      gap: 20px;
-      padding: 13px 22px;
-      border-radius: 18px;
-      background: rgba(8, 18, 44, 0.76);
-      border: 1px solid rgba(217, 179, 95, 0.22);
-      backdrop-filter: blur(14px);
-    }
-
-    .metric-item {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .metric-header {
-      display: flex;
-      justify-content: space-between;
-      font-size: 11.5px;
-      color: var(--text-muted);
-    }
-
-    .metric-value {
-      font-family: var(--font-mono);
-      color: var(--gold-bright);
-      font-weight: 600;
-    }
-
-    .metric-value.boosted {
-      color: var(--pillar-strength);
-    }
-
-    .metric-track {
-      height: 6px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      overflow: hidden;
-    }
-
-    .metric-fill {
-      height: 100%;
-      border-radius: 999px;
-      width: 0%;
-      transition: width 0.9s var(--ease-out-expo);
-    }
-
-    .metric-fill.gold {
-      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
-      box-shadow: 0 0 12px rgba(246, 218, 139, 0.45);
-    }
-
-    .metric-fill.emerald {
-      background: linear-gradient(90deg, #27A880, var(--pillar-strength));
-      box-shadow: 0 0 12px rgba(60, 208, 160, 0.45);
-    }
-
-    .proof-chips-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 7px;
-      flex-wrap: wrap;
-    }
-
-    .proof-chip-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 6px 11px;
-      border-radius: 999px;
-      background: rgba(217, 179, 95, 0.12);
-      border: 1px solid rgba(217, 179, 95, 0.38);
-      color: var(--gold-bright);
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.22s ease;
-    }
-
-    .proof-chip-btn:hover {
-      background: rgba(217, 179, 95, 0.26);
-      border-color: var(--gold-bright);
-      transform: translateY(-1px);
-      box-shadow: 0 0 14px rgba(246, 218, 139, 0.28);
-    }
-
-    /* ==========================================================================
-       PROOF EVIDENCE MODAL
-       ========================================================================== */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 70;
-      background: rgba(3, 7, 18, 0.72);
-      backdrop-filter: blur(6px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    .modal-backdrop.open { display: flex; }
-
-    .proof-modal {
-      width: min(560px, 100%);
-      padding: 26px 28px;
-      border-radius: 24px;
-      background: linear-gradient(180deg, rgba(11, 25, 60, 0.96) 0%, rgba(6, 14, 34, 0.98) 100%);
-      border: 1px solid var(--gold-bright);
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.7);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .proof-modal-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .proof-verified-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 11px;
-      border-radius: 999px;
-      background: var(--pillar-strength-bg);
-      border: 1px solid rgba(60, 208, 160, 0.4);
-      color: var(--pillar-strength);
-      font-family: var(--font-mono);
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
-    .proof-modal-title {
-      font-family: var(--font-serif);
-      font-size: 26px;
-      font-weight: 600;
-      color: var(--alabaster);
-      line-height: 1.15;
-    }
-
-    .proof-metric-banner {
-      padding: 12px 16px;
-      border-radius: 14px;
-      background: rgba(217, 179, 95, 0.12);
-      border: 1px solid rgba(217, 179, 95, 0.34);
-      font-family: var(--font-mono);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--gold-bright);
-    }
-
-    .proof-modal-summary {
-      font-size: 13.8px;
-      line-height: 1.6;
-      color: var(--text-soft);
-    }
-
-    .proof-modal-quote {
-      padding: 12px 16px;
-      border-left: 2px solid var(--gold);
-      background: rgba(255, 255, 255, 0.03);
-      border-radius: 0 12px 12px 0;
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 17px;
-      color: var(--alabaster);
-    }
-
-    .proof-modal-img {
-      width: 100%;
-      max-height: 200px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 1px solid var(--gold-border);
-    }
 
     /* ==========================================================================
        COLLECTIVE HORIZON (STOP 5)
        ========================================================================== */
     .horizon-card {
-      max-width: 1080px;
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 30px 36px;
+      padding: 32px 36px;
       border-radius: 26px;
-      background: linear-gradient(180deg, rgba(10, 22, 52, 0.8) 0%, rgba(6, 14, 34, 0.9) 100%);
+      background: linear-gradient(180deg, rgba(10, 22, 52, 0.82) 0%, rgba(6, 14, 34, 0.92) 100%);
       border: 1px solid var(--gold-border);
       backdrop-filter: blur(20px);
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.52);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.54);
     }
 
     .horizon-header {
       text-align: center;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
 
     .horizon-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.9rem, 3.4vw, 2.85rem);
+      font-size: clamp(2rem, 3.4vw, 2.9rem);
       font-weight: 600;
       color: var(--alabaster);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .horizon-desc {
-      font-size: 14px;
-      line-height: 1.58;
+      font-size: 14.2px;
+      line-height: 1.62;
       color: var(--text-muted);
-      max-width: 720px;
+      max-width: 750px;
       margin: 0 auto;
     }
 
     .horizon-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 13px;
-      margin-bottom: 22px;
+      gap: 14px;
+      margin-bottom: 24px;
     }
 
     .horizon-member-mini {
-      padding: 16px;
+      padding: 18px;
       border-radius: 16px;
       background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(217, 179, 95, 0.2);
+      border: 1px solid rgba(217, 179, 95, 0.22);
       cursor: pointer;
       transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
 
     .horizon-member-mini:hover {
-      background: rgba(217, 179, 95, 0.12);
+      background: rgba(217, 179, 95, 0.13);
       border-color: var(--gold-bright);
       transform: translateY(-3px);
     }
 
     .horizon-mini-name {
       font-family: var(--font-serif);
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 600;
       color: var(--alabaster);
+      line-height: 1.05;
     }
 
     .horizon-mini-role {
-      font-size: 11px;
+      font-size: 11.5px;
       color: var(--gold-bright);
-      margin-bottom: 9px;
+      margin-bottom: 4px;
     }
 
     .horizon-mini-push {
-      font-size: 11.8px;
-      line-height: 1.42;
+      margin-top: auto;
+      font-size: 12px;
+      line-height: 1.46;
       color: var(--pillar-push);
-      padding-top: 8px;
+      padding-top: 9px;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
 
@@ -1232,19 +887,19 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-top: 16px;
+      padding-top: 18px;
       border-top: 1px solid rgba(217, 179, 95, 0.2);
       gap: 16px;
     }
 
-    .horizon-kpis {
+    .horizon-highlights {
       display: flex;
-      gap: 26px;
+      gap: 28px;
     }
 
-    .kpi-box { display: flex; flex-direction: column; }
+    .hl-box { display: flex; flex-direction: column; }
 
-    .kpi-num {
+    .hl-num {
       font-family: var(--font-serif);
       font-size: 25px;
       font-weight: 700;
@@ -1252,31 +907,29 @@
       line-height: 1;
     }
 
-    .kpi-num.projected { color: var(--pillar-strength); }
-
-    .kpi-label {
+    .hl-label {
       font-family: var(--font-mono);
       font-size: 9.5px;
-      letter-spacing: 0.13em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--text-muted);
       margin-top: 4px;
     }
 
     /* ==========================================================================
-       STOP 6: 30 JANUARY 2027 DEADLINE CITADEL + LIVE COMMITMENTS
+       STOP 6: TARGET DEADLINE GATE — 30 JANUARY 2027
        ========================================================================== */
     .deadline-shell {
       position: relative;
       display: flex;
       flex-direction: column;
-      gap: 13px;
-      padding: 18px 22px;
+      gap: 14px;
+      padding: 20px 24px;
       border-radius: 26px;
       background: linear-gradient(180deg, rgba(10, 22, 52, 0.85) 0%, rgba(5, 12, 31, 0.94) 100%);
-      border: 1px solid rgba(246, 218, 139, 0.34);
+      border: 1px solid rgba(246, 218, 139, 0.36);
       backdrop-filter: blur(22px);
-      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(246, 218, 139, 0.22);
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(246, 218, 139, 0.2);
       overflow: hidden;
     }
 
@@ -1284,7 +937,7 @@
       content: '';
       position: absolute;
       inset: -40%;
-      background: linear-gradient(105deg, transparent 35%, rgba(246, 218, 139, 0.28) 50%, transparent 65%);
+      background: linear-gradient(105deg, transparent 35%, rgba(246, 218, 139, 0.30) 50%, transparent 65%);
       animation: goldWaveSweep 1.15s var(--ease-out-expo) forwards;
       pointer-events: none;
       z-index: 20;
@@ -1303,7 +956,7 @@
       display: none;
       align-items: center;
       gap: 6px;
-      padding: 4px 11px;
+      padding: 4px 12px;
       border-radius: 999px;
       background: linear-gradient(135deg, rgba(246, 218, 139, 0.24), rgba(217, 179, 95, 0.1));
       border: 1px solid var(--gold-bright);
@@ -1322,7 +975,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding-bottom: 11px;
+      padding-bottom: 12px;
       border-bottom: 1px solid rgba(217, 179, 95, 0.2);
     }
 
@@ -1345,7 +998,7 @@
 
     .deadline-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.5rem, 2.3vw, 2.05rem);
+      font-size: clamp(1.55rem, 2.3vw, 2.1rem);
       font-weight: 600;
       line-height: 1.08;
       color: var(--alabaster);
@@ -1403,13 +1056,13 @@
     }
 
     .seg-btn {
-      padding: 6px 14px;
+      padding: 6px 15px;
       border-radius: 999px;
       border: none;
       background: transparent;
       color: var(--text-muted);
       font-family: var(--font-sans);
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 500;
       cursor: pointer;
       transition: all 0.22s ease;
@@ -1421,23 +1074,21 @@
       font-weight: 600;
     }
 
-    .readiness-cluster { display: flex; align-items: center; gap: 12px; }
-
     .readiness-ring-box {
       display: flex;
       align-items: center;
       gap: 9px;
-      padding: 4px 13px 4px 7px;
+      padding: 5px 14px 5px 8px;
       border-radius: 999px;
-      background: rgba(5, 12, 31, 0.65);
-      border: 1px solid rgba(217, 179, 95, 0.24);
+      background: rgba(5, 12, 31, 0.68);
+      border: 1px solid rgba(217, 179, 95, 0.26);
     }
 
     .readiness-svg { width: 32px; height: 32px; transform: rotate(-90deg); }
 
     .readiness-pct {
       font-family: var(--font-mono);
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 600;
       color: var(--gold-bright);
       line-height: 1;
@@ -1448,24 +1099,24 @@
     .charter-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 11px;
+      gap: 12px;
     }
 
     .charter-member-card {
-      padding: 12px 13px 14px;
+      padding: 13px 14px 15px;
       border-radius: 16px;
-      background: rgba(7, 16, 40, 0.78);
+      background: rgba(7, 16, 40, 0.8);
       border: 1px solid rgba(217, 179, 95, 0.22);
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 10px;
     }
 
     .charter-member-head {
       display: flex;
       align-items: center;
       gap: 9px;
-      padding-bottom: 7px;
+      padding-bottom: 8px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
@@ -1487,7 +1138,7 @@
 
     .charter-member-name {
       font-family: var(--font-serif);
-      font-size: 18px;
+      font-size: 19px;
       font-weight: 600;
       color: var(--alabaster);
       line-height: 1.05;
@@ -1499,40 +1150,35 @@
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      max-width: 165px;
+      max-width: 170px;
     }
 
-    .deliverable-list { display: flex; flex-direction: column; gap: 7px; }
+    .deliverable-list { display: flex; flex-direction: column; gap: 8px; }
 
     .deliverable-item {
-      padding: 9px 10px;
+      padding: 10px 11px;
       border-radius: 11px;
       background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.09);
       cursor: pointer;
       transition: all 0.22s ease;
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 6px;
     }
 
     .deliverable-item:hover {
-      background: rgba(217, 179, 95, 0.09);
-      border-color: rgba(217, 179, 95, 0.35);
+      background: rgba(217, 179, 95, 0.1);
+      border-color: rgba(217, 179, 95, 0.38);
     }
 
-    .deliverable-item.boosted {
-      background: linear-gradient(135deg, rgba(60, 208, 160, 0.16), rgba(246, 218, 139, 0.09));
-      border-color: rgba(60, 208, 160, 0.55);
-    }
-
-    .deliv-title { font-size: 11.8px; line-height: 1.38; color: var(--text-soft); font-weight: 500; }
+    .deliv-title { font-size: 12px; line-height: 1.4; color: var(--text-soft); font-weight: 500; }
     .deliv-meta { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
 
     .deliv-status-pill {
       display: inline-flex;
       align-items: center;
-      padding: 2px 7px;
+      padding: 2px 8px;
       border-radius: 999px;
       font-family: var(--font-mono);
       font-size: 9px;
@@ -1546,12 +1192,12 @@
     .status-needs_push { background: var(--pillar-push-bg); color: var(--pillar-push); }
     .deliv-due-tag { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); }
 
-    /* Roadmap Gates */
-    .roadmap-track-wrap { position: relative; padding: 10px 4px 4px; }
+    /* Weekly Roadmap Gates */
+    .roadmap-track-wrap { position: relative; padding: 12px 4px 4px; }
 
     .roadmap-rail {
       position: absolute;
-      top: 30px;
+      top: 32px;
       left: 8%;
       right: 8%;
       height: 2px;
@@ -1564,22 +1210,22 @@
       z-index: 1;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+      gap: 15px;
     }
 
     .gate-card {
-      padding: 15px 16px;
+      padding: 16px 18px;
       border-radius: 16px;
-      background: rgba(7, 16, 40, 0.88);
+      background: rgba(7, 16, 40, 0.9);
       border: 1px solid rgba(217, 179, 95, 0.28);
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 9px;
     }
 
     .gate-card.final-gate {
       border-color: var(--gold-bright);
-      background: linear-gradient(180deg, rgba(16, 32, 72, 0.9) 0%, rgba(8, 18, 44, 0.94) 100%);
+      background: linear-gradient(180deg, rgba(16, 32, 72, 0.92) 0%, rgba(8, 18, 44, 0.95) 100%);
     }
 
     .gate-node-row { display: flex; align-items: center; justify-content: space-between; }
@@ -1588,81 +1234,24 @@
       padding: 3px 10px;
       border-radius: 999px;
       background: rgba(217, 179, 95, 0.18);
-      border: 1px solid rgba(246, 218, 139, 0.42);
+      border: 1px solid rgba(246, 218, 139, 0.44);
       color: var(--gold-bright);
       font-family: var(--font-mono);
       font-size: 10px;
       font-weight: 600;
     }
 
-    .gate-title { font-family: var(--font-serif); font-size: 20px; font-weight: 600; color: var(--alabaster); }
-    .gate-summary { font-size: 12px; line-height: 1.48; color: var(--text-muted); }
-    .gate-owners { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 7px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+    .gate-title { font-family: var(--font-serif); font-size: 21px; font-weight: 600; color: var(--alabaster); }
+    .gate-summary { font-size: 12.4px; line-height: 1.5; color: var(--text-muted); }
+    .gate-owners { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
     .owner-pill {
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(217, 179, 95, 0.22);
-      font-size: 10px;
+      font-size: 10.5px;
       color: var(--text-soft);
     }
-
-    /* Live EU Commitments View */
-    .commitments-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding: 14px 16px;
-      border-radius: 16px;
-      background: rgba(7, 16, 40, 0.8);
-      border: 1px solid rgba(217, 179, 95, 0.24);
-      user-select: text;
-    }
-
-    .commit-add-row {
-      display: grid;
-      grid-template-columns: 1fr 140px auto;
-      gap: 8px;
-    }
-
-    .commit-list {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      max-height: 185px;
-      overflow-y: auto;
-    }
-
-    .commit-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 8px 12px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .commit-item.done { opacity: 0.65; border-color: rgba(60, 208, 160, 0.3); }
-
-    .commit-left { display: flex; align-items: center; gap: 10px; cursor: pointer; flex: 1; }
-    .commit-check {
-      width: 18px;
-      height: 18px;
-      border-radius: 5px;
-      border: 1.5px solid var(--gold);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      color: #050C1F;
-      flex-shrink: 0;
-    }
-
-    .commit-item.done .commit-check { background: var(--pillar-strength); border-color: var(--pillar-strength); }
-    .commit-text { font-size: 12.5px; color: var(--text-soft); }
-    .commit-item.done .commit-text { text-decoration: line-through; }
 
     .deadline-footer {
       display: flex;
@@ -1673,7 +1262,7 @@
       border-top: 1px solid rgba(217, 179, 95, 0.2);
     }
 
-    .commitment-statement { font-size: 12.2px; line-height: 1.48; color: var(--text-soft); max-width: 640px; }
+    .commitment-statement { font-size: 12.5px; line-height: 1.48; color: var(--text-soft); max-width: 660px; }
     .deadline-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
     /* ==========================================================================
@@ -1681,7 +1270,7 @@
        ========================================================================== */
     .bottom-dock {
       position: fixed;
-      bottom: 15px;
+      bottom: 16px;
       left: 50%;
       transform: translateX(-50%);
       z-index: 30;
@@ -1693,7 +1282,7 @@
       background: rgba(8, 18, 44, 0.88);
       border: 1px solid var(--gold-border);
       backdrop-filter: blur(18px);
-      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.52);
       transition: opacity 0.4s ease;
     }
 
@@ -1729,7 +1318,7 @@
       background: transparent;
       color: var(--text-muted);
       font-family: var(--font-sans);
-      font-size: 11.5px;
+      font-size: 11.8px;
       font-weight: 500;
       cursor: pointer;
       transition: all 0.22s ease;
@@ -1740,11 +1329,11 @@
     .route-stop-btn.active { background: rgba(217, 179, 95, 0.2); border-color: rgba(217, 179, 95, 0.45); color: var(--gold-bright); font-weight: 600; }
 
     .route-stop-btn.deadline-pill {
-      border-color: rgba(246, 218, 139, 0.36);
+      border-color: rgba(246, 218, 139, 0.38);
       background: linear-gradient(135deg, rgba(217, 179, 95, 0.16), rgba(217, 179, 95, 0.05));
       color: var(--gold-bright);
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 10.8px;
     }
 
     .route-stop-btn.deadline-pill.active {
@@ -1759,7 +1348,7 @@
     .route-stop-btn.deadline-pill.active .stop-dot { background: #060D21; box-shadow: none; }
 
     /* ==========================================================================
-       CUSTOMIZE CONTENT STUDIO DRAWER
+       EDIT & SAVE SLIDE-OVER DRAWER
        ========================================================================== */
     .drawer-backdrop {
       position: fixed;
@@ -1783,7 +1372,7 @@
       z-index: 60;
       background: #08132E;
       border-left: 1px solid var(--gold-border);
-      box-shadow: -24px 0 60px rgba(0, 0, 0, 0.6);
+      box-shadow: -24px 0 60px rgba(0, 0, 0, 0.65);
       transform: translateX(100%);
       transition: transform 0.4s var(--ease-out-expo);
       display: flex;
@@ -1800,7 +1389,7 @@
       border-bottom: 1px solid rgba(217, 179, 95, 0.2);
     }
 
-    .drawer-title { font-family: var(--font-serif); font-size: 23px; font-weight: 600; color: var(--gold-bright); }
+    .drawer-title { font-family: var(--font-serif); font-size: 24px; font-weight: 600; color: var(--gold-bright); }
 
     .drawer-tabs {
       display: flex;
@@ -1834,35 +1423,48 @@
       user-select: text;
     }
 
+    .local-dirty-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      font-size: 12px;
+      color: #FCD34D;
+    }
+
     .field-group { display: flex; flex-direction: column; gap: 5px; }
-    .field-label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+    .field-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
 
     .field-input, .field-textarea, .field-select {
       width: 100%;
       padding: 8px 11px;
       border-radius: 9px;
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(217, 179, 95, 0.22);
+      border: 1px solid rgba(217, 179, 95, 0.24);
       color: var(--alabaster);
       font-family: var(--font-sans);
-      font-size: 12.5px;
+      font-size: 12.8px;
       outline: none;
     }
 
     .field-select option { background: #08132E; color: var(--alabaster); }
     .field-input:focus, .field-textarea:focus, .field-select:focus { border-color: var(--gold-bright); }
-    .field-textarea { resize: vertical; min-height: 58px; }
+    .field-textarea { resize: vertical; min-height: 60px; }
 
     .bullet-editor-row { display: flex; gap: 7px; align-items: center; }
 
-    .deliv-editor-card {
-      padding: 11px;
+    .editor-card {
+      padding: 13px;
       border-radius: 12px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(217, 179, 95, 0.18);
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(217, 179, 95, 0.2);
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 9px;
     }
 
     .icon-small-btn {
@@ -1885,12 +1487,25 @@
       align-self: flex-start;
       padding: 5px 11px;
       border-radius: 8px;
-      border: 1px dashed rgba(217, 179, 95, 0.4);
+      border: 1px dashed rgba(217, 179, 95, 0.42);
       background: transparent;
       color: var(--gold-bright);
       font-size: 11.5px;
       cursor: pointer;
     }
+
+    .add-bullet-btn:hover { background: rgba(217, 179, 95, 0.12); }
+
+    .gh-status-box {
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      line-height: 1.45;
+      display: none;
+    }
+    .gh-status-box.ok { display: block; background: rgba(60, 208, 160, 0.14); border: 1px solid rgba(60, 208, 160, 0.45); color: var(--pillar-strength); }
+    .gh-status-box.err { display: block; background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.45); color: #FCA5A5; }
+    .gh-status-box.info { display: block; background: rgba(217, 179, 95, 0.14); border: 1px solid rgba(217, 179, 95, 0.45); color: var(--gold-bright); }
 
     .drawer-footer {
       padding: 14px 22px;
@@ -1921,58 +1536,6 @@
     }
 
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-
-    /* ==========================================================================
-       DUAL-SCREEN PRESENTER CONSOLE MODE (?presenter=1)
-       ========================================================================== */
-    body.presenter-mode {
-      overflow-y: auto;
-      background: #050B1B;
-      padding: 20px;
-    }
-
-    .presenter-shell {
-      max-width: 1220px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 18px;
-    }
-
-    .pres-card {
-      padding: 20px 22px;
-      border-radius: 20px;
-      background: rgba(10, 22, 52, 0.85);
-      border: 1px solid var(--gold-border);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .pres-timer-val {
-      font-family: var(--font-mono);
-      font-size: 36px;
-      font-weight: 600;
-      color: var(--gold-bright);
-      letter-spacing: 0.06em;
-    }
-
-    .pres-notes-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .pres-notes-list li {
-      padding: 11px 14px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.04);
-      border-left: 3px solid var(--gold);
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--alabaster);
-    }
 
     /* ==========================================================================
        EXECUTIVE PDF DOSSIER (@media print — A4 LANDSCAPE)
@@ -2014,27 +1577,24 @@
     /* ==========================================================================
        RESPONSIVE ADAPTATION
        ========================================================================== */
-    @media (max-width: 1120px) {
-      .member-header { grid-template-columns: 1fr; gap: 12px; }
-      .member-header-right { border-left: none; padding-left: 0; justify-content: space-between; }
-      .member-quote { text-align: left; }
-      .pillars-grid { grid-template-columns: 1fr; max-height: 40vh; overflow-y: auto; }
-      .member-bottom-bar { grid-template-columns: 1fr 1fr; }
-      .proof-chips-wrap { grid-column: 1 / -1; justify-content: flex-start; }
+    @media (max-width: 1080px) {
+      .member-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .member-quote-box { border-left: none; padding-left: 0; text-align: left; max-width: 100%; }
+      .pillars-grid { grid-template-columns: 1fr; max-height: 45vh; overflow-y: auto; }
       .charter-grid, .horizon-grid { grid-template-columns: repeat(2, 1fr); }
       .deadline-shell, .horizon-card { max-height: 78vh; overflow-y: auto; }
     }
 
-    @media (max-width: 760px) {
-      .top-bar { padding: 10px 12px; }
+    @media (max-width: 740px) {
+      .top-bar { padding: 11px 14px; }
       .brand-crest-text, .util-btn span.btn-label { display: none; }
-      .stage { padding: 58px 10px 72px; }
-      .prologue-card { padding: 22px 16px; max-height: 78vh; overflow-y: auto; }
+      .stage { padding: 58px 12px 72px; }
+      .prologue-card { padding: 24px 18px; max-height: 78vh; overflow-y: auto; }
       .charter-grid, .horizon-grid, .roadmap-gates-grid { grid-template-columns: 1fr; }
       .roadmap-rail { display: none; }
       .deadline-top-bar, .deadline-footer, .horizon-footer { flex-direction: column; align-items: flex-start; }
       .route-stop-btn span.stop-text { display: none; }
-      .presenter-shell { grid-template-columns: 1fr; }
+      .route-stop-btn { padding: 8px; }
     }
   </style>
 </head>
@@ -2042,7 +1602,7 @@
   <!-- Layer 1: 60fps Ambient Golden Starlight Canvas -->
   <canvas id="ambientCanvas"></canvas>
 
-  <!-- Layer 2: Panoramic Architectural SVG Road -->
+  <!-- Layer 2: 2D Panoramic Architectural SVG Road -->
   <div class="road-viewport" id="roadViewport" aria-hidden="true">
     <div class="road-camera" id="roadCamera">
       <svg id="roadSvg" viewBox="0 0 4200 900" preserveAspectRatio="xMidYMid slice">
@@ -2065,7 +1625,7 @@
             <stop offset="100%" stop-color="#D9B35F" stop-opacity="0" />
           </radialGradient>
           <radialGradient id="gateHaloGrad" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#F6DA8B" stop-opacity="0.3" />
+            <stop offset="0%" stop-color="#F6DA8B" stop-opacity="0.30" />
             <stop offset="55%" stop-color="#D9B35F" stop-opacity="0.08" />
             <stop offset="100%" stop-color="#D9B35F" stop-opacity="0" />
           </radialGradient>
@@ -2129,85 +1689,56 @@
 
   <div class="vignette-overlay"></div>
 
-  <!-- Shared Draft Link Banner -->
-  <div id="draftBanner" class="draft-banner">
-    <span id="draftBannerText">Viewing shared manager draft</span>
-    <button class="util-btn primary-util" style="height:26px; padding:0 10px;" onclick="applySharedDraft()">Save Locally</button>
-    <button class="icon-small-btn" style="width:24px; height:24px;" onclick="dismissDraftBanner()">✕</button>
-  </div>
-
   <!-- Bird's-Eye Map Mode Banner & Hover Tooltip -->
   <div id="mapModeBanner" class="map-mode-banner">BIRD'S-EYE ROUTE MAP • CLICK ANY STATION TO JUMP (PRESS M OR ESC TO EXIT)</div>
   <div id="mapTooltip" class="map-tooltip"></div>
 
-  <!-- Top Utility Bar -->
+  <!-- Clean Top Utility Bar -->
   <header class="top-bar" id="topBar">
     <div class="brand-crest" onclick="goToStop(0)" title="Return to Prologue">
       <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
         <circle cx="16" cy="16" r="14" stroke="#D9B35F" stroke-width="1" stroke-dasharray="2 3" />
         <circle cx="16" cy="16" r="3" fill="#F6DA8B" />
       </svg>
-      <span class="brand-crest-text" id="brandCrestText">European Commission Desk • Executive Showcase</span>
+      <span class="brand-crest-text">European Commission Team • Executive Showcase</span>
     </div>
 
     <div class="utility-controls">
-      <div class="lang-pill" title="Switch Language (L)">
-        <button class="lang-opt active" id="langEnBtn" onclick="setLanguage('en')">EN</button>
-        <button class="lang-opt" id="langFrBtn" onclick="setLanguage('fr')">FR</button>
-      </div>
-
-      <button class="util-btn" id="euPushTopBtn" onclick="toggleEuPush()" title="Toggle EU Push Impact Preview (P)">
-        <span>✦</span>
-        <span class="btn-label" id="euPushTopLabel">EU Push</span>
-      </button>
-
       <button class="util-btn" id="mapBtn" onclick="toggleMapMode()" title="Bird's-Eye Route Map (M)">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
           <line x1="8" y1="2" x2="8" y2="18" /><line x1="16" y1="6" x2="16" y2="22" />
         </svg>
-        <span class="btn-label" id="mapBtnLabel">Map</span>
-      </button>
-
-      <button class="util-btn" onclick="openPresenterConsole()" title="Open Dual-Screen Presenter Console">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" />
-        </svg>
-        <span class="btn-label" id="presenterBtnLabel">Presenter</span>
+        <span class="btn-label">Map</span>
       </button>
 
       <button class="util-btn" onclick="printExecutiveDossier()" title="Export Executive PDF Brief">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <polyline points="6 9 6 2 18 2 18 9" /><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><rect x="6" y="14" width="12" height="8" />
         </svg>
-        <span class="btn-label" id="pdfBtnLabel">PDF Brief</span>
-      </button>
-
-      <button class="util-btn" id="autoPlayBtn" onclick="toggleAutoPlay()" title="Auto-advance">
-        <svg class="autoplay-ring" viewBox="0 0 20 20">
-          <circle cx="10" cy="10" r="8" fill="none" stroke="rgba(217,179,95,0.25)" stroke-width="2" />
-          <circle id="autoPlayProgress" cx="10" cy="10" r="8" fill="none" stroke="#F6DA8B" stroke-width="2" stroke-dasharray="50.26" stroke-dashoffset="50.26" />
-        </svg>
-        <span class="btn-label" id="autoPlayLabel">Auto</span>
+        <span class="btn-label">PDF Brief</span>
       </button>
 
       <button class="util-btn" onclick="toggleCleanMode()" title="Clean View (C)">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" /><circle cx="12" cy="12" r="3" />
         </svg>
+        <span class="btn-label">Clean View</span>
       </button>
 
       <button class="util-btn" onclick="toggleFullscreen()" title="Fullscreen (F)">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
         </svg>
+        <span class="btn-label">Fullscreen</span>
       </button>
 
-      <button class="util-btn primary-util" onclick="openDrawer()" title="Customize Content & GitHub Share (E)">
+      <button class="util-btn primary-util" onclick="openDrawer()" title="Edit Content & Save to GitHub (E)">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M12 20h9" /><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
         </svg>
-        <span class="btn-label" id="studioBtnLabel">Studio</span>
+        <span class="btn-label">Edit &amp; Save</span>
+        <span class="dirty-dot" id="dirtyDot" title="Unsaved local edits"></span>
       </button>
     </div>
   </header>
@@ -2221,34 +1752,30 @@
 
   <!-- Floating Bottom Route Navigator -->
   <nav class="bottom-dock" id="bottomDock" aria-label="Journey Navigation">
-    <button class="nav-arrow-btn" id="prevBtn" onclick="prevStop()" aria-label="Previous Stop">
+    <button class="nav-arrow-btn" id="prevBtn" onclick="prevStop()" aria-label="Previous Stop" title="Previous (Left Arrow)">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6" /></svg>
     </button>
     <div class="route-stops" id="routeStops"></div>
-    <button class="nav-arrow-btn" id="nextBtn" onclick="nextStop()" aria-label="Next Stop">
+    <button class="nav-arrow-btn" id="nextBtn" onclick="nextStop()" aria-label="Next Stop" title="Next (Right Arrow / Space)">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6" /></svg>
     </button>
   </nav>
 
-  <!-- Proof Evidence Modal -->
-  <div class="modal-backdrop" id="proofModalBackdrop" onclick="if(event.target===this) closeProofModal()">
-    <div class="proof-modal" id="proofModalContent"></div>
-  </div>
-
-  <!-- Customize Content & GitHub Studio Drawer -->
+  <!-- Edit & Save Slide-Over Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
-  <aside class="drawer-panel" id="drawerPanel" aria-label="Customize Presentation Content">
+  <aside class="drawer-panel" id="drawerPanel" aria-label="Edit and Save Presentation">
     <div class="drawer-header">
       <div>
-        <div class="drawer-title" id="drawerTitle">Executive Studio</div>
-        <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;" id="drawerSubtitle">Edits apply live in active language &amp; save locally</div>
+        <div class="drawer-title">Edit &amp; Save Studio</div>
+        <div style="font-size: 11.5px; color: var(--text-muted); margin-top: 2px;" id="drawerStatusSub">Changes update live &amp; auto-save locally</div>
       </div>
       <button class="icon-small-btn" onclick="closeDrawer()" aria-label="Close">✕</button>
     </div>
     <div class="drawer-tabs" id="drawerTabs"></div>
     <div class="drawer-body" id="drawerBody"></div>
     <div class="drawer-footer">
-      <div style="display:flex; gap:7px;">
+      <div style="display:flex; gap:7px; flex-wrap:wrap;">
+        <button class="util-btn primary-util" onclick="quickSaveToGitHub()">Save to GitHub</button>
         <button class="util-btn" onclick="downloadContentJSON()">Download content.json</button>
         <button class="util-btn" onclick="document.getElementById('importFileInput').click()">Import JSON</button>
         <input type="file" id="importFileInput" accept=".json" style="display:none" onchange="importJSON(event)" />
@@ -2264,138 +1791,21 @@
 
   <script>
     /* ==========================================================================
-       BILINGUAL UI STRINGS (EN / FR)
+       DEFAULT PRESENTATION DATA — ENGLISH ONLY, EXACT TEAM PROFILES & QUOTES
        ========================================================================== */
-    const UI = {
-      en: {
-        brand: 'European Commission Desk • Executive Showcase',
-        euPush: 'EU Push',
-        euPushActive: 'EU Push Active',
-        map: 'Map',
-        presenter: 'Presenter',
-        pdf: 'PDF Brief',
-        auto: 'Auto',
-        playing: 'Playing',
-        studio: 'Studio',
-        beginJourney: 'Begin the Journey',
-        targetBadge: 'TARGET CHARTER DEADLINE:',
-        inMotion: 'In Motion',
-        provenValue: 'Proven Value',
-        strategicPush: 'Strategic Push',
-        unlockedPush: 'UNLOCKED WITH EU SUPPORT',
-        doingTitle: 'What They Are Doing',
-        canDoTitle: 'What They Can Do',
-        pushTitle: 'Where Support Unlocks Next Level',
-        clickFocus: 'Click to focus',
-        dedication: 'Dedication & Execution',
-        autonomy: 'Autonomy Trajectory',
-        projectedAutonomy: 'Projected Autonomy (With EU Push)',
-        horizonEyebrow: 'COLLECTIVE HORIZON • STRATEGIC SUPPORT ROADMAP',
-        activeSpec: 'Active Specialists',
-        avgDed: 'Avg. Dedication',
-        avgAuto: 'Autonomy Trajectory',
-        advanceDeadline: 'Advance to Deadline →',
-        deadlineEyebrow: 'FINAL ROAD MILESTONE • TARGET DEADLINE GATE',
-        tabCharter: 'Deliverable Charter',
-        tabRoadmap: 'Weekly Roadmap',
-        tabCommitments: 'EU Commitments',
-        currReadiness: 'Current Readiness',
-        projReadiness: 'Projected Readiness',
-        sealCharter: '✦ Seal Charter',
-        restart: 'Restart Journey',
-        exportMd: 'Export .md Wrap-up',
-        addCommitPlaceholder: 'Record EU decision, approval, or next step...',
-        ownerPlaceholder: 'Owner (e.g. EU Desk)',
-        addBtn: '+ Add',
-        verifiedEvidence: 'VERIFIED EVIDENCE',
-        close: 'Close'
-      },
-      fr: {
-        brand: 'Bureau Commission Européenne • Vitrine Exécutive',
-        euPush: 'Appui UE',
-        euPushActive: 'Appui UE Actif',
-        map: 'Carte',
-        presenter: 'Présentateur',
-        pdf: 'Brief PDF',
-        auto: 'Auto',
-        playing: 'Lecture',
-        studio: 'Studio',
-        beginJourney: 'Démarrer le Parcours',
-        targetBadge: 'ÉCHÉANCE DE LA CHARTE :',
-        inMotion: 'En Cours',
-        provenValue: 'Valeur Prouvée',
-        strategicPush: 'Levier Stratégique',
-        unlockedPush: 'DÉBLOQUÉ AVEC APPUI UE',
-        doingTitle: 'Ce Qu’ils Réalisent',
-        canDoTitle: 'Leurs Capacités Clés',
-        pushTitle: 'Où un Appui Débloque le Niveau Supérieur',
-        clickFocus: 'Cliquer pour isoler',
-        dedication: 'Engagement & Exécution',
-        autonomy: 'Trajectoire d’Autonomie',
-        projectedAutonomy: 'Autonomie Projetée (Avec Appui UE)',
-        horizonEyebrow: 'HORIZON COLLECTIF • FEUILLE DE ROUTE D’APPUI',
-        activeSpec: 'Spécialistes Actifs',
-        avgDed: 'Engagement Moyen',
-        avgAuto: 'Trajectoire d’Autonomie',
-        advanceDeadline: 'Aller à l’Échéance →',
-        deadlineEyebrow: 'JALON FINAL • PORTAIL D’ÉCHÉANCE CIBLE',
-        tabCharter: 'Charte des Livrables',
-        tabRoadmap: 'Feuille de Route',
-        tabCommitments: 'Engagements UE',
-        currReadiness: 'Maturité Actuelle',
-        projReadiness: 'Maturité Projetée',
-        sealCharter: '✦ Sceller la Charte',
-        restart: 'Recommencer',
-        exportMd: 'Exporter Compte-Rendu .md',
-        addCommitPlaceholder: 'Noter une décision, validation ou prochaine étape UE...',
-        ownerPlaceholder: 'Responsable',
-        addBtn: '+ Ajouter',
-        verifiedEvidence: 'PREUVE VÉRIFIÉE',
-        close: 'Fermer'
-      }
-    };
-
-    /* ==========================================================================
-       DEFAULT BILINGUAL DATA (EN + FR)
-       ========================================================================== */
-    const STORAGE_KEY = 'ec_desk_path_of_excellence_v3';
+    const STORAGE_KEY = 'ec_team_path_excellence_data_v1';
+    const DIRTY_KEY = 'ec_team_path_excellence_dirty_v1';
+    const GH_CONFIG_KEY = 'ec_team_path_excellence_gh_cfg_v1';
+    const GH_LAST_SAVED_KEY = 'ec_team_path_excellence_gh_saved_v1';
 
     const DEFAULT_DATA = {
       overview: {
-        eyebrow: {
-          en: 'EUROPEAN COMMISSION DESK • EXECUTIVE SHOWCASE',
-          fr: 'BUREAU COMMISSION EUROPÉENNE • VITRINE EXÉCUTIVE'
-        },
-        titleMain: {
-          en: 'Advancing Together on the',
-          fr: 'Avancer Ensemble sur la'
-        },
-        titleAccent: {
-          en: 'Path of Excellence',
-          fr: 'Voie de l’Excellence'
-        },
-        subtitle: {
-          en: 'A transparent, executive overview of our four-member office team—highlighting daily execution, proven capabilities, and the targeted EU support that unlocks our next level of institutional impact.',
-          fr: 'Une présentation transparente et rigoureuse de notre équipe de quatre spécialistes—mettant en lumière l’exécution quotidienne, les compétences éprouvées et l’appui ciblé de l’UE pour franchir un nouveau cap.'
-        },
-        closingTitle: {
-          en: 'Collective Readiness & Strategic Horizon',
-          fr: 'Maturité Collective & Horizon Stratégique'
-        },
-        closingMessage: {
-          en: 'Hamza, Nada, Yousra, and Haitham form a cohesive, deeply committed desk. With focused EU enablement in certification, specialized tooling, and delegated visibility, this team is positioned to deliver even greater institutional value.',
-          fr: 'Hamza, Nada, Yousra et Haitham forment une équipe soudée et pleinement engagée. Avec un appui ciblé de l’UE en certification, outils spécialisés et visibilité déléguée, le bureau est prêt à délivrer un impact institutionnel supérieur.'
-        },
-        talkingPoints: {
-          en: [
-            'Open with gratitude for the European Commission partnership and frame this as a transparent capability showcase.',
-            'Emphasize that every team member is already delivering high-reliability work daily—we are here to show where targeted EU support multiplies their impact.'
-          ],
-          fr: [
-            'Remercier les représentants de la Commission Européenne et présenter cette revue comme un bilan transparent des capacités.',
-            'Souligner que chaque membre délivre déjà un travail fiable au quotidien : l’appui UE agit comme un multiplicateur d’impact.'
-          ]
-        }
+        eyebrow: 'EUROPEAN COMMISSION TEAM • EXECUTIVE SHOWCASE',
+        titleMain: 'Advancing Together on the',
+        titleAccent: 'Path of Excellence',
+        subtitle: 'A clear, transparent showcase of our four-member recruitment & operations team (Hamza, Nada, Yousra, and Haitam)—highlighting what they deliver daily, what they can take on, and where focused support unlocks their full impact.',
+        closingTitle: 'Collective Readiness & Strategic Horizon',
+        closingMessage: 'Hamza, Nada, Yousra, and Haitam are deeply committed and highly capable. Reinforcing the candidate pool, clarifying references for unusual situations, and streamlining new-hire contacts unlocks seamless end-to-end coverage across the entire European Commission desk.'
       },
       members: [
         {
@@ -2403,511 +1813,148 @@
           stationRoman: 'I',
           name: 'Hamza',
           photoUrl: '',
-          widgetType: 'compliance',
-          role: {
-            en: 'Project Coordination & Compliance Lead',
-            fr: 'Responsable Coordination Projets & Conformité'
-          },
-          quote: {
-            en: '“Structured execution turns complex EU mandates into dependable, on-time deliverables.”',
-            fr: '« Une exécution structurée transforme les mandats complexes de l’UE en livrables fiables et ponctuels. »'
-          },
-          dedication: 95,
-          autonomy: 84,
-          autonomyLift: 13,
-          doing: {
-            en: [
-              'Managing end-to-end EU project timelines, milestone tracking, and deliverable sign-offs.',
-              'Aligning cross-unit workflows to keep all workstreams compliant with Commission standards.',
-              'Preparing concise executive status briefs and coordinating internal review checkpoints.'
-            ],
-            fr: [
-              'Pilotage de bout en bout des calendriers de projets UE, jalons et validations de livrables.',
-              'Alignement des flux inter-unités pour garantir la conformité stricte aux standards de la Commission.',
-              'Rédaction de notes de synthèse exécutives et coordination des revues internes.'
-            ]
-          },
-          canDo: {
-            en: [
-              'Rapidly structures ambiguous operational challenges into clear, actionable roadmaps.',
-              'Maintains calm, disciplined coordination under tight institutional deadlines.',
-              'Bridges technical teams and leadership with high-clarity stakeholder briefings.'
-            ],
-            fr: [
-              'Structure rapidement des défis opérationnels complexes en feuilles de route claires.',
-              'Maintient une coordination calme et rigoureuse sous délais institutionnels serrés.',
-              'Assure le lien entre équipes techniques et direction avec une grande clarté.'
-            ]
-          },
-          needsPush: {
-            en: [
-              'Advanced EC grant & PRAG regulatory certification to deepen procedural authority.',
-              'Access to automated risk-tracking and portfolio governance software.',
-              'Direct exposure to senior EU review boards to accelerate strategic leadership.'
-            ],
-            fr: [
-              'Certification avancée en subventions CE & procédures PRAG pour renforcer l’autorité réglementaire.',
-              'Accès à un outil automatisé de suivi des risques et gouvernance de portefeuille.',
-              'Exposition directe aux comités de revue UE de haut niveau.'
-            ]
-          },
-          pushOutcome: {
-            en: 'Projected Outcome: Autonomous PRAG sign-off readiness & 100% proactive risk governance.',
-            fr: 'Impact Projeté : Autonomie complète sur la validation PRAG & gouvernance proactive des risques.'
-          },
-          proofs: [
-            {
-              chip: { en: 'Q4 Compliance Audit', fr: 'Audit Conformité T4' },
-              title: { en: 'Q4 EU Compliance & Milestone Tracker', fr: 'Suivi Conformité & Jalons UE T4' },
-              metric: { en: '14 / 15 Milestones On-Time • 100% PRAG Compliant', fr: '14 / 15 Jalons à Temps • 100% Conforme PRAG' },
-              summary: {
-                en: 'Zero procedural findings across all Q4 internal checkpoints, with structured deliverable dossiers ready 48 hours ahead of review.',
-                fr: 'Aucune réserve procédurale lors des contrôles T4, avec dossiers complets prêts 48h avant revue.'
-              },
-              quote: {
-                en: '“Hamza’s milestone packs cut our internal review time in half.” — Desk Lead',
-                fr: '« Les dossiers de Hamza ont réduit de moitié nos délais de revue interne. » — Direction'
-              },
-              imageUrl: ''
-            },
-            {
-              chip: { en: 'Executive Briefs', fr: 'Notes Exécutives' },
-              title: { en: 'Cross-Unit Governance Briefings', fr: 'Notes de Gouvernance Inter-Unités' },
-              metric: { en: '12 Executive Packs Delivered • 0 Escalations', fr: '12 Dossiers Livrés • 0 Escalade' },
-              summary: {
-                en: 'Standardized weekly executive reporting templates adopted across all four workstreams.',
-                fr: 'Standardisation des synthèses hebdomadaires adoptées par l’ensemble des quatre pôles.'
-              },
-              quote: {
-                en: '“Consistently clear, structured, and decision-ready.”',
-                fr: '« Toujours clair, structuré et prêt pour la prise de décision. »'
-              },
-              imageUrl: ''
-            }
+          role: 'Recruitment, Planification & Contracts Specialist',
+          quote: '“Excellence is in the details; customer trust is built on getting the little things right.”',
+          doing: [
+            'Recruitment: candidate screening, qualification calls, and candidate presentations to the EU.',
+            'Planification and operational schedule coordination.',
+            'Contracts creation and end-to-end quality control.'
           ],
-          talkingPoints: {
-            en: [
-              'Highlight Hamza as the operational backbone keeping every EU deliverable on schedule.',
-              'Click "Q4 Compliance Audit" if stakeholders ask for concrete delivery numbers.',
-              'Emphasize that PRAG certification is a high-ROI investment that directly reduces escalation overhead.'
-            ],
-            fr: [
-              'Présenter Hamza comme le pilier opérationnel garantissant le respect des délais UE.',
-              'Ouvrir la preuve « Audit Conformité T4 » si des chiffres concrets sont demandés.',
-              'Insister sur le fort ROI de la certification PRAG pour réduire les escalades.'
-            ]
-          }
+          canDo: [
+            'All of the above — fully capable of executing screening, calls, EU presentations, planification, and contract creation & control.',
+            'Delivers high precision and consistent reliability across every stage of the workflow.'
+          ],
+          needsPush: [
+            'Access to a strong, reliable candidate pool to meet volume and quality demands.',
+            'A clear reference point for guidance and backing in unusual situations.'
+          ]
         },
         {
           id: 'nada',
           stationRoman: 'II',
           name: 'Nada',
           photoUrl: '',
-          widgetType: 'finance',
-          role: {
-            en: 'Financial & Grant Reporting Specialist',
-            fr: 'Spécialiste Finance & Reporting Subventions'
-          },
-          quote: {
-            en: '“Every reconciled figure builds lasting institutional trust and audit readiness.”',
-            fr: '« Chaque chiffre réconcilié renforce durablement la confiance institutionnelle et la préparation aux audits. »'
-          },
-          dedication: 96,
-          autonomy: 82,
-          autonomyLift: 15,
-          doing: {
-            en: [
-              'Preparing rigorous budget reconciliations and periodic expenditure verifications.',
-              'Maintaining transparent, audit-ready financial documentation across active grants.',
-              'Tracking burn rates and flagging variance risks early for proactive adjustment.'
-            ],
-            fr: [
-              'Préparation de réconciliations budgétaires rigoureuses et vérifications périodiques des dépenses.',
-              'Tenue d’une documentation financière transparente et prête pour audit sur les subventions actives.',
-              'Suivi des taux de consommation et détection précoce des écarts.'
-            ]
-          },
-          canDo: {
-            en: [
-              'Delivers meticulous financial accuracy with zero-compromise analytical discipline.',
-              'Translates complex cost-eligibility rules into clean, verifiable record-keeping.',
-              'Supports multi-line budget planning with reliable, transparent reporting.'
-            ],
-            fr: [
-              'Assure une précision financière méticuleuse avec une discipline analytique irréprochable.',
-              'Traduit des règles d’éligibilité complexes en registres propres et vérifiables.',
-              'Soutient la planification budgétaire multi-lignes avec un reporting transparent.'
-            ]
-          },
-          needsPush: {
-            en: [
-              'Specialized EU Funding & Tenders financial portal training for advanced workflows.',
-              'Standardized cross-currency forecasting templates and automated reconciliation tools.',
-              'Targeted mentorship on complex multi-partner consortium audits.'
-            ],
-            fr: [
-              'Formation spécialisée sur le portail EU Funding & Tenders pour les flux avancés.',
-              'Modèles standardisés de prévision multi-devises et outils de réconciliation automatisés.',
-              'Mentorat ciblé sur les audits complexes de consortiums multi-partenaires.'
-            ]
-          },
-          pushOutcome: {
-            en: 'Projected Outcome: Independent multi-partner consortium financial closure & automated forecasting.',
-            fr: 'Impact Projeté : Clôture financière autonome de consortiums & prévisions automatisées.'
-          },
-          proofs: [
-            {
-              chip: { en: 'Audit Readiness', fr: 'Prêt pour Audit' },
-              title: { en: 'Annual Grant Reconciliation Ledger', fr: 'Grand Livre de Réconciliation Annuelle' },
-              metric: { en: '99.8% Reconciliation Accuracy • 0 Ineligible Costs', fr: '99,8% de Précision • 0 Coût Inéligible' },
-              summary: {
-                en: 'Full supporting documentation indexed and verified across all active grant budget lines ahead of Q4 closing.',
-                fr: 'Documentation justificative complète indexée et vérifiée sur l’ensemble des lignes budgétaires.'
-              },
-              quote: {
-                en: '“Nada’s financial files are the cleanest we have reviewed this cycle.”',
-                fr: '« Les dossiers financiers de Nada sont les plus propres examinés ce cycle. »'
-              },
-              imageUrl: ''
-            },
-            {
-              chip: { en: 'Variance Log', fr: 'Suivi Écarts' },
-              title: { en: 'Proactive Burn-Rate & Variance Control', fr: 'Contrôle Proactif des Écarts Budgétaires' },
-              metric: { en: '< 1.2% Budget Variance Across Active Grants', fr: '< 1,2% d’Écart Budgétaire Moyen' },
-              summary: {
-                en: 'Early warning flags enabled timely reallocation before quarter-end thresholds.',
-                fr: 'Les alertes précoces ont permis des réallocations fluides avant clôture.'
-              },
-              quote: {
-                en: '“Zero end-of-quarter financial surprises.”',
-                fr: '« Zéro surprise financière en fin de trimestre. »'
-              },
-              imageUrl: ''
-            }
+          role: 'Recruitment Specialist',
+          quote: '“Customers may not remember every word you say, but they will remember how your voice made them feel.”',
+          doing: [
+            'Recruitment: candidate screening and qualification calls.',
+            'Preparing and presenting candidate profiles directly to Yasmine Mouhadi.'
           ],
-          talkingPoints: {
-            en: [
-              'Emphasize Nada’s 99.8% audit accuracy—critical for European Commission financial trust.',
-              'Point out that portal training + automated forecasting tools will free 30% of manual reconciliation time.'
-            ],
-            fr: [
-              'Mettre en avant les 99,8% de précision d’audit de Nada, gage de confiance pour la CE.',
-              'Expliquer que la formation portail + automatisation libérera 30% du temps de saisie manuelle.'
-            ]
-          }
+          canDo: [
+            'Contracts: creation and thorough quality control.',
+            'Planification and operational scheduling.'
+          ],
+          needsPush: [
+            'Access to a strong candidate pool to accelerate sourcing and screening.',
+            'Support with contacts creation for new hires.'
+          ]
         },
         {
           id: 'yousra',
           stationRoman: 'III',
           name: 'Yousra',
           photoUrl: '',
-          widgetType: 'comms',
-          role: {
-            en: 'Institutional Communication & Stakeholder Liaison',
-            fr: 'Communication Institutionnelle & Liaison Partenaires'
-          },
-          quote: {
-            en: '“Clarity and diplomacy transform project results into visible European impact.”',
-            fr: '« La clarté et la diplomatie transforment les résultats en impact européen visible. »'
-          },
-          dedication: 94,
-          autonomy: 86,
-          autonomyLift: 12,
-          doing: {
-            en: [
-              'Drafting institutional visibility briefings, newsletters, and EU partner updates.',
-              'Coordinating outreach initiatives and stakeholder engagement calendars.',
-              'Ensuring all external communications reflect dignified, cohesive EU messaging.'
-            ],
-            fr: [
-              'Rédaction de notes de visibilité institutionnelle, bulletins et actualités partenaires UE.',
-              'Coordination des actions de rayonnement et calendriers d’engagement des parties prenantes.',
-              'Garantie d’une communication externe cohérente et conforme aux standards UE.'
-            ]
-          },
-          canDo: {
-            en: [
-              'Crafts persuasive institutional narratives with refined multilingual diplomacy.',
-              'Elevates technical achievements into high-clarity visual and editorial storytelling.',
-              'Builds warm, responsive relationships with partner institutions and delegates.'
-            ],
-            fr: [
-              'Conçoit des récits institutionnels convaincants avec une diplomatie multilingue raffinée.',
-              'Transforme des résultats techniques en contenus éditoriaux et visuels limpides.',
-              'Entretient des relations fluides et réactives avec les institutions partenaires.'
-            ]
-          },
-          needsPush: {
-            en: [
-              'Access to official EU visibility, branding, and strategic communications masterclasses.',
-              'Digital impact analytics tools to measure outreach reach and engagement.',
-              'Greater delegated autonomy in leading external partner dialogues.'
-            ],
-            fr: [
-              'Accès aux masterclasses officielles de visibilité, charte et communication stratégique UE.',
-              'Outils d’analyse d’impact digital pour mesurer la portée et l’engagement.',
-              'Autonomie déléguée accrue dans l’animation des dialogues partenaires.'
-            ]
-          },
-          pushOutcome: {
-            en: 'Projected Outcome: Quantified EU visibility impact dashboards & delegated partner liaison.',
-            fr: 'Impact Projeté : Tableaux de bord d’impact visibilité UE & liaison partenaires déléguée.'
-          },
-          proofs: [
-            {
-              chip: { en: 'EU Briefing Kit', fr: 'Kit Visibilité UE' },
-              title: { en: 'Bilingual EU Partner Briefings & Dossiers', fr: 'Dossiers & Bulletins Partenaires Bilingues' },
-              metric: { en: '18 Briefings Published • 12 Institutional Partners', fr: '18 Notes Publiées • 12 Partenaires Institutionnels' },
-              summary: {
-                en: 'Cohesive bilingual communications kit aligned with European Commission visual identity guidelines.',
-                fr: 'Kit de communication bilingue aligné sur la charte visuelle de la Commission Européenne.'
-              },
-              quote: {
-                en: '“Yousra gives our technical work the diplomatic voice it deserves.”',
-                fr: '« Yousra donne à nos résultats techniques la voix diplomatique qu’ils méritent. »'
-              },
-              imageUrl: ''
-            },
-            {
-              chip: { en: 'Stakeholder Reach', fr: 'Portée Partenaires' },
-              title: { en: 'Partner Engagement & Feedback Loop', fr: 'Engagement Partenaires & Retours' },
-              metric: { en: '96% Positive Partner Clarity Rating', fr: '96% de Satisfaction Clarté Partenaires' },
-              summary: {
-                en: 'Structured quarterly feedback cycles with partner delegates to align visibility priorities.',
-                fr: 'Cycles trimestriels de retour avec les délégués partenaires pour aligner les priorités.'
-              },
-              quote: {
-                en: '“Responsive, diplomatic, and always on-message.”',
-                fr: '« Réactive, diplomate et toujours juste dans le ton. »'
-              },
-              imageUrl: ''
-            }
+          role: 'Recruitment, Replacements & Planning Specialist',
+          quote: '“Every interaction is an opportunity to build trust.”',
+          doing: [
+            'Recruitment: candidate screening, qualification calls, and presentations to the EU.',
+            'Managing urgent and planned replacements smoothly.',
+            'Planification and contracts administration.'
           ],
-          talkingPoints: {
-            en: [
-              'Showcase how Yousra elevates technical deliverables into visible EU impact stories.',
-              'Note that EU branding masterclasses + analytics tools will let her prove outreach ROI quantitatively.'
-            ],
-            fr: [
-              'Montrer comment Yousra valorise les livrables techniques en récits d’impact européen.',
-              'Souligner que les outils d’analytics permettront de quantifier précisément la portée.'
-            ]
-          }
-        },
-        {
-          id: 'haitham',
-          stationRoman: 'IV',
-          name: 'Haitham',
-          photoUrl: '',
-          widgetType: 'radar',
-          role: {
-            en: 'Monitoring, Evaluation & Digital Operations',
-            fr: 'Suivi, Évaluation (S&E) & Opérations Digitales'
-          },
-          quote: {
-            en: '“Actionable data and resilient digital systems empower smarter policy decisions.”',
-            fr: '« Des données fiables et des systèmes digitaux résilients éclairent de meilleures décisions. »'
-          },
-          dedication: 93,
-          autonomy: 80,
-          autonomyLift: 16,
-          doing: {
-            en: [
-              'Maintaining live KPI dashboards and documenting field-level progress metrics.',
-              'Safeguarding data quality, digital archiving, and operational reporting pipelines.',
-              'Supporting evidence collection for periodic performance evaluations.'
-            ],
-            fr: [
-              'Maintenance des tableaux de bord KPI en direct et documentation des métriques terrain.',
-              'Sécurisation de la qualité des données, archivage digital et pipelines de reporting.',
-              'Appui à la collecte de preuves pour les évaluations périodiques de performance.'
-            ]
-          },
-          canDo: {
-            en: [
-              'Demonstrates fast technical adaptability and sharp systems-level thinking.',
-              'Transforms raw operational datasets into clear, executive-ready insights.',
-              'Streamlines repetitive reporting tasks through smart digital workflows.'
-            ],
-            fr: [
-              'Fait preuve d’une adaptation technique rapide et d’une vision systémique affûtée.',
-              'Transforme des données brutes en indicateurs clairs prêts pour la direction.',
-              'Automatise les tâches répétitives de reporting grâce à des flux digitaux intelligents.'
-            ]
-          },
-          needsPush: {
-            en: [
-              'Structured EU Monitoring & Evaluation (M&E) methodology certification.',
-              'Dedicated BI and workflow-automation software licensing.',
-              'Closer shadowing on strategic EU policy and impact assessments.'
-            ],
-            fr: [
-              'Certification structurée en méthodologie de Suivi & Évaluation (S&E) UE.',
-              'Licences dédiées de Business Intelligence et d’automatisation de workflows.',
-              'Immersion rapprochée sur les évaluations d’impact et politiques stratégiques UE.'
-            ]
-          },
-          pushOutcome: {
-            en: 'Projected Outcome: Fully automated EU KPI pipelines & certified M&E impact evaluation.',
-            fr: 'Impact Projeté : Pipelines KPI UE entièrement automatisés & évaluation d’impact certifiée.'
-          },
-          proofs: [
-            {
-              chip: { en: 'KPI Pipeline', fr: 'Pipeline KPI' },
-              title: { en: 'Automated Live KPI Dashboard', fr: 'Tableau de Bord KPI Automatisé' },
-              metric: { en: '-42% Manual Reporting Time • 99.4% Data Integrity', fr: '-42% de Temps de Reporting • 99,4% d’Intégrité' },
-              summary: {
-                en: 'Consolidated fragmented spreadsheets into a single validated reporting pipeline for monthly EU reviews.',
-                fr: 'Consolidation de tableurs dispersés en un pipeline validé pour les revues mensuelles UE.'
-              },
-              quote: {
-                en: '“Haitham turned days of data chasing into a live executive view.”',
-                fr: '« Haitham a transformé des jours de collecte en une vue exécutive instantanée. »'
-              },
-              imageUrl: ''
-            },
-            {
-              chip: { en: 'Digital Archive', fr: 'Archive Digitale' },
-              title: { en: 'Audit-Ready Digital Evidence Vault', fr: 'Coffre Numérique Prêt pour Audit' },
-              metric: { en: '100% Indexed Deliverables Across 4 Workstreams', fr: '100% des Livrables Indexés sur 4 Pôles' },
-              summary: {
-                en: 'Structured version-controlled archive ensuring instant retrieval during Commission verifications.',
-                fr: 'Archivage structuré et versionné permettant un accès immédiat lors des vérifications CE.'
-              },
-              quote: {
-                en: '“Every document is found in seconds.”',
-                fr: '« Chaque justificatif est retrouvé en quelques secondes. »'
-              },
-              imageUrl: ''
-            }
+          canDo: [
+            'All of the above — fully capable across recruitment, EU presentations, replacements, planification, and contracts.',
+            'Turns every candidate and EU stakeholder interaction into lasting trust.'
           ],
-          talkingPoints: {
-            en: [
-              'Highlight Haitham’s systems thinking—he already cut manual reporting time by 42%.',
-              'EU M&E certification + BI licensing represents the highest autonomy lift (+16%) on the team.'
-            ],
-            fr: [
-              'Mettre en lumière la vision systémique de Haitham (-42% de temps de reporting manuel).',
-              'La certification S&E + licences BI offre le plus fort gain d’autonomie (+16%) de l’équipe.'
-            ]
-          }
-        }
-      ],
-      horizonTalkingPoints: {
-        en: [
-          'Pause here to show the entire illuminated road—four distinct specialists operating as one cohesive desk.',
-          'Toggle "EU Push" in the top bar right now to visually demonstrate the collective lift before advancing to the 30 January Charter.'
-        ],
-        fr: [
-          'Marquer une pause pour montrer toute la route illuminée : quatre spécialistes formant un seul bureau soudé.',
-          'Activer le bouton « Appui UE » en haut pour démontrer visuellement le gain collectif avant l’échéance du 30 janvier.'
-        ]
-      },
-      deadline: {
-        isoDate: '2027-01-30',
-        displayDate: { en: '30 January 2027', fr: '30 Janvier 2027' },
-        shortDate: { en: '30 Jan', fr: '30 Janv.' },
-        headlinePrefix: { en: 'Accomplishments Due by', fr: 'Réalisations Attendues le' },
-        commitmentStatement: {
-          en: 'With targeted EU support on priority unlocks, all 8 core deliverables reach full institutional sign-off by 30 January 2027.',
-          fr: 'Avec un appui ciblé de l’UE sur les leviers prioritaires, les 8 livrables clés atteindront 100% de validation d’ici le 30 janvier 2027.'
-        },
-        talkingPoints: {
-          en: [
-            'Walk through the 30 January 2027 deliverables—click any item to update status live if needed.',
-            'Switch to the "EU Commitments" tab during Q&A to capture real approvals and export a dated wrap-up immediately.'
-          ],
-          fr: [
-            'Présenter les livrables du 30 janvier 2027 : cliquer sur un élément permet d’actualiser son statut en direct.',
-            'Basculer sur « Engagements UE » pendant les questions pour noter les décisions et exporter le compte-rendu.'
+          needsPush: [
+            'Access to a strong, ready-to-deploy candidate pool specifically to cover replacements rapidly.'
           ]
         },
+        {
+          id: 'haitam',
+          stationRoman: 'IV',
+          name: 'Haitam',
+          photoUrl: '',
+          role: 'Recruitment & EU Presentations Specialist',
+          quote: '“The best customer service turns customers into long-term partners.”',
+          doing: [
+            'Recruitment: candidate screening and qualification calls.',
+            'Presenting qualified candidate profiles directly to the EU.'
+          ],
+          canDo: [
+            'Planification and operational schedule management.',
+            'Contracts creation and quality control.'
+          ],
+          needsPush: [
+            'Access to a strong candidate pool to sustain consistent EU presentations.',
+            'A clear reference point for guidance and decisions in unusual situations.'
+          ]
+        }
+      ],
+      deadline: {
+        isoDate: '2027-01-30',
+        displayDate: '30 January 2027',
+        shortDate: '30 Jan',
+        headlinePrefix: 'Accomplishments Due by',
+        commitmentStatement: 'With a reinforced candidate pool, clear escalation references, and new-hire contacts support, all four specialists reach full end-to-end readiness by 30 January 2027.',
         gates: [
           {
             num: 'GATE I',
-            dateTag: { en: '10 Jan', fr: '10 Janv.' },
-            title: { en: 'Mid-January Alignment', fr: 'Alignement Mi-Janvier' },
-            summary: {
-              en: 'Baseline verification, Q4 audit drafts, and EU tooling & portal access confirmation across the desk.',
-              fr: 'Vérification initiale, brouillons d’audit T4 et confirmation des accès outils & portails UE.'
-            },
-            owners: ['Hamza', 'Nada', 'Haitham']
+            dateTag: '10 Jan',
+            title: 'Candidate Pool & Alignment',
+            summary: 'Strengthen the shared candidate pool, align screening pipelines, and define escalation contacts for unusual cases.',
+            owners: ['Hamza', 'Nada', 'Yousra', 'Haitam']
           },
           {
             num: 'GATE II',
-            dateTag: { en: '20 Jan', fr: '20 Janv.' },
-            title: { en: 'Pre-Submission Review', fr: 'Revue Pré-Soumission' },
-            summary: {
-              en: 'Cross-team compliance audit, visibility dossier sign-off, and automated KPI dashboard validation.',
-              fr: 'Audit croisé de conformité, validation du dossier visibilité et vérification du tableau de bord KPI.'
-            },
-            owners: ['Hamza', 'Yousra', 'Haitham']
+            dateTag: '20 Jan',
+            title: 'Contracts & Planification Expansion',
+            summary: 'Ramp up contract creation/control, planification handoffs, and new-hire contacts workflows alongside backup replacement readiness.',
+            owners: ['Nada', 'Haitam', 'Yousra']
           },
           {
             num: 'FINAL GATE',
-            dateTag: { en: '30 Jan', fr: '30 Janv.' },
-            title: { en: 'Executive Handover & EU Sign-Off', fr: 'Remise Exécutive & Validation UE' },
-            summary: {
-              en: 'Full 4-pillar package delivered at 100% readiness for formal European Commission review.',
-              fr: 'Livraison complète des 4 pôles à 100% de maturité pour revue formelle de la Commission Européenne.'
-            },
-            owners: ['Hamza', 'Nada', 'Yousra', 'Haitham']
+            dateTag: '30 Jan',
+            title: 'Full Team Readiness & EU Sign-Off',
+            summary: 'All four specialists delivering at peak capacity with a strong candidate pool and streamlined support paths.',
+            owners: ['Hamza', 'Nada', 'Yousra', 'Haitam']
           }
         ],
         deliverables: {
           hamza: [
-            { title: { en: 'Finalize Q1 EU Compliance Matrix & Milestone Sign-off Pack', fr: 'Finaliser la Matrice Conformité T1 & Pack de Validation' }, due: 'Jan 20', status: 'in_progress' },
-            { title: { en: 'Complete PRAG Procedural Readiness Brief & Risk Register', fr: 'Finaliser la Note PRAG & Registre des Risques' }, due: 'Jan 30', status: 'needs_push' }
+            { title: 'Sustain end-to-end EU presentations, planification & contract control', due: 'Jan 20', status: 'in_progress' },
+            { title: 'Establish escalation reference playbook for unusual contract & planning cases', due: 'Jan 30', status: 'needs_push' }
           ],
           nada: [
-            { title: { en: 'Close Full Q4/Annual Grant Expenditure Reconciliation Audit File', fr: 'Clôturer le Dossier d’Audit Réconciliation Dépenses T4' }, due: 'Jan 18', status: 'accomplished' },
-            { title: { en: 'Deliver Standardized Multi-Grant Forecast & Variance Report', fr: 'Livrer le Rapport Prévisionnel Multi-Subventions' }, due: 'Jan 30', status: 'needs_push' }
+            { title: 'Deliver consistent screening, calls & presentations to Yasmine Mouhadi', due: 'Jan 18', status: 'accomplished' },
+            { title: 'Expand into planification, contracts control & new-hire contacts creation', due: 'Jan 30', status: 'needs_push' }
           ],
           yousra: [
-            { title: { en: 'Publish Official Q1 EU Desk Visibility Dossier & Partner Newsletter', fr: 'Publier le Dossier Visibilité T1 & Bulletin Partenaires' }, due: 'Jan 22', status: 'in_progress' },
-            { title: { en: 'Launch Standardized EU Outreach & Impact Metrics Framework', fr: 'Lancer le Cadre Standardisé d’Impact & Rayonnement UE' }, due: 'Jan 30', status: 'needs_push' }
+            { title: 'Maintain seamless coverage across EU presentations, planification & contracts', due: 'Jan 22', status: 'in_progress' },
+            { title: 'Build dedicated backup candidate pool for rapid replacement coverage', due: 'Jan 30', status: 'needs_push' }
           ],
-          haitham: [
-            { title: { en: 'Deploy Automated Live KPI Dashboard for Commission Reporting', fr: 'Déployer le Tableau de Bord KPI Automatisé CE' }, due: 'Jan 16', status: 'accomplished' },
-            { title: { en: 'Finalize Digital Archive Verification & M&E Pipeline Audit', fr: 'Finaliser la Vérification Archive Digitale & Pipeline S&E' }, due: 'Jan 30', status: 'in_progress' }
+          haitam: [
+            { title: 'Sustain steady candidate screening, calls & EU presentation pipeline', due: 'Jan 20', status: 'accomplished' },
+            { title: 'Take on planification & contracts control with clear reference support', due: 'Jan 30', status: 'needs_push' }
           ]
-        },
-        commitments: [
-          { id: 'c1', text: 'Confirm EU Funding & Tenders portal training slot for Nada', owner: 'EU Desk', done: false },
-          { id: 'c2', text: 'Approve PRAG & M&E certification enrollment for Hamza & Haitham', owner: 'Management', done: false }
-        ]
+        }
       }
     };
 
     /* ==========================================================================
-       APPLICATION STATE & SYNC CHANNEL
+       APPLICATION STATE
        ========================================================================== */
-    const IS_PRESENTER = new URLSearchParams(window.location.search).get('presenter') === '1';
-    const syncChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('ec_path_excellence_sync') : null;
-
     let appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
-    let pendingSharedDraft = null;
-    let lang = 'en';
-    let currentStop = 0;
-    let euPushActive = false;
+    let hasUnsavedLocalEdits = false;
+    let currentStop = 0; // 0=Prologue, 1..4=Members, 5=Horizon, 6=30 Jan Gate
     let mapModeActive = false;
     let isTransitioning = false;
     let focusedPillar = null;
-    let deadlineView = 'charter'; // 'charter' | 'roadmap' | 'commitments'
+    let deadlineView = 'charter'; // 'charter' | 'roadmap'
     let charterSealed = false;
     let countdownInterval = null;
-
-    let autoPlayActive = false;
-    let autoPlayTimer = null;
-    let autoPlayStart = 0;
-    let autoPlayRaf = null;
     let activeDrawerTab = 'overview';
     let resetConfirmPending = false;
-
-    // Presenter Console timer state
-    let presTimerSec = 0;
-    let presTimerRunning = false;
-    let presTimerInt = null;
+    let showPatVisible = false;
 
     const STATION_COORDS = [
       { x: 320,  y: 480 },
@@ -2922,15 +1969,8 @@
     let stationLengths = [];
 
     /* ==========================================================================
-       HELPERS & BILINGUAL ACCESSORS
+       UTILITIES & UTF-8 BASE64 HELPERS
        ========================================================================== */
-    function L(val) {
-      if (val && typeof val === 'object' && !Array.isArray(val)) {
-        return val[lang] ?? val.en ?? '';
-      }
-      return val ?? '';
-    }
-
     function escapeHTML(str) {
       return String(str ?? '')
         .replace(/&/g, '&amp;')
@@ -2945,144 +1985,280 @@
       toast.textContent = msg;
       toast.classList.add('show');
       clearTimeout(toast._timer);
-      toast._timer = setTimeout(() => toast.classList.remove('show'), 2700);
+      toast._timer = setTimeout(() => toast.classList.remove('show'), 2800);
     }
 
-    function saveData() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
-      broadcastState();
-    }
-
-    function formatIsoToLabels(iso) {
-      const parts = String(iso || '').split('-');
-      if (parts.length !== 3) return { displayEn: '30 January 2027', shortEn: '30 Jan', displayFr: '30 Janvier 2027', shortFr: '30 Janv.' };
-      const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
-      if (isNaN(d.getTime())) return { displayEn: '30 January 2027', shortEn: '30 Jan', displayFr: '30 Janvier 2027', shortFr: '30 Janv.' };
-      const day = d.getDate();
-      const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-      return {
-        displayEn: `${day} ${d.toLocaleString('en-GB', { month: 'long' })} ${d.getFullYear()}`,
-        shortEn: `${day} ${d.toLocaleString('en-GB', { month: 'short' })}`,
-        displayFr: `${day} ${cap(d.toLocaleString('fr-FR', { month: 'long' }))} ${d.getFullYear()}`,
-        shortFr: `${day} ${cap(d.toLocaleString('fr-FR', { month: 'short' }))}`
-      };
-    }
-
-    /* ==========================================================================
-       STARTUP DATA PRECEDENCE: #draft -> localStorage -> ./content.json -> DEFAULT
-       ========================================================================== */
-    function decodeBase64UTF8(b64) {
-      const bin = atob(b64);
-      const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
-      return new TextDecoder().decode(bytes);
-    }
-
-    function encodeBase64UTF8(str) {
+    function encodeUTF8Base64(str) {
       const bytes = new TextEncoder().encode(str);
       let bin = '';
       bytes.forEach(b => { bin += String.fromCharCode(b); });
       return btoa(bin);
     }
 
-    async function loadInitialData() {
-      // 1. Check URL hash #draft=...
-      if (window.location.hash && window.location.hash.startsWith('#draft=')) {
-        try {
-          const encoded = window.location.hash.slice(7);
-          const parsed = JSON.parse(decodeBase64UTF8(encoded));
-          if (parsed && parsed.overview && Array.isArray(parsed.members)) {
-            appData = parsed;
-            pendingSharedDraft = parsed;
-            const banner = document.getElementById('draftBanner');
-            if (banner) banner.classList.add('show');
-            return;
-          }
-        } catch (e) { console.warn('Invalid draft hash'); }
-      }
+    function decodeUTF8Base64(b64) {
+      const bin = atob(b64.replace(/\s/g, ''));
+      const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
 
-      // 2. Check localStorage
+    function formatIsoToLabels(iso) {
+      const parts = String(iso || '').split('-');
+      if (parts.length !== 3) return { displayDate: '30 January 2027', shortDate: '30 Jan' };
+      const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      if (isNaN(d.getTime())) return { displayDate: '30 January 2027', shortDate: '30 Jan' };
+      const day = d.getDate();
+      return {
+        displayDate: `${day} ${d.toLocaleString('en-GB', { month: 'long' })} ${d.getFullYear()}`,
+        shortDate: `${day} ${d.toLocaleString('en-GB', { month: 'short' })}`
+      };
+    }
+
+    /* ==========================================================================
+       GITHUB CONFIG, AUTO-DETECTION & STARTUP DATA LOADING
+       ========================================================================== */
+    function detectGitHubPagesRepo() {
+      const host = window.location.hostname || '';
+      const pathParts = (window.location.pathname || '').split('/').filter(Boolean);
+      if (host.endsWith('.github.io')) {
+        const owner = host.replace('.github.io', '');
+        const repo = pathParts[0] || `${owner}.github.io`;
+        return { owner, repo };
+      }
+      return { owner: '', repo: '' };
+    }
+
+    function loadGitHubConfig() {
+      const detected = detectGitHubPagesRepo();
       try {
-        const saved = localStorage.getItem(STORAGE_KEY);
+        const saved = localStorage.getItem(GH_CONFIG_KEY);
         if (saved) {
           const parsed = JSON.parse(saved);
-          if (parsed && parsed.overview && Array.isArray(parsed.members) && parsed.members.length === 4) {
-            appData = parsed;
-            return;
-          }
+          return {
+            owner: parsed.owner || detected.owner,
+            repo: parsed.repo || detected.repo,
+            branch: parsed.branch || 'main',
+            path: parsed.path || 'content.json',
+            token: parsed.token || ''
+          };
         }
       } catch (e) {}
+      return {
+        owner: detected.owner,
+        repo: detected.repo,
+        branch: 'main',
+        path: 'content.json',
+        token: ''
+      };
+    }
 
-      // 3. Try fetching ./content.json (GitHub Pages external content)
+    function saveGitHubConfig(cfg) {
+      try { localStorage.setItem(GH_CONFIG_KEY, JSON.stringify(cfg)); } catch (e) {}
+    }
+
+    function isValidData(obj) {
+      return obj && obj.overview && Array.isArray(obj.members) && obj.members.length === 4 && obj.deadline;
+    }
+
+    function setDirtyState(isDirty) {
+      hasUnsavedLocalEdits = isDirty;
+      try { localStorage.setItem(DIRTY_KEY, isDirty ? '1' : '0'); } catch (e) {}
+      const dot = document.getElementById('dirtyDot');
+      if (dot) dot.classList.toggle('show', isDirty);
+      const sub = document.getElementById('drawerStatusSub');
+      if (sub) {
+        const lastSaved = localStorage.getItem(GH_LAST_SAVED_KEY);
+        if (isDirty) sub.textContent = 'Unsaved local edits — click Save to GitHub to publish';
+        else if (lastSaved) sub.textContent = `Last saved to GitHub: ${lastSaved}`;
+        else sub.textContent = 'Changes update live & auto-save locally';
+      }
+    }
+
+    function saveLocalEdits() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
+      setDirtyState(true);
+    }
+
+    async function fetchRemoteContent() {
+      const cfg = loadGitHubConfig();
+      // 1. If GitHub owner & repo are configured, fetch live JSON from GitHub Contents API (bypasses CDN delay)
+      if (cfg.owner && cfg.repo) {
+        try {
+          const branch = encodeURIComponent(cfg.branch || 'main');
+          const cleanPath = (cfg.path || 'content.json').replace(/^\/+/, '');
+          const url = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/${cleanPath}?ref=${branch}`;
+          const headers = { 'Accept': 'application/vnd.github+json' };
+          if (cfg.token) headers['Authorization'] = `Bearer ${cfg.token.trim()}`;
+          const res = await fetch(url, { headers, cache: 'no-store' });
+          if (res.ok) {
+            const payload = await res.json();
+            if (payload && payload.content) {
+              const parsed = JSON.parse(decodeUTF8Base64(payload.content));
+              if (isValidData(parsed)) return parsed;
+            }
+          }
+        } catch (e) {
+          console.warn('GitHub API fetch skipped:', e.message);
+        }
+      }
+
+      // 2. Otherwise try fetching ./content.json directly from GitHub Pages
       try {
-        const res = await fetch('./content.json', { cache: 'no-cache' });
+        const res = await fetch(`./content.json?t=${Date.now()}`, { cache: 'no-store' });
         if (res.ok) {
           const parsed = await res.json();
-          if (parsed && parsed.overview && Array.isArray(parsed.members)) {
-            appData = parsed;
-            return;
-          }
+          if (isValidData(parsed)) return parsed;
         }
       } catch (e) {}
 
-      // 4. Fallback to embedded DEFAULT_DATA
-      appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      return null;
     }
 
-    function applySharedDraft() {
-      if (pendingSharedDraft) {
-        saveData();
-        pendingSharedDraft = null;
-        history.replaceState(null, '', window.location.pathname + window.location.search);
-        document.getElementById('draftBanner').classList.remove('show');
-        showToast('Shared draft saved to your browser');
+    async function loadInitialData() {
+      const dirtyFlag = localStorage.getItem(DIRTY_KEY) === '1';
+      let localSaved = null;
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (isValidData(parsed)) localSaved = parsed;
+        }
+      } catch (e) {}
+
+      // If user has unpushed local edits, preserve them
+      if (dirtyFlag && localSaved) {
+        appData = localSaved;
+        setDirtyState(true);
+        return;
+      }
+
+      // Otherwise load live remote content from GitHub / content.json
+      const remote = await fetchRemoteContent();
+      if (remote) {
+        appData = remote;
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
+        setDirtyState(false);
+        return;
+      }
+
+      // Fallback to localSaved or DEFAULT_DATA
+      appData = localSaved || JSON.parse(JSON.stringify(DEFAULT_DATA));
+      setDirtyState(false);
+    }
+
+    async function discardLocalAndReloadFromGitHub() {
+      localStorage.removeItem(STORAGE_KEY);
+      setDirtyState(false);
+      const remote = await fetchRemoteContent();
+      appData = remote || JSON.parse(JSON.stringify(DEFAULT_DATA));
+      renderSVGStations();
+      renderCurrentSlide(true);
+      if (document.getElementById('drawerPanel').classList.contains('open')) renderDrawer();
+      showToast(remote ? 'Reloaded latest content from GitHub' : 'Local edits discarded (using defaults)');
+    }
+
+    async function savePermanentlyToGitHub() {
+      const cfg = loadGitHubConfig();
+      const statusEl = document.getElementById('ghStatusBox');
+      const setStatus = (cls, msg) => {
+        if (statusEl) { statusEl.className = `gh-status-box ${cls}`; statusEl.textContent = msg; }
+      };
+
+      if (!cfg.owner || !cfg.repo || !cfg.token) {
+        if (activeDrawerTab !== 'github') {
+          activeDrawerTab = 'github';
+          renderDrawer();
+        }
+        setTimeout(() => {
+          const box = document.getElementById('ghStatusBox');
+          if (box) {
+            box.className = 'gh-status-box err';
+            box.textContent = 'Please enter your GitHub Username/Owner, Repository Name, and Fine-Grained Personal Access Token first.';
+          }
+        }, 50);
+        showToast('Configure GitHub settings first');
+        return;
+      }
+
+      const owner = cfg.owner.trim();
+      const repo = cfg.repo.trim();
+      const branch = (cfg.branch || 'main').trim();
+      const cleanPath = (cfg.path || 'content.json').trim().replace(/^\/+/, '');
+      const apiUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${cleanPath}`;
+
+      setStatus('info', 'Connecting to GitHub and committing content.json...');
+
+      try {
+        // Step 1: GET current file SHA (404 is fine for first-time creation)
+        let sha = null;
+        const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+          headers: {
+            'Authorization': `Bearer ${cfg.token.trim()}`,
+            'Accept': 'application/vnd.github+json'
+          },
+          cache: 'no-store'
+        });
+
+        if (getRes.ok) {
+          const fileInfo = await getRes.json();
+          sha = fileInfo.sha;
+        } else if (getRes.status !== 404) {
+          const errData = await getRes.json().catch(() => ({}));
+          throw new Error(errData.message || `GitHub lookup failed (${getRes.status})`);
+        }
+
+        // Step 2: PUT updated content.json
+        const body = {
+          message: 'Update European Commission team showcase',
+          content: encodeUTF8Base64(JSON.stringify(appData, null, 2)),
+          branch
+        };
+        if (sha) body.sha = sha;
+
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers: {
+            'Authorization': `Bearer ${cfg.token.trim()}`,
+            'Accept': 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(body)
+        });
+
+        if (!putRes.ok) {
+          const errData = await putRes.json().catch(() => ({}));
+          throw new Error(errData.message || `GitHub commit failed (${putRes.status})`);
+        }
+
+        const stamp = new Date().toLocaleString('en-GB', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+          localStorage.setItem(GH_LAST_SAVED_KEY, stamp);
+        } catch (e) {}
+        setDirtyState(false);
+
+        setStatus('ok', `Saved permanently to GitHub (${stamp}). Every visitor now sees your latest changes.`);
+        showToast('Saved permanently to GitHub');
+        if (activeDrawerTab === 'github') {
+          const dirtyBanner = document.getElementById('localDirtyBanner');
+          if (dirtyBanner) dirtyBanner.style.display = 'none';
+        }
+      } catch (err) {
+        setStatus('err', `Save failed: ${err.message}. Verify repo name, branch, and that your Fine-Grained Token has Contents: Read and write.`);
+        showToast('GitHub save failed — see details');
       }
     }
 
-    function dismissDraftBanner() {
-      document.getElementById('draftBanner').classList.remove('show');
+    function quickSaveToGitHub() {
+      const cfg = loadGitHubConfig();
+      if (!cfg.owner || !cfg.repo || !cfg.token) {
+        activeDrawerTab = 'github';
+        renderDrawer();
+      }
+      savePermanentlyToGitHub();
     }
 
     /* ==========================================================================
-       DUAL-SCREEN PRESENTER SYNC (BroadcastChannel + localStorage fallback)
-       ========================================================================== */
-    function broadcastState() {
-      const payload = { type: 'SYNC_STATE', currentStop, lang, euPushActive, mapModeActive, ts: Date.now() };
-      if (syncChannel) syncChannel.postMessage(payload);
-      try { localStorage.setItem('ec_sync_ping', JSON.stringify(payload)); } catch (e) {}
-    }
-
-    function handleIncomingSync(msg) {
-      if (!msg || msg.type !== 'SYNC_STATE') return;
-      if (IS_PRESENTER) {
-        currentStop = msg.currentStop;
-        lang = msg.lang;
-        euPushActive = msg.euPushActive;
-        mapModeActive = msg.mapModeActive;
-        renderPresenterConsole();
-      } else {
-        if (msg.lang !== lang) { lang = msg.lang; applyLanguageChrome(); renderSVGStations(); renderCurrentSlide(true); }
-        if (msg.euPushActive !== euPushActive) { euPushActive = msg.euPushActive; applyEuPushChrome(); renderCurrentSlide(true); }
-        if (msg.mapModeActive !== mapModeActive) { setMapMode(msg.mapModeActive); }
-        if (msg.currentStop !== currentStop) { goToStop(msg.currentStop, true); }
-      }
-    }
-
-    if (syncChannel) syncChannel.onmessage = (e) => handleIncomingSync(e.data);
-    window.addEventListener('storage', (e) => {
-      if (e.key === 'ec_sync_ping' && e.newValue) {
-        try { handleIncomingSync(JSON.parse(e.newValue)); } catch {}
-      }
-    });
-
-    function openPresenterConsole() {
-      const url = `${window.location.pathname}?presenter=1`;
-      window.open(url, 'ec_presenter', 'width=1160,height=740');
-      setTimeout(broadcastState, 500);
-      showToast('Presenter Console opened');
-    }
-
-    /* ==========================================================================
-       SVG ROAD INITIALIZATION, CAMERA GLIDE & BIRD'S-EYE MAP
+       2D PANORAMIC SVG ROAD INITIALIZATION, CAMERA GLIDE & BIRD'S-EYE MAP
        ========================================================================== */
     function initRoadSVG() {
       const path = document.getElementById('roadPathLit');
@@ -3104,6 +2280,7 @@
       path.style.strokeDasharray = `${roadTotalLength}`;
       path.style.strokeDashoffset = `${roadTotalLength}`;
 
+      // 12-star golden EU halo around Celestial Astrolabe Gate
       const halo = document.getElementById('gateStarsHalo');
       let starMarkup = '';
       for (let i = 0; i < 12; i++) {
@@ -3127,7 +2304,7 @@
         let labelText = 'PROLOGUE';
         if (idx >= 1 && idx <= 4) labelText = `0${idx} • ${appData.members[idx - 1].name.toUpperCase()}`;
         else if (idx === 5) labelText = 'HORIZON';
-        else if (idx === 6) labelText = `${String(L(appData.deadline.shortDate) || '30 JAN').toUpperCase()} • GATE`;
+        else if (idx === 6) labelText = `${String(appData.deadline.shortDate || '30 JAN').toUpperCase()} • GATE`;
 
         const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
         g.setAttribute('class', 'station-group');
@@ -3164,17 +2341,17 @@
       const tt = document.getElementById('mapTooltip');
       let eyebrow = `STATION 0${idx}`, name = '', role = '', push = '';
       if (idx === 0) {
-        eyebrow = 'START'; name = 'Prologue'; role = L(appData.overview.titleAccent); push = L(appData.overview.subtitle).slice(0, 95) + '…';
+        eyebrow = 'START'; name = 'Prologue'; role = appData.overview.titleAccent; push = appData.overview.subtitle.slice(0, 96) + '…';
       } else if (idx >= 1 && idx <= 4) {
         const m = appData.members[idx - 1];
         eyebrow = `STATION 0${idx} • MILESTONE ${m.stationRoman}`;
         name = m.name;
-        role = L(m.role);
-        push = (L(m.needsPush)[0] || '');
+        role = m.role;
+        push = (m.needsPush || [])[0] || '';
       } else if (idx === 5) {
-        eyebrow = 'OVERVIEW'; name = 'Collective Horizon'; role = L(appData.overview.closingTitle); push = '4/4 Active Specialists • Strategic Roadmap';
+        eyebrow = 'COLLECTIVE HORIZON'; name = 'Team Overview'; role = appData.overview.closingTitle; push = '4 / 4 Dedicated Specialists • Unified Support Roadmap';
       } else {
-        eyebrow = 'FINAL GATE'; name = L(appData.deadline.displayDate); role = L(appData.deadline.headlinePrefix); push = L(appData.deadline.commitmentStatement);
+        eyebrow = 'FINAL GATE'; name = appData.deadline.displayDate; role = appData.deadline.headlinePrefix; push = appData.deadline.commitmentStatement;
       }
       tt.innerHTML = `
         <div class="map-tt-eyebrow">${escapeHTML(eyebrow)}</div>
@@ -3188,8 +2365,8 @@
 
     function moveMapTooltip(ev) {
       const tt = document.getElementById('mapTooltip');
-      tt.style.left = `${Math.max(140, Math.min(window.innerWidth - 140, ev.clientX))}px`;
-      tt.style.top = `${Math.max(140, ev.clientY)}px`;
+      tt.style.left = `${Math.max(145, Math.min(window.innerWidth - 145, ev.clientX))}px`;
+      tt.style.top = `${Math.max(145, ev.clientY)}px`;
     }
 
     function hideMapTooltip() {
@@ -3201,11 +2378,9 @@
     function setMapMode(active) {
       mapModeActive = active;
       document.body.classList.toggle('map-mode', mapModeActive);
-      const btn = document.getElementById('mapBtn');
-      if (btn) btn.classList.toggle('active', mapModeActive);
+      document.getElementById('mapBtn')?.classList.toggle('active', mapModeActive);
       if (!mapModeActive) hideMapTooltip();
       updateCamera(currentStop, false);
-      broadcastState();
     }
 
     function updateCamera(stopIdx, instant = false) {
@@ -3261,68 +2436,6 @@
     }
 
     /* ==========================================================================
-       BESPOKE MEMBER MICRO-WIDGETS
-       ========================================================================== */
-    function renderMemberWidgetHTML(m) {
-      if (m.widgetType === 'compliance') {
-        const segs = Array.from({ length: 15 }, (_, i) => `<div class="hamza-seg ${i < 14 ? 'done' : ''}"></div>`).join('');
-        return `
-          <div class="member-widget-box">
-            <div class="widget-title"><span>MILESTONES</span><span class="widget-stat-highlight">14/15 • 100% PRAG</span></div>
-            <div class="hamza-seg-bar">${segs}</div>
-            <div style="font-size:10px; color:var(--text-muted); font-family:var(--font-mono);">ON-TIME DELIVERY TRACKER</div>
-          </div>
-        `;
-      }
-      if (m.widgetType === 'finance') {
-        return `
-          <div class="member-widget-box">
-            <div class="widget-title"><span>AUDIT ACCURACY</span><span class="widget-stat-highlight">99.8%</span></div>
-            <svg viewBox="0 0 180 34" width="180" height="34" style="display:block;">
-              <defs>
-                <linearGradient id="finGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#3CD0A0" stop-opacity="0.35" />
-                  <stop offset="100%" stop-color="#3CD0A0" stop-opacity="0" />
-                </linearGradient>
-              </defs>
-              <path d="M 4 26 L 34 22 L 66 24 L 98 14 L 134 11 L 174 6 L 174 34 L 4 34 Z" fill="url(#finGrad)" />
-              <path d="M 4 26 L 34 22 L 66 24 L 98 14 L 134 11 L 174 6" fill="none" stroke="#3CD0A0" stroke-width="2" stroke-linecap="round" />
-              <circle cx="174" cy="6" r="3.2" fill="#F6DA8B" />
-            </svg>
-          </div>
-        `;
-      }
-      if (m.widgetType === 'comms') {
-        return `
-          <div class="member-widget-box">
-            <div class="widget-title"><span>OUTREACH IMPACT</span><span class="widget-stat-highlight">EU VISIBILITY</span></div>
-            <div class="yousra-badges">
-              <div class="yousra-mini-pill"><div class="yousra-mini-num">18</div><div class="yousra-mini-lbl">${lang === 'fr' ? 'Notes' : 'Briefs'}</div></div>
-              <div class="yousra-mini-pill"><div class="yousra-mini-num">12</div><div class="yousra-mini-lbl">${lang === 'fr' ? 'Parten.' : 'Partners'}</div></div>
-              <div class="yousra-mini-pill"><div class="yousra-mini-num">96%</div><div class="yousra-mini-lbl">${lang === 'fr' ? 'Clarté' : 'Clarity'}</div></div>
-            </div>
-          </div>
-        `;
-      }
-      // Haitham: 4-axis mini SVG radar
-      return `
-        <div class="member-widget-box" style="display:flex; align-items:center; gap:10px;">
-          <svg viewBox="0 0 80 80" width="54" height="54" style="flex-shrink:0;">
-            <polygon points="40,8 72,40 40,72 8,40" fill="none" stroke="rgba(217,179,95,0.22)" stroke-width="1" />
-            <polygon points="40,20 60,40 40,60 20,40" fill="none" stroke="rgba(217,179,95,0.16)" stroke-width="1" />
-            <line x1="40" y1="8" x2="40" y2="72" stroke="rgba(217,179,95,0.18)" stroke-width="0.8" />
-            <line x1="8" y1="40" x2="72" y2="40" stroke="rgba(217,179,95,0.18)" stroke-width="0.8" />
-            <polygon points="40,12 68,40 40,64 ${euPushActive ? '12' : '22'},40" fill="rgba(60,208,160,0.28)" stroke="#3CD0A0" stroke-width="1.6" />
-          </svg>
-          <div>
-            <div class="widget-title" style="margin-bottom:3px;"><span>DIGITAL RADAR</span></div>
-            <div style="font-size:10px; line-height:1.4; color:var(--text-muted); font-family:var(--font-mono);">Data • KPIs<br/>Auto • M&amp;E</div>
-          </div>
-        </div>
-      `;
-    }
-
-    /* ==========================================================================
        SLIDE RENDERERS (STOPS 0–6)
        ========================================================================== */
     function buildConstellationSVG() {
@@ -3342,7 +2455,6 @@
     }
 
     function renderPrologueHTML() {
-      const t = UI[lang];
       const ov = appData.overview;
       const dl = appData.deadline;
       const chips = appData.members.map((m, i) => `
@@ -3355,23 +2467,23 @@
       return `
         <section class="prologue-card">
           <div class="constellation-wrap stagger-item stagger-1">${buildConstellationSVG()}</div>
-          <div class="eyebrow-tag stagger-item stagger-1">${escapeHTML(L(ov.eyebrow))}</div>
+          <div class="eyebrow-tag stagger-item stagger-1">${escapeHTML(ov.eyebrow)}</div>
           <h1 class="prologue-title stagger-item stagger-2">
-            ${escapeHTML(L(ov.titleMain))}<br />
-            <span class="gold-accent">${escapeHTML(L(ov.titleAccent))}</span>
+            ${escapeHTML(ov.titleMain)}<br />
+            <span class="gold-accent">${escapeHTML(ov.titleAccent)}</span>
           </h1>
-          <p class="prologue-subtitle stagger-item stagger-3">${escapeHTML(L(ov.subtitle))}</p>
+          <p class="prologue-subtitle stagger-item stagger-3">${escapeHTML(ov.subtitle)}</p>
           <div class="roster-chips stagger-item stagger-4">${chips}</div>
           <div class="stagger-item stagger-4">
             <button class="prologue-deadline-badge" onclick="goToStop(6)">
               <span>✦</span>
-              <span>${escapeHTML(t.targetBadge)} ${escapeHTML(L(dl.displayDate))}</span>
+              <span>TARGET DEADLINE: ${escapeHTML(dl.displayDate.toUpperCase())}</span>
               <span>→</span>
             </button>
           </div>
           <div class="stagger-item stagger-5">
             <button class="cta-journey" onclick="goToStop(1)">
-              <span>${escapeHTML(t.beginJourney)}</span>
+              <span>Begin the Journey</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
             </button>
           </div>
@@ -3380,21 +2492,11 @@
     }
 
     function renderMemberHTML(index) {
-      const t = UI[lang];
       const m = appData.members[index];
       const initials = (m.name || 'TM').trim().slice(0, 2).toUpperCase();
-      const projAutonomy = Math.min(100, Number(m.autonomy) + Number(m.autonomyLift || 12));
-      const shownAutonomy = euPushActive ? projAutonomy : m.autonomy;
-
       const avatarInner = m.photoUrl
         ? `<img class="monogram-photo" src="${escapeHTML(m.photoUrl)}" alt="${escapeHTML(m.name)}" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" /><span class="monogram-letters" style="display:none;">${escapeHTML(initials)}</span>`
         : `<span class="monogram-letters">${escapeHTML(initials)}</span>`;
-
-      const proofChips = (m.proofs || []).map((p, pi) => `
-        <button class="proof-chip-btn" onclick="openProofModal(${index}, ${pi})">
-          <span>✦</span><span>${escapeHTML(L(p.chip))}</span>
-        </button>
-      `).join('');
 
       return `
         <section class="member-spotlight">
@@ -3410,133 +2512,80 @@
               <div>
                 <div class="member-meta-tag">STATION 0${index + 1} / 04 • MILESTONE ${escapeHTML(m.stationRoman)}</div>
                 <h2 class="member-name">${escapeHTML(m.name)}</h2>
-                <div class="member-role">${escapeHTML(L(m.role))}</div>
+                <div class="member-role">${escapeHTML(m.role)}</div>
               </div>
             </div>
-            <div class="member-header-right">
-              <p class="member-quote">${escapeHTML(L(m.quote))}</p>
-              ${renderMemberWidgetHTML(m)}
+            <div class="member-quote-box">
+              <p class="member-quote">${escapeHTML(m.quote)}</p>
             </div>
           </div>
 
           <div class="pillars-grid" id="pillarsGrid">
             <article class="pillar-card stagger-item stagger-2" data-pillar="delivery" onclick="togglePillarFocus('delivery')">
               <div class="pillar-top">
-                <span class="pillar-badge">${escapeHTML(t.inMotion)}</span>
-                <span class="pillar-focus-hint">${escapeHTML(t.clickFocus)}</span>
+                <span class="pillar-badge">In Motion</span>
+                <span class="pillar-focus-hint">Click to spotlight</span>
               </div>
-              <h3 class="pillar-heading">${escapeHTML(t.doingTitle)}</h3>
-              <ul class="pillar-list">${(L(m.doing) || []).map(i => `<li>${escapeHTML(i)}</li>`).join('')}</ul>
+              <h3 class="pillar-heading">What They Are Doing</h3>
+              <ul class="pillar-list">${(m.doing || []).map(i => `<li>${escapeHTML(i)}</li>`).join('')}</ul>
             </article>
 
             <article class="pillar-card stagger-item stagger-3" data-pillar="strength" onclick="togglePillarFocus('strength')">
               <div class="pillar-top">
-                <span class="pillar-badge">${escapeHTML(t.provenValue)}</span>
-                <span class="pillar-focus-hint">${escapeHTML(t.clickFocus)}</span>
+                <span class="pillar-badge">Proven Capability</span>
+                <span class="pillar-focus-hint">Click to spotlight</span>
               </div>
-              <h3 class="pillar-heading">${escapeHTML(t.canDoTitle)}</h3>
-              <ul class="pillar-list">${(L(m.canDo) || []).map(i => `<li>${escapeHTML(i)}</li>`).join('')}</ul>
+              <h3 class="pillar-heading">What They Can Do</h3>
+              <ul class="pillar-list">${(m.canDo || []).map(i => `<li>${escapeHTML(i)}</li>`).join('')}</ul>
             </article>
 
-            <article class="pillar-card stagger-item stagger-4 ${euPushActive ? 'push-unlocked' : ''}" data-pillar="push" onclick="togglePillarFocus('push')">
+            <article class="pillar-card stagger-item stagger-4" data-pillar="push" onclick="togglePillarFocus('push')">
               <div class="pillar-top">
-                <span class="pillar-badge">${escapeHTML(euPushActive ? t.unlockedPush : t.strategicPush)}</span>
-                <span class="pillar-focus-hint">${escapeHTML(t.clickFocus)}</span>
+                <span class="pillar-badge">Support Needed</span>
+                <span class="pillar-focus-hint">Click to spotlight</span>
               </div>
-              <h3 class="pillar-heading">${escapeHTML(t.pushTitle)}</h3>
-              <ul class="pillar-list">${(L(m.needsPush) || []).map(i => `<li>${escapeHTML(i)}</li>`).join('')}</ul>
-              ${euPushActive ? `<div class="push-outcome-box">✦ ${escapeHTML(L(m.pushOutcome))}</div>` : ''}
+              <h3 class="pillar-heading">Where a Push Helps</h3>
+              <ul class="pillar-list">${(m.needsPush || []).map(i => `<li>${escapeHTML(i)}</li>`).join('')}</ul>
             </article>
-          </div>
-
-          <div class="member-bottom-bar stagger-item stagger-5">
-            <div class="metric-item">
-              <div class="metric-header">
-                <span>${escapeHTML(t.dedication)}</span>
-                <span class="metric-value">${m.dedication}%</span>
-              </div>
-              <div class="metric-track"><div class="metric-fill gold" data-target="${m.dedication}"></div></div>
-            </div>
-
-            <div class="metric-item">
-              <div class="metric-header">
-                <span>${escapeHTML(euPushActive ? t.projectedAutonomy : t.autonomy)}</span>
-                <span class="metric-value ${euPushActive ? 'boosted' : ''}">
-                  ${euPushActive ? `${m.autonomy}% → ${projAutonomy}% (+${projAutonomy - m.autonomy}%)` : `${m.autonomy}%`}
-                </span>
-              </div>
-              <div class="metric-track"><div class="metric-fill emerald" data-target="${shownAutonomy}"></div></div>
-            </div>
-
-            <div class="proof-chips-wrap">${proofChips}</div>
           </div>
         </section>
       `;
     }
 
-    function openProofModal(memberIdx, proofIdx) {
-      const m = appData.members[memberIdx];
-      const p = (m.proofs || [])[proofIdx];
-      if (!p) return;
-      const t = UI[lang];
-      const box = document.getElementById('proofModalContent');
-      box.innerHTML = `
-        <div class="proof-modal-top">
-          <div>
-            <div class="proof-verified-pill">✓ ${escapeHTML(t.verifiedEvidence)} • ${escapeHTML(m.name)}</div>
-            <h3 class="proof-modal-title">${escapeHTML(L(p.title))}</h3>
-          </div>
-          <button class="icon-small-btn" onclick="closeProofModal()">✕</button>
-        </div>
-        <div class="proof-metric-banner">${escapeHTML(L(p.metric))}</div>
-        <p class="proof-modal-summary">${escapeHTML(L(p.summary))}</p>
-        ${p.imageUrl ? `<img class="proof-modal-img" src="${escapeHTML(p.imageUrl)}" alt="Evidence" onerror="this.style.display='none'" />` : ''}
-        <blockquote class="proof-modal-quote">${escapeHTML(L(p.quote))}</blockquote>
-      `;
-      document.getElementById('proofModalBackdrop').classList.add('open');
-    }
-
-    function closeProofModal() {
-      document.getElementById('proofModalBackdrop').classList.remove('open');
-    }
-
     function renderHorizonHTML() {
-      const t = UI[lang];
       const ov = appData.overview;
-      const avgDed = Math.round(appData.members.reduce((s, m) => s + Number(m.dedication || 0), 0) / 4);
-      const avgAuto = Math.round(appData.members.reduce((s, m) => s + Number(m.autonomy || 0), 0) / 4);
-      const avgProj = Math.round(appData.members.reduce((s, m) => s + Math.min(100, Number(m.autonomy || 0) + Number(m.autonomyLift || 12)), 0) / 4);
-
       const cards = appData.members.map((m, i) => `
         <div class="horizon-member-mini" onclick="goToStop(${i + 1})">
           <div class="horizon-mini-name">${escapeHTML(m.name)}</div>
-          <div class="horizon-mini-role">${escapeHTML(L(m.role))}</div>
-          <div class="horizon-mini-push"><strong>${lang === 'fr' ? 'Levier :' : 'Key Push:'}</strong> ${escapeHTML((L(m.needsPush) || [])[0] || '')}</div>
+          <div class="horizon-mini-role">${escapeHTML(m.role)}</div>
+          <div class="horizon-mini-push"><strong>Support Needed:</strong> ${escapeHTML((m.needsPush || [])[0] || '')}</div>
         </div>
       `).join('');
 
       return `
         <section class="horizon-card">
           <div class="horizon-header stagger-item stagger-1">
-            <div class="eyebrow-tag">${escapeHTML(t.horizonEyebrow)}</div>
-            <h2 class="horizon-title">${escapeHTML(L(ov.closingTitle))}</h2>
-            <p class="horizon-desc">${escapeHTML(L(ov.closingMessage))}</p>
+            <div class="eyebrow-tag">COLLECTIVE HORIZON • UNIFIED TEAM OVERVIEW</div>
+            <h2 class="horizon-title">${escapeHTML(ov.closingTitle)}</h2>
+            <p class="horizon-desc">${escapeHTML(ov.closingMessage)}</p>
           </div>
 
           <div class="horizon-grid stagger-item stagger-2">${cards}</div>
 
           <div class="horizon-footer stagger-item stagger-3">
-            <div class="horizon-kpis">
-              <div class="kpi-box"><span class="kpi-num">4 / 4</span><span class="kpi-label">${escapeHTML(t.activeSpec)}</span></div>
-              <div class="kpi-box"><span class="kpi-num">${avgDed}%</span><span class="kpi-label">${escapeHTML(t.avgDed)}</span></div>
-              <div class="kpi-box">
-                <span class="kpi-num ${euPushActive ? 'projected' : ''}">${euPushActive ? `${avgAuto}% → ${avgProj}%` : `${avgAuto}%`}</span>
-                <span class="kpi-label">${escapeHTML(t.avgAuto)}</span>
+            <div class="horizon-highlights">
+              <div class="hl-box">
+                <span class="hl-num">4 / 4</span>
+                <span class="hl-label">Dedicated Specialists</span>
+              </div>
+              <div class="hl-box">
+                <span class="hl-num">${escapeHTML(appData.deadline.displayDate)}</span>
+                <span class="hl-label">Target Gate</span>
               </div>
             </div>
 
-            <button class="cta-journey" onclick="goToStop(6)" style="padding: 11px 24px; font-size: 13px;">
-              <span>${escapeHTML(t.advanceDeadline)} (${escapeHTML(L(appData.deadline.shortDate))})</span>
+            <button class="cta-journey" onclick="goToStop(6)" style="padding: 12px 26px; font-size: 13px;">
+              <span>Advance to ${escapeHTML(appData.deadline.shortDate)} Deadline →</span>
             </button>
           </div>
         </section>
@@ -3544,7 +2593,7 @@
     }
 
     /* ==========================================================================
-       STOP 6: DEADLINE CITADEL + LIVE EU COMMITMENTS
+       STOP 6: TARGET DEADLINE GATE — 30 JANUARY 2027
        ========================================================================== */
     function computeReadiness() {
       const all = [];
@@ -3552,22 +2601,20 @@
       if (!all.length) return 100;
       let score = 0;
       all.forEach(d => {
-        if (euPushActive || d.status === 'accomplished') score += 1;
+        if (d.status === 'accomplished') score += 1;
         else if (d.status === 'in_progress') score += 0.55;
         else score += 0.15;
       });
       return Math.round((score / all.length) * 100);
     }
 
-    function statusMeta(status, boosted) {
-      if (boosted) return { cls: 'status-accomplished', label: lang === 'fr' ? '✓ Projeté 100%' : '✓ Projected 100%' };
-      if (status === 'accomplished') return { cls: 'status-accomplished', label: lang === 'fr' ? '✓ Accompli' : '✓ Accomplished' };
-      if (status === 'in_progress') return { cls: 'status-in_progress', label: lang === 'fr' ? '● En Cours' : '● In Progress' };
-      return { cls: 'status-needs_push', label: lang === 'fr' ? '↗ Appui UE' : '↗ Needs EU Push' };
+    function statusMeta(status) {
+      if (status === 'accomplished') return { cls: 'status-accomplished', label: '✓ Accomplished' };
+      if (status === 'in_progress') return { cls: 'status-in_progress', label: '● In Progress' };
+      return { cls: 'status-needs_push', label: '↗ Needs Support' };
     }
 
     function renderDeadlineHTML() {
-      const t = UI[lang];
       const dl = appData.deadline;
       const readiness = computeReadiness();
       const dashOffset = (94.25 * (1 - readiness / 100)).toFixed(1);
@@ -3583,16 +2630,15 @@
                 <div class="charter-avatar">${escapeHTML(initials)}</div>
                 <div style="min-width:0;">
                   <div class="charter-member-name">${escapeHTML(m.name)}</div>
-                  <div class="charter-member-role">${escapeHTML(L(m.role))}</div>
+                  <div class="charter-member-role">${escapeHTML(m.role)}</div>
                 </div>
               </div>
               <div class="deliverable-list">
                 ${list.map((item, idx) => {
-                  const isBoosted = euPushActive && item.status !== 'accomplished';
-                  const sm = statusMeta(item.status, isBoosted);
+                  const sm = statusMeta(item.status);
                   return `
-                    <div class="deliverable-item ${isBoosted ? 'boosted' : ''}" onclick="cycleDeliverableStatus('${m.id}', ${idx})" title="Click to cycle status">
-                      <div class="deliv-title">${escapeHTML(L(item.title))}</div>
+                    <div class="deliverable-item" onclick="cycleDeliverableStatus('${m.id}', ${idx})" title="Click to cycle status">
+                      <div class="deliv-title">${escapeHTML(item.title)}</div>
                       <div class="deliv-meta">
                         <span class="deliv-status-pill ${sm.cls}">${sm.label}</span>
                         <span class="deliv-due-tag">${escapeHTML(item.due)}</span>
@@ -3605,48 +2651,22 @@
           `;
         }).join('');
         mainContent = `<div class="charter-grid stagger-item stagger-3">${cards}</div>`;
-      } else if (deadlineView === 'roadmap') {
+      } else {
         mainContent = `
           <div class="roadmap-track-wrap stagger-item stagger-3">
             <div class="roadmap-rail"></div>
             <div class="roadmap-gates-grid">
-              ${dl.gates.map((g, i) => `
+              ${(dl.gates || []).map((g, i) => `
                 <div class="gate-card ${i === dl.gates.length - 1 ? 'final-gate' : ''}">
                   <div class="gate-node-row">
                     <span class="gate-num-lbl">${escapeHTML(g.num)}</span>
-                    <span class="gate-date-badge">${escapeHTML(L(g.dateTag))}</span>
+                    <span class="gate-date-badge">${escapeHTML(g.dateTag)}</span>
                   </div>
-                  <div class="gate-title">${escapeHTML(L(g.title))}</div>
-                  <p class="gate-summary">${escapeHTML(L(g.summary))}</p>
+                  <div class="gate-title">${escapeHTML(g.title)}</div>
+                  <p class="gate-summary">${escapeHTML(g.summary)}</p>
                   <div class="gate-owners">${(g.owners || []).map(o => `<span class="owner-pill">${escapeHTML(o)}</span>`).join('')}</div>
                 </div>
               `).join('')}
-            </div>
-          </div>
-        `;
-      } else {
-        const commits = dl.commitments || [];
-        mainContent = `
-          <div class="commitments-panel stagger-item stagger-3">
-            <div class="commit-add-row">
-              <input id="newCommitText" class="field-input" placeholder="${escapeHTML(t.addCommitPlaceholder)}" onkeydown="if(event.key==='Enter') addCommitment()" />
-              <input id="newCommitOwner" class="field-input" placeholder="${escapeHTML(t.ownerPlaceholder)}" onkeydown="if(event.key==='Enter') addCommitment()" />
-              <button class="util-btn primary-util" onclick="addCommitment()">${escapeHTML(t.addBtn)}</button>
-            </div>
-            <div class="commit-list">
-              ${commits.map((c, ci) => `
-                <div class="commit-item ${c.done ? 'done' : ''}">
-                  <div class="commit-left" onclick="toggleCommitment(${ci})">
-                    <span class="commit-check">${c.done ? '✓' : ''}</span>
-                    <span class="commit-text">${escapeHTML(c.text)}</span>
-                  </div>
-                  <span class="owner-pill">${escapeHTML(c.owner || 'EU Desk')}</span>
-                  <button class="icon-small-btn" onclick="removeCommitment(${ci})" title="Remove">✕</button>
-                </div>
-              `).join('')}
-            </div>
-            <div style="display:flex; justify-content:flex-end;">
-              <button class="util-btn" onclick="exportCommitmentsMarkdown()">⬇ ${escapeHTML(t.exportMd)}</button>
             </div>
           </div>
         `;
@@ -3666,8 +2686,8 @@
                 <circle cx="30" cy="30" r="5" fill="#F6DA8B" />
               </svg>
               <div>
-                <div class="deadline-eyebrow">${escapeHTML(t.deadlineEyebrow)}</div>
-                <h2 class="deadline-title">${escapeHTML(L(dl.headlinePrefix))} <em>${escapeHTML(L(dl.displayDate))}</em></h2>
+                <div class="deadline-eyebrow">FINAL ROAD MILESTONE • TARGET DEADLINE GATE</div>
+                <h2 class="deadline-title">${escapeHTML(dl.headlinePrefix)} <em>${escapeHTML(dl.displayDate)}</em></h2>
               </div>
             </div>
             <div class="chronometer-wrap" id="chronometerWrap"></div>
@@ -3675,25 +2695,20 @@
 
           <div class="deadline-toolbar stagger-item stagger-2">
             <div class="segmented-toggle">
-              <button class="seg-btn ${deadlineView === 'charter' ? 'active' : ''}" onclick="setDeadlineView('charter')">${escapeHTML(t.tabCharter)}</button>
-              <button class="seg-btn ${deadlineView === 'roadmap' ? 'active' : ''}" onclick="setDeadlineView('roadmap')">${escapeHTML(t.tabRoadmap)}</button>
-              <button class="seg-btn ${deadlineView === 'commitments' ? 'active' : ''}" onclick="setDeadlineView('commitments')">${escapeHTML(t.tabCommitments)} (${(dl.commitments || []).length})</button>
+              <button class="seg-btn ${deadlineView === 'charter' ? 'active' : ''}" onclick="setDeadlineView('charter')">Deliverable Charter</button>
+              <button class="seg-btn ${deadlineView === 'roadmap' ? 'active' : ''}" onclick="setDeadlineView('roadmap')">Weekly Roadmap</button>
             </div>
 
-            <div class="readiness-cluster">
-              <div class="readiness-ring-box">
-                <svg class="readiness-svg" viewBox="0 0 36 36">
-                  <circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3" />
-                  <circle cx="18" cy="18" r="15" fill="none"
-                          stroke="${euPushActive ? '#3CD0A0' : '#F6DA8B'}"
-                          stroke-width="3" stroke-linecap="round"
-                          stroke-dasharray="94.25" stroke-dashoffset="${dashOffset}"
-                          style="transition: stroke-dashoffset 0.6s ease;" />
-                </svg>
-                <div>
-                  <div class="readiness-pct" style="${euPushActive ? 'color:var(--pillar-strength);' : ''}">${readiness}%</div>
-                  <div class="readiness-sub">${escapeHTML(euPushActive ? t.projReadiness : t.currReadiness)}</div>
-                </div>
+            <div class="readiness-ring-box">
+              <svg class="readiness-svg" viewBox="0 0 36 36">
+                <circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3" />
+                <circle cx="18" cy="18" r="15" fill="none" stroke="#F6DA8B" stroke-width="3" stroke-linecap="round"
+                        stroke-dasharray="94.25" stroke-dashoffset="${dashOffset}"
+                        style="transition: stroke-dashoffset 0.6s ease;" />
+              </svg>
+              <div>
+                <div class="readiness-pct">${readiness}%</div>
+                <div class="readiness-sub">Charter Readiness</div>
               </div>
             </div>
           </div>
@@ -3701,10 +2716,10 @@
           ${mainContent}
 
           <div class="deadline-footer stagger-item stagger-4">
-            <p class="commitment-statement">${escapeHTML(L(dl.commitmentStatement))}</p>
+            <p class="commitment-statement">${escapeHTML(dl.commitmentStatement)}</p>
             <div class="deadline-actions">
-              <button class="util-btn primary-util" onclick="sealCharter()" style="height:36px; padding:0 16px;">${escapeHTML(t.sealCharter)}</button>
-              <button class="cta-journey" onclick="goToStop(0)" style="padding:9px 20px; font-size:12px;">${escapeHTML(t.restart)}</button>
+              <button class="util-btn primary-util" onclick="sealCharter()" style="height:36px; padding:0 16px;">✦ Seal Charter</button>
+              <button class="cta-journey" onclick="goToStop(0)" style="padding:9px 20px; font-size:12px;">Restart Journey</button>
             </div>
           </div>
         </section>
@@ -3724,7 +2739,7 @@
       const h = Math.floor((diff % 86400000) / 3600000);
       const m = Math.floor((diff % 3600000) / 60000);
       const s = Math.floor((diff % 60000) / 1000);
-      const lbls = lang === 'fr' ? ['Jours', 'Heures', 'Mins', 'Secs'] : ['Days', 'Hours', 'Mins', 'Secs'];
+      const lbls = ['Days', 'Hours', 'Mins', 'Secs'];
       wrap.innerHTML = [d, h, m, s].map((v, i) => `
         <div class="chrono-unit"><div class="chrono-num">${String(v).padStart(2, '0')}</div><div class="chrono-lbl">${lbls[i]}</div></div>
       `).join('');
@@ -3737,45 +2752,8 @@
       if (!list || !list[idx]) return;
       const order = ['accomplished', 'in_progress', 'needs_push'];
       list[idx].status = order[(order.indexOf(list[idx].status) + 1) % order.length];
-      saveData();
+      saveLocalEdits();
       renderCurrentSlide(true);
-    }
-
-    function addCommitment() {
-      const textEl = document.getElementById('newCommitText');
-      const ownerEl = document.getElementById('newCommitOwner');
-      const text = (textEl?.value || '').trim();
-      if (!text) return;
-      if (!appData.deadline.commitments) appData.deadline.commitments = [];
-      appData.deadline.commitments.push({ id: 'c' + Date.now(), text, owner: (ownerEl?.value || '').trim() || 'EU Desk', done: false });
-      saveData();
-      renderCurrentSlide(true);
-    }
-
-    function toggleCommitment(ci) {
-      appData.deadline.commitments[ci].done = !appData.deadline.commitments[ci].done;
-      saveData();
-      renderCurrentSlide(true);
-    }
-
-    function removeCommitment(ci) {
-      appData.deadline.commitments.splice(ci, 1);
-      saveData();
-      renderCurrentSlide(true);
-    }
-
-    function exportCommitmentsMarkdown() {
-      const dateStr = new Date().toISOString().slice(0, 10);
-      const lines = [
-        `# European Commission Desk — Meeting Wrap-up (${dateStr})`,
-        `**Target Charter Deadline:** ${L(appData.deadline.displayDate)}`,
-        `**Projected Readiness:** ${computeReadiness()}%`,
-        ``,
-        `## EU Commitments & Next Steps`,
-        ...(appData.deadline.commitments || []).map(c => `- [${c.done ? 'x' : ' '}] ${c.text} *(Owner: ${c.owner})*`)
-      ];
-      downloadFile(`eu-desk-wrapup-${dateStr}.md`, lines.join('\n'), 'text/markdown');
-      showToast('Meeting wrap-up exported (.md)');
     }
 
     function sealCharter() {
@@ -3786,50 +2764,12 @@
         void shell.offsetWidth;
         shell.classList.add('seal-wave', 'is-sealed');
       }
-      showToast(`${L(appData.deadline.shortDate)} Charter Sealed`);
+      showToast(`${appData.deadline.displayDate} Charter Sealed`);
     }
 
     /* ==========================================================================
-       LANGUAGE, EU PUSH, NAVIGATION & LIFECYCLE
+       NAVIGATION ENGINE
        ========================================================================== */
-    function setLanguage(newLang) {
-      if (lang === newLang) return;
-      lang = newLang;
-      applyLanguageChrome();
-      renderSVGStations();
-      renderCurrentSlide(true);
-      if (document.getElementById('drawerPanel').classList.contains('open')) renderDrawer();
-      broadcastState();
-    }
-
-    function applyLanguageChrome() {
-      const t = UI[lang];
-      document.getElementById('langEnBtn')?.classList.toggle('active', lang === 'en');
-      document.getElementById('langFrBtn')?.classList.toggle('active', lang === 'fr');
-      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-      setTxt('brandCrestText', t.brand);
-      setTxt('euPushTopLabel', euPushActive ? t.euPushActive : t.euPush);
-      setTxt('mapBtnLabel', t.map);
-      setTxt('presenterBtnLabel', t.presenter);
-      setTxt('pdfBtnLabel', t.pdf);
-      setTxt('autoPlayLabel', autoPlayActive ? t.playing : t.auto);
-      setTxt('studioBtnLabel', t.studio);
-    }
-
-    function toggleEuPush() {
-      euPushActive = !euPushActive;
-      applyEuPushChrome();
-      renderCurrentSlide(true);
-      broadcastState();
-    }
-
-    function applyEuPushChrome() {
-      const btn = document.getElementById('euPushTopBtn');
-      if (btn) btn.classList.toggle('push-active', euPushActive);
-      const lbl = document.getElementById('euPushTopLabel');
-      if (lbl) lbl.textContent = euPushActive ? UI[lang].euPushActive : UI[lang].euPush;
-    }
-
     function renderCurrentSlide(skipAnimation = false) {
       const wrapper = document.getElementById('slideWrapper');
       if (!wrapper) return;
@@ -3848,10 +2788,6 @@
         wrapper.classList.add('entering');
         requestAnimationFrame(() => requestAnimationFrame(() => wrapper.classList.remove('entering')));
       }
-
-      setTimeout(() => {
-        wrapper.querySelectorAll('.metric-fill').forEach(bar => { bar.style.width = `${bar.dataset.target}%`; });
-      }, 100);
 
       if (currentStop === 6) {
         updateChronometer();
@@ -3875,7 +2811,7 @@
       }
     }
 
-    function goToStop(targetStop, fromSync = false) {
+    function goToStop(targetStop) {
       if (targetStop < 0 || targetStop > 6 || targetStop === currentStop || isTransitioning) return;
       isTransitioning = true;
       const fromStop = currentStop;
@@ -3890,12 +2826,10 @@
         if (wrapper) wrapper.classList.remove('exiting');
         renderCurrentSlide(false);
         isTransitioning = false;
-        if (!fromSync) broadcastState();
-        if (autoPlayActive) resetAutoPlayTimer();
       }, 400);
     }
 
-    function nextStop() { if (currentStop < 6) goToStop(currentStop + 1); else if (autoPlayActive) goToStop(0); }
+    function nextStop() { if (currentStop < 6) goToStop(currentStop + 1); }
     function prevStop() { if (currentStop > 0) goToStop(currentStop - 1); }
 
     function renderBottomDock() {
@@ -3908,11 +2842,11 @@
         `03 ${appData.members[2].name}`,
         `04 ${appData.members[3].name}`,
         'Horizon',
-        L(appData.deadline.shortDate) || '30 Jan'
+        appData.deadline.shortDate || '30 Jan'
       ];
       container.innerHTML = labels.map((label, idx) => `
         <button class="route-stop-btn ${idx === 6 ? 'deadline-pill' : ''} ${idx === currentStop ? 'active' : ''} ${idx < currentStop ? 'visited' : ''}"
-                onclick="goToStop(${idx})" title="Key ${idx}">
+                onclick="goToStop(${idx})" title="Jump to ${escapeHTML(label)} (Key ${idx})">
           <span class="stop-dot"></span>
           <span class="stop-text">${escapeHTML(label)}</span>
         </button>
@@ -3922,59 +2856,58 @@
     }
 
     /* ==========================================================================
-       EXECUTIVE PDF DOSSIER GENERATOR
+       EXECUTIVE PDF DOSSIER GENERATOR (@media print)
        ========================================================================== */
     function printExecutiveDossier() {
       const container = document.getElementById('printDossier');
       const ov = appData.overview;
       const dl = appData.deadline;
-      const dateStr = new Date().toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB');
+      const dateStr = new Date().toLocaleDateString('en-GB');
 
       const memberPages = appData.members.map((m, i) => `
         <div class="pdf-page">
-          <div class="pdf-eyebrow">STATION 0${i + 1} / 04 • ${escapeHTML(L(m.role))}</div>
+          <div class="pdf-eyebrow">STATION 0${i + 1} / 04 • ${escapeHTML(m.role)}</div>
           <h2 class="pdf-h2">${escapeHTML(m.name)}</h2>
-          <p style="font-style:italic; margin-bottom:8px;">${escapeHTML(L(m.quote))}</p>
-          <p style="font-size:9.5pt;"><strong>Dedication:</strong> ${m.dedication}% &nbsp;|&nbsp; <strong>Autonomy:</strong> ${m.autonomy}% → ${Math.min(100, m.autonomy + (m.autonomyLift || 12))}% (with EU Push)</p>
+          <p style="font-style:italic; margin-bottom:8px;">${escapeHTML(m.quote)}</p>
           <div class="pdf-grid-3">
-            <div class="pdf-box"><strong>${escapeHTML(UI[lang].doingTitle)}</strong><ul>${(L(m.doing) || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
-            <div class="pdf-box"><strong>${escapeHTML(UI[lang].canDoTitle)}</strong><ul>${(L(m.canDo) || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
-            <div class="pdf-box"><strong>${escapeHTML(UI[lang].pushTitle)}</strong><ul>${(L(m.needsPush) || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
+            <div class="pdf-box"><strong>What They Are Doing</strong><ul>${(m.doing || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
+            <div class="pdf-box"><strong>What They Can Do</strong><ul>${(m.canDo || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
+            <div class="pdf-box"><strong>Where a Push Helps</strong><ul>${(m.needsPush || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
           </div>
         </div>
       `).join('');
 
       container.innerHTML = `
         <div class="pdf-page">
-          <div class="pdf-eyebrow">${escapeHTML(L(ov.eyebrow))} • ${dateStr}</div>
-          <h1 class="pdf-h1">${escapeHTML(L(ov.titleMain))} ${escapeHTML(L(ov.titleAccent))}</h1>
-          <p style="font-size:11pt; line-height:1.6; max-width:90%; margin-top:10px;">${escapeHTML(L(ov.subtitle))}</p>
-          <h2 class="pdf-h2" style="margin-top:22px;">${escapeHTML(L(ov.closingTitle))}</h2>
-          <p style="font-size:10.5pt; line-height:1.55;">${escapeHTML(L(ov.closingMessage))}</p>
+          <div class="pdf-eyebrow">${escapeHTML(ov.eyebrow)} • ${dateStr}</div>
+          <h1 class="pdf-h1">${escapeHTML(ov.titleMain)} ${escapeHTML(ov.titleAccent)}</h1>
+          <p style="font-size:11pt; line-height:1.6; max-width:90%; margin-top:10px;">${escapeHTML(ov.subtitle)}</p>
+          <h2 class="pdf-h2" style="margin-top:22px;">${escapeHTML(ov.closingTitle)}</h2>
+          <p style="font-size:10.5pt; line-height:1.55;">${escapeHTML(ov.closingMessage)}</p>
         </div>
         ${memberPages}
         <div class="pdf-page">
-          <div class="pdf-eyebrow">TARGET CHARTER • ${escapeHTML(L(dl.displayDate))}</div>
-          <h2 class="pdf-h2">${escapeHTML(L(dl.headlinePrefix))} ${escapeHTML(L(dl.displayDate))}</h2>
-          <p style="font-size:10pt; margin-bottom:10px;">${escapeHTML(L(dl.commitmentStatement))}</p>
+          <div class="pdf-eyebrow">TARGET DEADLINE GATE • ${escapeHTML(dl.displayDate)}</div>
+          <h2 class="pdf-h2">${escapeHTML(dl.headlinePrefix)} ${escapeHTML(dl.displayDate)}</h2>
+          <p style="font-size:10pt; margin-bottom:10px;">${escapeHTML(dl.commitmentStatement)}</p>
           <div class="pdf-grid-3" style="grid-template-columns:repeat(2,1fr);">
             ${appData.members.map(m => `
               <div class="pdf-box">
                 <strong>${escapeHTML(m.name)}</strong>
-                <ul>${(dl.deliverables[m.id] || []).map(d => `<li>${escapeHTML(L(d.title))} (${escapeHTML(d.due)} — ${d.status})</li>`).join('')}</ul>
+                <ul>${(dl.deliverables[m.id] || []).map(d => `<li>${escapeHTML(d.title)} (${escapeHTML(d.due)} — ${d.status.replace('_', ' ')})</li>`).join('')}</ul>
               </div>
             `).join('')}
           </div>
-          ${(dl.commitments || []).length ? `<div class="pdf-box" style="margin-top:12px;"><strong>EU Commitments &amp; Next Steps</strong><ul>${dl.commitments.map(c => `<li>[${c.done ? '✓' : ' '}] ${escapeHTML(c.text)} (${escapeHTML(c.owner)})</li>`).join('')}</ul></div>` : ''}
         </div>
       `;
       window.print();
     }
 
     /* ==========================================================================
-       CUSTOMIZE STUDIO DRAWER + GITHUB & SHARE TAB
+       EDIT & SAVE STUDIO DRAWER
        ========================================================================== */
-    function openDrawer() {
+    function openDrawer(tab) {
+      if (tab) activeDrawerTab = tab;
       document.getElementById('drawerBackdrop').classList.add('open');
       document.getElementById('drawerPanel').classList.add('open');
       resetConfirmPending = false;
@@ -3987,176 +2920,191 @@
       document.getElementById('drawerPanel').classList.remove('open');
     }
 
-    function switchDrawerTab(tabId) { activeDrawerTab = tabId; renderDrawer(); }
+    function switchDrawerTab(tabId) {
+      activeDrawerTab = tabId;
+      renderDrawer();
+    }
 
     function renderDrawer() {
       const tabs = [
         { id: 'overview', label: 'Overview' },
         ...appData.members.map((m, i) => ({ id: `member-${i}`, label: m.name })),
         { id: 'deadline', label: '30 Jan Gate' },
-        { id: 'github', label: 'GitHub & Share' }
+        { id: 'github', label: 'Save to GitHub' }
       ];
       document.getElementById('drawerTabs').innerHTML = tabs.map(t => `
         <button class="drawer-tab ${activeDrawerTab === t.id ? 'active' : ''}" onclick="switchDrawerTab('${t.id}')">${escapeHTML(t.label)}</button>
       `).join('');
 
       const body = document.getElementById('drawerBody');
+      const dirtyBannerHTML = hasUnsavedLocalEdits ? `
+        <div class="local-dirty-banner" id="localDirtyBanner">
+          <span>You have local edits not yet saved to GitHub.</span>
+          <div style="display:flex; gap:6px; flex-shrink:0;">
+            <button class="util-btn primary-util" style="height:26px; padding:0 10px; font-size:11px;" onclick="quickSaveToGitHub()">Save to GitHub</button>
+            <button class="util-btn" style="height:26px; padding:0 10px; font-size:11px;" onclick="discardLocalAndReloadFromGitHub()">Discard &amp; Reload</button>
+          </div>
+        </div>
+      ` : '';
+
       if (activeDrawerTab === 'overview') {
         const ov = appData.overview;
         body.innerHTML = `
-          <div style="font-size:11.5px; color:var(--gold-bright);">Editing language: <strong>${lang.toUpperCase()}</strong></div>
-          <div class="field-group"><label class="field-label">Eyebrow</label><input class="field-input" value="${escapeHTML(L(ov.eyebrow))}" oninput="updateBi(appData.overview, 'eyebrow', this.value)" /></div>
-          <div class="field-group"><label class="field-label">Title Line 1</label><input class="field-input" value="${escapeHTML(L(ov.titleMain))}" oninput="updateBi(appData.overview, 'titleMain', this.value)" /></div>
-          <div class="field-group"><label class="field-label">Gold Accent Title</label><input class="field-input" value="${escapeHTML(L(ov.titleAccent))}" oninput="updateBi(appData.overview, 'titleAccent', this.value)" /></div>
-          <div class="field-group"><label class="field-label">Subtitle</label><textarea class="field-textarea" oninput="updateBi(appData.overview, 'subtitle', this.value)">${escapeHTML(L(ov.subtitle))}</textarea></div>
-          <div class="field-group"><label class="field-label">Horizon Title</label><input class="field-input" value="${escapeHTML(L(ov.closingTitle))}" oninput="updateBi(appData.overview, 'closingTitle', this.value)" /></div>
-          <div class="field-group"><label class="field-label">Horizon Message</label><textarea class="field-textarea" oninput="updateBi(appData.overview, 'closingMessage', this.value)">${escapeHTML(L(ov.closingMessage))}</textarea></div>
+          ${dirtyBannerHTML}
+          <div class="field-group"><label class="field-label">Eyebrow</label><input class="field-input" value="${escapeHTML(ov.eyebrow)}" oninput="appData.overview.eyebrow=this.value; saveLocalEdits(); renderCurrentSlide(true);" /></div>
+          <div class="field-group"><label class="field-label">Title Line 1</label><input class="field-input" value="${escapeHTML(ov.titleMain)}" oninput="appData.overview.titleMain=this.value; saveLocalEdits(); renderCurrentSlide(true);" /></div>
+          <div class="field-group"><label class="field-label">Gold Accent Title</label><input class="field-input" value="${escapeHTML(ov.titleAccent)}" oninput="appData.overview.titleAccent=this.value; saveLocalEdits(); renderCurrentSlide(true);" /></div>
+          <div class="field-group"><label class="field-label">Prologue Subtitle</label><textarea class="field-textarea" oninput="appData.overview.subtitle=this.value; saveLocalEdits(); renderCurrentSlide(true);">${escapeHTML(ov.subtitle)}</textarea></div>
+          <div class="field-group"><label class="field-label">Horizon Title</label><input class="field-input" value="${escapeHTML(ov.closingTitle)}" oninput="appData.overview.closingTitle=this.value; saveLocalEdits(); renderCurrentSlide(true);" /></div>
+          <div class="field-group"><label class="field-label">Horizon Message</label><textarea class="field-textarea" oninput="appData.overview.closingMessage=this.value; saveLocalEdits(); renderCurrentSlide(true);">${escapeHTML(ov.closingMessage)}</textarea></div>
         `;
       } else if (activeDrawerTab === 'deadline') {
         const dl = appData.deadline;
         body.innerHTML = `
+          ${dirtyBannerHTML}
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
             <div class="field-group"><label class="field-label">Target Date</label><input type="date" class="field-input" value="${escapeHTML(dl.isoDate)}" oninput="updateDeadlineDate(this.value)" /></div>
-            <div class="field-group"><label class="field-label">Display Date (${lang.toUpperCase()})</label><input class="field-input" value="${escapeHTML(L(dl.displayDate))}" oninput="updateBi(appData.deadline, 'displayDate', this.value)" /></div>
+            <div class="field-group"><label class="field-label">Display Date</label><input class="field-input" value="${escapeHTML(dl.displayDate)}" oninput="appData.deadline.displayDate=this.value; saveLocalEdits(); renderCurrentSlide(true);" /></div>
           </div>
-          <div class="field-group"><label class="field-label">Commitment Statement (${lang.toUpperCase()})</label><textarea class="field-textarea" oninput="updateBi(appData.deadline, 'commitmentStatement', this.value)">${escapeHTML(L(dl.commitmentStatement))}</textarea></div>
+          <div class="field-group"><label class="field-label">Commitment Statement</label><textarea class="field-textarea" oninput="appData.deadline.commitmentStatement=this.value; saveLocalEdits(); renderCurrentSlide(true);">${escapeHTML(dl.commitmentStatement)}</textarea></div>
+
+          <div class="field-group">
+            <label class="field-label">Weekly Roadmap Gates</label>
+            ${(dl.gates || []).map((g, gi) => `
+              <div class="editor-card">
+                <div style="display:grid; grid-template-columns:90px 90px 1fr; gap:7px;">
+                  <input class="field-input" value="${escapeHTML(g.num)}" oninput="appData.deadline.gates[${gi}].num=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
+                  <input class="field-input" value="${escapeHTML(g.dateTag)}" oninput="appData.deadline.gates[${gi}].dateTag=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
+                  <input class="field-input" value="${escapeHTML(g.title)}" oninput="appData.deadline.gates[${gi}].title=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
+                </div>
+                <textarea class="field-textarea" style="min-height:48px;" oninput="appData.deadline.gates[${gi}].summary=this.value; saveLocalEdits(); renderCurrentSlide(true);">${escapeHTML(g.summary)}</textarea>
+              </div>
+            `).join('')}
+          </div>
+
           ${appData.members.map(m => `
             <div class="field-group">
-              <label class="field-label">${escapeHTML(m.name)} — Deliverables (${lang.toUpperCase()})</label>
+              <label class="field-label">${escapeHTML(m.name)} — Deliverables</label>
               ${(dl.deliverables[m.id] || []).map((d, di) => `
-                <div class="deliv-editor-card">
-                  <input class="field-input" value="${escapeHTML(L(d.title))}" oninput="updateDelivTitle('${m.id}', ${di}, this.value)" />
-                  <div style="display:grid; grid-template-columns:100px 1fr; gap:8px;">
-                    <input class="field-input" value="${escapeHTML(d.due)}" oninput="appData.deadline.deliverables['${m.id}'][${di}].due=this.value; saveData(); renderCurrentSlide(true);" />
-                    <select class="field-select" onchange="appData.deadline.deliverables['${m.id}'][${di}].status=this.value; saveData(); renderCurrentSlide(true);">
+                <div class="editor-card">
+                  <input class="field-input" value="${escapeHTML(d.title)}" oninput="appData.deadline.deliverables['${m.id}'][${di}].title=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
+                  <div style="display:grid; grid-template-columns:100px 1fr 30px; gap:7px; align-items:center;">
+                    <input class="field-input" value="${escapeHTML(d.due)}" oninput="appData.deadline.deliverables['${m.id}'][${di}].due=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
+                    <select class="field-select" onchange="appData.deadline.deliverables['${m.id}'][${di}].status=this.value; saveLocalEdits(); renderCurrentSlide(true);">
                       <option value="accomplished" ${d.status === 'accomplished' ? 'selected' : ''}>Accomplished</option>
                       <option value="in_progress" ${d.status === 'in_progress' ? 'selected' : ''}>In Progress</option>
-                      <option value="needs_push" ${d.status === 'needs_push' ? 'selected' : ''}>Needs EU Push</option>
+                      <option value="needs_push" ${d.status === 'needs_push' ? 'selected' : ''}>Needs Support</option>
                     </select>
+                    <button class="icon-small-btn" onclick="if(appData.deadline.deliverables['${m.id}'].length>1){appData.deadline.deliverables['${m.id}'].splice(${di},1); saveLocalEdits(); renderDrawer(); renderCurrentSlide(true);}">✕</button>
                   </div>
                 </div>
               `).join('')}
+              <button class="add-bullet-btn" onclick="appData.deadline.deliverables['${m.id}'].push({title:'New deliverable...', due:'Jan 30', status:'in_progress'}); saveLocalEdits(); renderDrawer(); renderCurrentSlide(true);">+ Add Deliverable</button>
             </div>
           `).join('')}
         `;
       } else if (activeDrawerTab === 'github') {
+        const cfg = loadGitHubConfig();
+        const lastSaved = localStorage.getItem(GH_LAST_SAVED_KEY);
         body.innerHTML = `
-          <div class="deliv-editor-card">
-            <div class="field-label">1. Host on GitHub Pages</div>
-            <p style="font-size:12px; color:var(--text-muted); line-height:1.5;">Upload <code>index.html</code> and the downloaded <code>content.json</code> to your public repository. Your manager can safely edit text directly in <code>content.json</code> on GitHub without touching code.</p>
-            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:4px;">
-              <button class="util-btn primary-util" onclick="downloadContentJSON()">⬇ Download content.json</button>
-              <button class="util-btn" onclick="downloadReadmeMD()">⬇ Download README.md</button>
+          ${dirtyBannerHTML}
+          <div class="editor-card">
+            <div class="field-label">Permanent Save to GitHub Repository</div>
+            <p style="font-size:12px; color:var(--text-muted); line-height:1.5;">
+              Commit your edits directly to <code>content.json</code> in your repository so every visitor opening your GitHub Pages link sees them permanently. Your token is stored strictly in this browser and is never committed to your repo.
+            </p>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:9px;">
+              <div class="field-group"><label class="field-label">GitHub Username / Owner</label><input class="field-input" placeholder="e.g. your-username" value="${escapeHTML(cfg.owner)}" oninput="updateGHField('owner', this.value)" /></div>
+              <div class="field-group"><label class="field-label">Repository Name</label><input class="field-input" placeholder="e.g. eu-team-showcase" value="${escapeHTML(cfg.repo)}" oninput="updateGHField('repo', this.value)" /></div>
             </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:9px;">
+              <div class="field-group"><label class="field-label">Branch</label><input class="field-input" value="${escapeHTML(cfg.branch)}" oninput="updateGHField('branch', this.value)" /></div>
+              <div class="field-group"><label class="field-label">File Path</label><input class="field-input" value="${escapeHTML(cfg.path)}" oninput="updateGHField('path', this.value)" /></div>
+            </div>
+            <div class="field-group">
+              <label class="field-label">Fine-Grained Personal Access Token</label>
+              <div class="bullet-editor-row">
+                <input id="ghPatInput" type="${showPatVisible ? 'text' : 'password'}" class="field-input" placeholder="github_pat_..." value="${escapeHTML(cfg.token)}" oninput="updateGHField('token', this.value)" />
+                <button class="util-btn" style="height:34px; padding:0 11px; flex-shrink:0;" onclick="showPatVisible=!showPatVisible; renderDrawer();">${showPatVisible ? 'Hide' : 'Show'}</button>
+              </div>
+            </div>
+            <button class="cta-journey" style="padding:11px 22px; font-size:13px; align-self:flex-start; margin-top:2px;" onclick="savePermanentlyToGitHub()">
+              <span>Save Permanently to GitHub</span>
+            </button>
+            ${lastSaved ? `<div style="font-size:11px; color:var(--text-muted); font-family:var(--font-mono);">Last saved: ${escapeHTML(lastSaved)}</div>` : ''}
+            <div id="ghStatusBox" class="gh-status-box"></div>
           </div>
-          <div class="deliv-editor-card">
-            <div class="field-label">2. Shareable Manager Draft Link</div>
-            <p style="font-size:12px; color:var(--text-muted); line-height:1.5;">Copy a direct link containing all your current edits in the URL hash so your manager can review your draft instantly.</p>
-            <button class="util-btn primary-util" style="align-self:flex-start;" onclick="copyShareableDraftLink()">✦ Copy Shareable Draft Link</button>
+
+          <div class="editor-card">
+            <div class="field-label">3-Step Token Setup (Safe &amp; Scoped)</div>
+            <ol style="margin-left:16px; font-size:12px; line-height:1.6; color:var(--text-muted); display:flex; flex-direction:column; gap:5px;">
+              <li>On GitHub, go to <strong>Settings → Developer settings → Personal access tokens → Fine-grained tokens</strong> and click <strong>Generate new token</strong>.</li>
+              <li>Under <strong>Repository access</strong>, select <strong>Only select repositories</strong> and choose this presentation repo.</li>
+              <li>Under <strong>Permissions → Repository permissions</strong>, set <strong>Contents</strong> to <strong>Read and write</strong>, generate the token, and paste it above.</li>
+            </ol>
           </div>
         `;
       } else {
         const idx = Number(activeDrawerTab.split('-')[1]);
         const m = appData.members[idx];
         body.innerHTML = `
-          <div style="font-size:11.5px; color:var(--gold-bright);">Editing <strong>${escapeHTML(m.name)}</strong> (${lang.toUpperCase()})</div>
-          <div class="field-group"><label class="field-label">Name</label><input class="field-input" value="${escapeHTML(m.name)}" oninput="appData.members[${idx}].name=this.value; saveData(); renderSVGStations(); renderCurrentSlide(true);" /></div>
-          <div class="field-group"><label class="field-label">Role (${lang.toUpperCase()})</label><input class="field-input" value="${escapeHTML(L(m.role))}" oninput="updateBi(appData.members[${idx}], 'role', this.value)" /></div>
-          <div class="field-group"><label class="field-label">Quote (${lang.toUpperCase()})</label><input class="field-input" value="${escapeHTML(L(m.quote))}" oninput="updateBi(appData.members[${idx}], 'quote', this.value)" /></div>
+          ${dirtyBannerHTML}
+          <div class="field-group"><label class="field-label">Name</label><input class="field-input" value="${escapeHTML(m.name)}" oninput="appData.members[${idx}].name=this.value; saveLocalEdits(); renderSVGStations(); renderCurrentSlide(true);" /></div>
+          <div class="field-group"><label class="field-label">Role</label><input class="field-input" value="${escapeHTML(m.role)}" oninput="appData.members[${idx}].role=this.value; saveLocalEdits(); renderCurrentSlide(true);" /></div>
+          <div class="field-group"><label class="field-label">Quote</label><textarea class="field-textarea" oninput="appData.members[${idx}].quote=this.value; saveLocalEdits(); renderCurrentSlide(true);">${escapeHTML(m.quote)}</textarea></div>
           <div class="field-group">
             <label class="field-label">Portrait Photo URL (Optional)</label>
-            <input class="field-input" placeholder="https://..." value="${escapeHTML(m.photoUrl || '')}" oninput="appData.members[${idx}].photoUrl=this.value; saveData(); renderCurrentSlide(true);" />
+            <input class="field-input" placeholder="https://..." value="${escapeHTML(m.photoUrl || '')}" oninput="appData.members[${idx}].photoUrl=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
           </div>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
-            <div class="field-group"><label class="field-label">Dedication (${m.dedication}%)</label><input type="range" min="50" max="100" value="${m.dedication}" oninput="appData.members[${idx}].dedication=Number(this.value); saveData(); renderCurrentSlide(true); this.previousElementSibling.textContent='Dedication ('+this.value+'%)'" /></div>
-            <div class="field-group"><label class="field-label">Autonomy (${m.autonomy}%)</label><input type="range" min="40" max="100" value="${m.autonomy}" oninput="appData.members[${idx}].autonomy=Number(this.value); saveData(); renderCurrentSlide(true); this.previousElementSibling.textContent='Autonomy ('+this.value+'%)'" /></div>
-          </div>
-          ${renderBiListEditor(idx, 'doing', 'What They Are Doing')}
-          ${renderBiListEditor(idx, 'canDo', 'What They Can Do')}
-          ${renderBiListEditor(idx, 'needsPush', 'Where Support Unlocks Next Level')}
+          ${renderListEditor(idx, 'doing', 'What They Are Doing')}
+          ${renderListEditor(idx, 'canDo', 'What They Can Do')}
+          ${renderListEditor(idx, 'needsPush', 'Where a Push Helps')}
         `;
       }
     }
 
-    function renderBiListEditor(idx, key, label) {
-      const list = L(appData.members[idx][key]) || [];
+    function renderListEditor(idx, key, label) {
+      const list = appData.members[idx][key] || [];
       return `
         <div class="field-group">
-          <label class="field-label">${label} (${lang.toUpperCase()})</label>
+          <label class="field-label">${escapeHTML(label)}</label>
           ${list.map((txt, bi) => `
             <div class="bullet-editor-row">
-              <input class="field-input" value="${escapeHTML(txt)}" oninput="appData.members[${idx}]['${key}'][lang][${bi}]=this.value; saveData(); renderCurrentSlide(true);" />
-              <button class="icon-small-btn" onclick="if(appData.members[${idx}]['${key}'][lang].length>1){appData.members[${idx}]['${key}'][lang].splice(${bi},1); saveData(); renderDrawer(); renderCurrentSlide(true);}">✕</button>
+              <input class="field-input" value="${escapeHTML(txt)}" oninput="appData.members[${idx}]['${key}'][${bi}]=this.value; saveLocalEdits(); renderCurrentSlide(true);" />
+              <button class="icon-small-btn" onclick="if(appData.members[${idx}]['${key}'].length>1){appData.members[${idx}]['${key}'].splice(${bi},1); saveLocalEdits(); renderDrawer(); renderCurrentSlide(true);}">✕</button>
             </div>
           `).join('')}
-          <button class="add-bullet-btn" onclick="appData.members[${idx}]['${key}'][lang].push('New item...'); saveData(); renderDrawer(); renderCurrentSlide(true);">+ Add Item</button>
+          <button class="add-bullet-btn" onclick="appData.members[${idx}]['${key}'].push('New item...'); saveLocalEdits(); renderDrawer(); renderCurrentSlide(true);">+ Add Item</button>
         </div>
       `;
     }
 
-    function updateBi(obj, field, value) {
-      if (!obj[field] || typeof obj[field] !== 'object') obj[field] = { en: '', fr: '' };
-      obj[field][lang] = value;
-      saveData();
-      renderCurrentSlide(true);
-    }
-
-    function updateDelivTitle(memberId, di, value) {
-      const d = appData.deadline.deliverables[memberId][di];
-      if (typeof d.title !== 'object') d.title = { en: d.title, fr: d.title };
-      d.title[lang] = value;
-      saveData();
-      renderCurrentSlide(true);
+    function updateGHField(field, val) {
+      const cfg = loadGitHubConfig();
+      cfg[field] = val;
+      saveGitHubConfig(cfg);
     }
 
     function updateDeadlineDate(iso) {
       appData.deadline.isoDate = iso;
       const fmt = formatIsoToLabels(iso);
-      appData.deadline.displayDate = { en: fmt.displayEn, fr: fmt.displayFr };
-      appData.deadline.shortDate = { en: fmt.shortEn, fr: fmt.shortFr };
-      saveData();
+      appData.deadline.displayDate = fmt.displayDate;
+      appData.deadline.shortDate = fmt.shortDate;
+      saveLocalEdits();
       renderSVGStations();
       renderDrawer();
       renderCurrentSlide(true);
     }
 
-    function downloadFile(filename, content, mime) {
-      const blob = new Blob([content], { type: mime });
+    function downloadContentJSON() {
+      const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = filename;
+      a.download = 'content.json';
       a.click();
       URL.revokeObjectURL(url);
-    }
-
-    function downloadContentJSON() {
-      downloadFile('content.json', JSON.stringify(appData, null, 2), 'application/json');
-      showToast('Downloaded content.json for GitHub');
-    }
-
-    function downloadReadmeMD() {
-      const md = `# The Path of Excellence — European Commission Desk\n\n## How to Edit This Presentation (Manager Guide)\n\n### Option A: Visual Editor (No Code)\n1. Open the live GitHub Pages link.\n2. Click **Studio** (top right) to edit any team member, translation (EN/FR), or 30 January deliverable.\n3. Open the **GitHub & Share** tab and click **Download content.json** (or **Copy Shareable Draft Link**).\n4. Upload the new \`content.json\` to the repository root to publish.\n\n### Option B: Direct GitHub Edit\n1. Open \`content.json\` in this repository and click the **Edit (pencil)** icon.\n2. Modify any English (\`"en"\`) or French (\`"fr"\`) text.\n3. Click **Commit changes** — GitHub Pages updates automatically in ~1 minute.\n\n### Keyboard Shortcuts\n- \`←\` / \`→\` / \`Space\`: Navigate stations\n- \`L\`: Toggle EN / FR\n- \`P\`: Toggle EU Push Preview\n- \`M\`: Bird's-Eye Route Map\n- \`C\`: Clean Projection Mode\n- \`F\`: Fullscreen\n`;
-      downloadFile('README.md', md, 'text/markdown');
-      showToast('Downloaded README.md manager guide');
-    }
-
-    function copyShareableDraftLink() {
-      try {
-        const hash = '#draft=' + encodeBase64UTF8(JSON.stringify(appData));
-        const url = window.location.origin + window.location.pathname + hash;
-        const ta = document.createElement('textarea');
-        ta.value = url;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showToast('Shareable draft link copied to clipboard');
-      } catch (e) {
-        showToast('Could not copy link');
-      }
+      showToast('Downloaded content.json');
     }
 
     function importJSON(event) {
@@ -4166,15 +3114,19 @@
       reader.onload = (e) => {
         try {
           const parsed = JSON.parse(e.target.result);
-          if (parsed && parsed.overview && Array.isArray(parsed.members)) {
+          if (isValidData(parsed)) {
             appData = parsed;
-            saveData();
+            saveLocalEdits();
             renderSVGStations();
             renderCurrentSlide(true);
             renderDrawer();
             showToast('Imported JSON successfully');
+          } else {
+            showToast('Invalid content.json format');
           }
-        } catch { showToast('Invalid JSON file'); }
+        } catch {
+          showToast('Could not parse JSON file');
+        }
       };
       reader.readAsText(file);
       event.target.value = '';
@@ -4190,126 +3142,28 @@
       }
       appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
       localStorage.removeItem(STORAGE_KEY);
+      setDirtyState(false);
       resetConfirmPending = false;
       btn.textContent = 'Reset Defaults';
       renderSVGStations();
       renderCurrentSlide(true);
       renderDrawer();
-      showToast('Reset to defaults');
+      showToast('Reset to default content');
     }
 
     /* ==========================================================================
-       PRESENTER CONSOLE RENDERER (?presenter=1)
+       CLEAN MODE, FULLSCREEN, PARALLAX, KEYBOARD, WHEEL & AMBIENT STARLIGHT
        ========================================================================== */
-    function renderPresenterConsole() {
-      const names = ['Prologue', ...appData.members.map(m => m.name), 'Collective Horizon', L(appData.deadline.displayDate)];
-      let notes = [];
-      if (currentStop === 0) notes = L(appData.overview.talkingPoints) || [];
-      else if (currentStop >= 1 && currentStop <= 4) notes = L(appData.members[currentStop - 1].talkingPoints) || [];
-      else if (currentStop === 5) notes = L(appData.horizonTalkingPoints) || [];
-      else notes = L(appData.deadline.talkingPoints) || [];
-
-      const mm = String(Math.floor(presTimerSec / 60)).padStart(2, '0');
-      const ss = String(presTimerSec % 60).padStart(2, '0');
-
-      document.body.innerHTML = `
-        <div class="presenter-shell">
-          <div class="pres-card">
-            <div style="display:flex; justify-content:space-between; align-items:center;">
-              <div>
-                <div class="member-meta-tag">DUAL-SCREEN PRESENTER CONSOLE • LIVE SYNC</div>
-                <h1 style="font-family:var(--font-serif); font-size:30px; color:var(--gold-bright);">Station ${currentStop}: ${escapeHTML(names[currentStop])}</h1>
-              </div>
-              <div style="display:flex; gap:6px;">
-                <button class="util-btn ${lang === 'en' ? 'active' : ''}" onclick="lang='en'; broadcastState(); renderPresenterConsole();">EN</button>
-                <button class="util-btn ${lang === 'fr' ? 'active' : ''}" onclick="lang='fr'; broadcastState(); renderPresenterConsole();">FR</button>
-              </div>
-            </div>
-            <div class="field-label">Private Executive Talking Points (${lang.toUpperCase()})</div>
-            <ul class="pres-notes-list">${notes.map(n => `<li>${escapeHTML(n)}</li>`).join('')}</ul>
-            <div style="margin-top:auto; padding-top:12px; border-top:1px solid var(--gold-border); font-size:12.5px; color:var(--text-muted);">
-              <strong>Next Station:</strong> ${currentStop < 6 ? escapeHTML(names[currentStop + 1]) : 'End of Journey'}
-            </div>
-          </div>
-
-          <div class="pres-card">
-            <div class="field-label">Meeting Elapsed Timer</div>
-            <div style="display:flex; align-items:center; justify-content:space-between;">
-              <div class="pres-timer-val" id="presTimerVal">${mm}:${ss}</div>
-              <div style="display:flex; gap:7px;">
-                <button class="util-btn primary-util" onclick="togglePresTimer()">${presTimerRunning ? 'Pause' : 'Start'}</button>
-                <button class="util-btn" onclick="presTimerSec=0; renderPresenterConsole();">Reset</button>
-              </div>
-            </div>
-
-            <div class="field-label" style="margin-top:6px;">Remote Stage Controls</div>
-            <div style="display:flex; gap:8px;">
-              <button class="util-btn" style="flex:1; justify-content:center;" onclick="if(currentStop>0){currentStop--; broadcastState(); renderPresenterConsole();}">← Previous</button>
-              <button class="util-btn primary-util" style="flex:1; justify-content:center;" onclick="if(currentStop<6){currentStop++; broadcastState(); renderPresenterConsole();}">Next →</button>
-            </div>
-            <div style="display:flex; gap:8px; flex-wrap:wrap;">
-              <button class="util-btn ${euPushActive ? 'push-active' : ''}" onclick="euPushActive=!euPushActive; broadcastState(); renderPresenterConsole();">✦ Toggle EU Push</button>
-              <button class="util-btn ${mapModeActive ? 'active' : ''}" onclick="mapModeActive=!mapModeActive; broadcastState(); renderPresenterConsole();">Toggle Bird's-Eye Map</button>
-            </div>
-            <div class="field-label" style="margin-top:6px;">Jump to Station</div>
-            <div style="display:flex; flex-wrap:wrap; gap:6px;">
-              ${names.map((nm, i) => `
-                <button class="util-btn ${i === currentStop ? 'active' : ''}" onclick="currentStop=${i}; mapModeActive=false; broadcastState(); renderPresenterConsole();">${i}. ${escapeHTML(nm)}</button>
-              `).join('')}
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    function togglePresTimer() {
-      presTimerRunning = !presTimerRunning;
-      clearInterval(presTimerInt);
-      if (presTimerRunning) {
-        presTimerInt = setInterval(() => {
-          presTimerSec++;
-          const el = document.getElementById('presTimerVal');
-          if (el) el.textContent = `${String(Math.floor(presTimerSec / 60)).padStart(2, '0')}:${String(presTimerSec % 60).padStart(2, '0')}`;
-        }, 1000);
-      }
-      renderPresenterConsole();
-    }
-
-    /* ==========================================================================
-       AUTO-PLAY, CLEAN MODE, FULLSCREEN, PARALLAX & AMBIENT STARLIGHT
-       ========================================================================== */
-    const AUTOPLAY_DURATION = 9000;
-    function toggleAutoPlay() {
-      autoPlayActive = !autoPlayActive;
-      document.getElementById('autoPlayBtn').classList.toggle('active', autoPlayActive);
-      applyLanguageChrome();
-      if (autoPlayActive) { resetAutoPlayTimer(); showToast('Auto-Play enabled (9s)'); }
-      else { clearTimeout(autoPlayTimer); cancelAnimationFrame(autoPlayRaf); document.getElementById('autoPlayProgress').style.strokeDashoffset = '50.26'; }
-    }
-
-    function resetAutoPlayTimer() {
-      clearTimeout(autoPlayTimer);
-      cancelAnimationFrame(autoPlayRaf);
-      autoPlayStart = performance.now();
-      function tick(now) {
-        if (!autoPlayActive) return;
-        const pct = Math.min(1, (now - autoPlayStart) / AUTOPLAY_DURATION);
-        document.getElementById('autoPlayProgress').style.strokeDashoffset = `${50.26 * (1 - pct)}`;
-        if (pct < 1) autoPlayRaf = requestAnimationFrame(tick);
-      }
-      autoPlayRaf = requestAnimationFrame(tick);
-      autoPlayTimer = setTimeout(() => { if (autoPlayActive) nextStop(); }, AUTOPLAY_DURATION);
-    }
-
     function toggleCleanMode() { document.body.classList.toggle('clean-mode'); }
+
     function toggleFullscreen() {
       if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
       else document.exitFullscreen?.().catch(() => {});
     }
 
-    // Subtle 3-layer mouse parallax
+    // Subtle cursor parallax on ambient canvas & road viewport
     window.addEventListener('mousemove', (e) => {
-      if (IS_PRESENTER || mapModeActive) return;
+      if (mapModeActive) return;
       const nx = (e.clientX / window.innerWidth - 0.5) * 2;
       const ny = (e.clientY / window.innerHeight - 0.5) * 2;
       const c = document.getElementById('ambientCanvas');
@@ -4318,37 +3172,38 @@
       if (r) r.style.transform = `translate(${(-nx * 5).toFixed(1)}px, ${(-ny * 4).toFixed(1)}px)`;
     });
 
-    // Keyboard & Wheel
+    // Mouse wheel navigation
     let wheelLock = false;
     window.addEventListener('wheel', (e) => {
-      if (IS_PRESENTER || document.getElementById('drawerPanel').classList.contains('open') || document.getElementById('proofModalBackdrop').classList.contains('open')) return;
+      if (document.getElementById('drawerPanel').classList.contains('open')) return;
       if (wheelLock || Math.abs(e.deltaY) < 28) return;
       wheelLock = true;
       if (e.deltaY > 0) nextStop(); else prevStop();
       setTimeout(() => { wheelLock = false; }, 700);
     }, { passive: true });
 
+    // Keyboard shortcuts
     window.addEventListener('keydown', (e) => {
-      if (IS_PRESENTER) return;
       const tag = document.activeElement?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
-        if (e.key === 'Escape') { closeDrawer(); closeProofModal(); }
+        if (e.key === 'Escape') closeDrawer();
         return;
       }
-      if (e.key === 'Escape') { closeDrawer(); closeProofModal(); if (mapModeActive) setMapMode(false); return; }
+      if (e.key === 'Escape') {
+        closeDrawer();
+        if (mapModeActive) setMapMode(false);
+        return;
+      }
       if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextStop(); }
       else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevStop(); }
       else if (e.key >= '0' && e.key <= '6') goToStop(Number(e.key));
       else if (e.key.toLowerCase() === 'm') toggleMapMode();
-      else if (e.key.toLowerCase() === 'p') toggleEuPush();
-      else if (e.key.toLowerCase() === 'l') setLanguage(lang === 'en' ? 'fr' : 'en');
       else if (e.key.toLowerCase() === 'c') toggleCleanMode();
       else if (e.key.toLowerCase() === 'f') toggleFullscreen();
       else if (e.key.toLowerCase() === 'e') openDrawer();
     });
 
     window.addEventListener('resize', () => {
-      if (IS_PRESENTER) return;
       updateCamera(currentStop, true);
       resizeAmbientCanvas();
     });
@@ -4394,15 +3249,9 @@
        ========================================================================== */
     window.onload = async function () {
       await loadInitialData();
-      if (IS_PRESENTER) {
-        document.body.classList.add('presenter-mode');
-        renderPresenterConsole();
-        return;
-      }
       resizeAmbientCanvas();
       animateAmbient();
       initRoadSVG();
-      applyLanguageChrome();
       renderCurrentSlide(true);
     };
   </script>
