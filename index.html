@@ -20,19 +20,19 @@
       --bg-card-hover: rgba(11, 25, 58, 0.92);
       --gold: #D9B35F;
       --gold-bright: #F6DA8B;
-      --gold-border: rgba(217, 179, 95, 0.32);
+      --gold-border: rgba(217, 179, 95, 0.34);
       --alabaster: #F7F5F0;
       --text-muted: rgba(247, 245, 240, 0.70);
-      --text-soft: rgba(247, 245, 240, 0.90);
+      --text-soft: rgba(247, 245, 240, 0.92);
 
       --pillar-doing: #E8C266;
       --pillar-doing-bg: rgba(232, 194, 102, 0.14);
       --pillar-can: #3CD0A0;
       --pillar-can-bg: rgba(60, 208, 160, 0.14);
-      --pillar-ach: #F6DA8B;
-      --pillar-ach-bg: rgba(246, 218, 139, 0.14);
       --pillar-support: #6CB2FF;
       --pillar-support-bg: rgba(108, 178, 255, 0.14);
+      --pillar-achieve: #C59BFF;
+      --pillar-achieve-bg: rgba(197, 155, 255, 0.14);
 
       --font-serif: 'Cormorant Garamond', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -71,7 +71,7 @@
       inset: 0;
       z-index: 1;
       pointer-events: none;
-      background: radial-gradient(ellipse at 50% 48%, rgba(5, 12, 31, 0.02) 38%, rgba(5, 12, 31, 0.52) 100%);
+      background: radial-gradient(ellipse at 50% 48%, rgba(5, 12, 31, 0.02) 40%, rgba(5, 12, 31, 0.50) 100%);
     }
 
     /* ==========================================================================
@@ -241,11 +241,11 @@
     /* Spoken Quote Speech Callout anchored near the active colleague */
     .speech-callout {
       position: fixed;
-      top: 11%;
+      top: 11.5%;
       width: min(310px, 28vw);
       padding: 13px 16px;
       border-radius: 18px;
-      background: rgba(7, 17, 42, 0.88);
+      background: rgba(7, 17, 42, 0.86);
       border: 1px solid rgba(246, 218, 139, 0.48);
       backdrop-filter: blur(18px);
       box-shadow: 0 18px 46px rgba(0, 0, 0, 0.52);
@@ -288,15 +288,15 @@
       width: min(500px, 45vw);
       max-height: calc(100vh - 144px);
       overflow-y: auto;
-      padding: 18px 20px;
-      border-radius: 22px;
+      padding: 20px 22px;
+      border-radius: 24px;
       background: var(--bg-card);
       border: 1px solid var(--gold-border);
       backdrop-filter: blur(22px);
       box-shadow: 0 28px 72px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(246, 218, 139, 0.16);
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 12px;
     }
     .member-brief-card.dock-left { left: 3.5%; }
     .member-brief-card.dock-right { right: 3.5%; }
@@ -315,13 +315,13 @@
     }
     .brief-name {
       font-family: var(--font-serif);
-      font-size: clamp(1.85rem, 2.7vw, 2.4rem);
+      font-size: clamp(1.9rem, 2.8vw, 2.45rem);
       font-weight: 600;
       line-height: 1.04;
       color: var(--alabaster);
     }
     .brief-role {
-      font-size: 12.8px;
+      font-size: 13px;
       font-weight: 500;
       color: var(--gold-bright);
       margin-top: 2px;
@@ -334,7 +334,7 @@
     }
 
     .pillar-box {
-      padding: 11px 13px;
+      padding: 11px 14px;
       border-radius: 14px;
       background: rgba(255, 255, 255, 0.035);
       border: 1px solid rgba(217, 179, 95, 0.20);
@@ -358,8 +358,8 @@
 
     .pillar-box[data-pillar="doing"] { border-left: 3px solid var(--pillar-doing); }
     .pillar-box[data-pillar="can"] { border-left: 3px solid var(--pillar-can); }
-    .pillar-box[data-pillar="achievements"] { border-left: 3px solid var(--pillar-ach); }
     .pillar-box[data-pillar="support"] { border-left: 3px solid var(--pillar-support); }
+    .pillar-box[data-pillar="achieve"] { border-left: 3px solid var(--pillar-achieve); }
 
     .pillar-head {
       display: flex;
@@ -380,15 +380,15 @@
       font-weight: 600;
       letter-spacing: 0.11em;
       text-transform: uppercase;
-      padding: 2.5px 8px;
+      padding: 3px 8px;
       border-radius: 999px;
       white-space: nowrap;
     }
     .pillar-box[data-pillar="doing"] .pillar-badge { background: var(--pillar-doing-bg); color: var(--pillar-doing); }
     .pillar-box[data-pillar="can"] .pillar-badge { background: var(--pillar-can-bg); color: var(--pillar-can); }
-    .pillar-box[data-pillar="achievements"] .pillar-badge { background: var(--pillar-ach-bg); color: var(--pillar-ach); }
-    .pillar-box[data-pillar="achievements"] .pillar-badge.verified { background: var(--pillar-can-bg); color: var(--pillar-can); }
     .pillar-box[data-pillar="support"] .pillar-badge { background: var(--pillar-support-bg); color: var(--pillar-support); }
+    .pillar-box[data-pillar="achieve"] .pillar-badge { background: var(--pillar-achieve-bg); color: var(--pillar-achieve); }
+    .pillar-box[data-pillar="achieve"] .pillar-badge.verified { background: var(--pillar-doing-bg); color: var(--gold-bright); }
 
     .pillar-list {
       list-style: none;
@@ -399,7 +399,7 @@
     .pillar-list li {
       position: relative;
       padding-left: 13px;
-      font-size: 12.4px;
+      font-size: 12.6px;
       line-height: 1.42;
       color: var(--text-soft);
     }
@@ -408,48 +408,43 @@
       position: absolute;
       left: 0;
       top: 6.5px;
-      width: 4.5px;
-      height: 4.5px;
+      width: 4.8px;
+      height: 4.8px;
       border-radius: 50%;
     }
     .pillar-box[data-pillar="doing"] .pillar-list li::before { background: var(--pillar-doing); }
     .pillar-box[data-pillar="can"] .pillar-list li::before { background: var(--pillar-can); }
-    .pillar-box[data-pillar="achievements"] .pillar-list li::before { background: var(--pillar-ach); }
     .pillar-box[data-pillar="support"] .pillar-list li::before { background: var(--pillar-support); }
+    .pillar-box[data-pillar="achieve"] .pillar-list li::before { background: var(--pillar-achieve); }
 
-    /* Empty "To Be Filled" Placeholder inside Accomplishments & Achievements */
-    .ach-empty-box {
+    .tbf-placeholder {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 8px 11px;
+      padding: 9px 11px;
       border-radius: 10px;
-      border: 1px dashed rgba(246, 218, 139, 0.38);
-      background: rgba(246, 218, 139, 0.04);
-    }
-    .ach-empty-text {
-      font-size: 11.8px;
-      font-style: italic;
+      border: 1px dashed rgba(197, 155, 255, 0.42);
+      background: rgba(197, 155, 255, 0.06);
+      font-size: 12px;
       color: var(--text-muted);
-      line-height: 1.35;
     }
-    .ach-fill-btn {
+    .tbf-btn {
       padding: 4px 10px;
       border-radius: 999px;
-      border: 1px solid rgba(246, 218, 139, 0.55);
-      background: rgba(217, 179, 95, 0.18);
-      color: var(--gold-bright);
+      border: 1px solid rgba(197, 155, 255, 0.55);
+      background: rgba(197, 155, 255, 0.16);
+      color: #E3CCFF;
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 10px;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.2s ease;
     }
-    .ach-fill-btn:hover {
-      background: rgba(246, 218, 139, 0.32);
-      color: var(--alabaster);
+    .tbf-btn:hover {
+      background: rgba(197, 155, 255, 0.30);
+      color: #FFFFFF;
     }
 
     /* ==========================================================================
@@ -468,7 +463,7 @@
       max-width: 780px;
       padding: 36px 42px;
       border-radius: 28px;
-      background: linear-gradient(180deg, rgba(7, 17, 42, 0.80) 0%, rgba(5, 12, 31, 0.90) 100%);
+      background: linear-gradient(180deg, rgba(7, 17, 42, 0.78) 0%, rgba(5, 12, 31, 0.88) 100%);
       border: 1px solid var(--gold-border);
       backdrop-filter: blur(20px);
       box-shadow: 0 32px 84px rgba(0, 0, 0, 0.56);
@@ -571,7 +566,7 @@
     }
 
     /* ==========================================================================
-       STOP 5 — TEAM TOGETHER (COMPACT LOWER DOCK SO ALL 4 FIGURES SHINE)
+       STOP 5 — COLLECTIVE HORIZON (COMPACT LOWER DOCK SO ALL 4 FIGURES SHINE)
        ========================================================================== */
     .collective-dock-card {
       position: fixed;
@@ -581,7 +576,7 @@
       width: min(1040px, 94vw);
       padding: 16px 22px;
       border-radius: 22px;
-      background: rgba(7, 17, 42, 0.86);
+      background: rgba(7, 17, 42, 0.84);
       border: 1px solid rgba(246, 218, 139, 0.36);
       backdrop-filter: blur(20px);
       box-shadow: 0 24px 64px rgba(0, 0, 0, 0.58);
@@ -658,7 +653,7 @@
       gap: 14px;
       padding: 20px 24px;
       border-radius: 26px;
-      background: linear-gradient(180deg, rgba(7, 17, 42, 0.88) 0%, rgba(5, 12, 31, 0.95) 100%);
+      background: linear-gradient(180deg, rgba(7, 17, 42, 0.86) 0%, rgba(5, 12, 31, 0.94) 100%);
       border: 1px solid rgba(246, 218, 139, 0.40);
       backdrop-filter: blur(22px);
       box-shadow: 0 32px 84px rgba(0, 0, 0, 0.60);
@@ -1119,10 +1114,10 @@
       .pdf-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 9pt; color: #8A6B22; letter-spacing: 0.14em; text-transform: uppercase; }
       .pdf-h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26pt; color: #050C1F; margin: 6px 0; }
       .pdf-h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20pt; color: #050C1F; margin-bottom: 4px; }
-      .pdf-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
-      .pdf-box { border: 1px solid #D9D2C0; border-top: 3px solid #0B1A3D; padding: 10px 12px; border-radius: 6px; font-size: 9.5pt; }
-      .pdf-box ul { margin-left: 16px; margin-top: 6px; }
-      .pdf-box li { margin-bottom: 4px; line-height: 1.4; }
+      .pdf-grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; margin-top: 10px; }
+      .pdf-box { border: 1px solid #D9D2C0; border-top: 3px solid #0B1A3D; padding: 9px 12px; border-radius: 6px; font-size: 9.2pt; }
+      .pdf-box ul { margin-left: 16px; margin-top: 5px; }
+      .pdf-box li { margin-bottom: 3px; line-height: 1.38; }
     }
 
     /* ==========================================================================
@@ -1288,11 +1283,11 @@
           canDo: [
             'All of the above — full end-to-end autonomy across recruitment, planification, and contract management'
           ],
-          achievements: [],
           supportNeeded: [
             'A stronger, broader candidate pool',
             'Clear reference point in unusual or edge-case situations'
-          ]
+          ],
+          achievements: []
         },
         {
           id: 'nada',
@@ -1308,11 +1303,11 @@
             'Contracts: creation & control',
             'Planification & operational scheduling'
           ],
-          achievements: [],
           supportNeeded: [
             'A stronger candidate pool',
             'Support and framework for contracts creation for new hires'
-          ]
+          ],
+          achievements: []
         },
         {
           id: 'yousra',
@@ -1328,10 +1323,10 @@
           canDo: [
             'All of the above — complete operational versatility across recruitment, replacements, planning, and contracts'
           ],
-          achievements: [],
           supportNeeded: [
             'A stronger candidate pool specifically to cover replacements smoothly'
-          ]
+          ],
+          achievements: []
         },
         {
           id: 'haitam',
@@ -1347,11 +1342,11 @@
             'Planification & schedule coordination',
             'Contracts control & creation'
           ],
-          achievements: [],
           supportNeeded: [
             'A stronger candidate pool',
             'Clear reference point in unusual or edge-case situations'
-          ]
+          ],
+          achievements: []
         }
       ],
       deadline: {
@@ -1402,52 +1397,138 @@
        INTERNAL FIGURE GEOMETRY (NEVER SHOWN AS TEXT — USED ONLY FOR 3D SCALE)
        ========================================================================== */
     const FIGURE_SPECS = [
-      { id: 'hamza',  heightM: 1.65, side: 'right', worldX:  2.00, worldZ: 16.0, groupX: -0.58 },
-      { id: 'nada',   heightM: 1.63, side: 'left',  worldX: -2.00, worldZ: 32.0, groupX: -1.68 },
-      { id: 'yousra', heightM: 1.74, side: 'right', worldX:  2.00, worldZ: 48.0, groupX:  0.56 },
-      { id: 'haitam', heightM: 1.94, side: 'left',  worldX: -2.00, worldZ: 64.0, groupX:  1.70 }
+      { id: 'hamza',  heightM: 1.65, side: 'right', worldX:  2.00, worldZ: 16.0, dzStop: 2.30, groupX: -0.58 },
+      { id: 'nada',   heightM: 1.63, side: 'left',  worldX: -2.00, worldZ: 32.0, dzStop: 2.25, groupX: -1.68 },
+      { id: 'yousra', heightM: 1.74, side: 'right', worldX:  2.00, worldZ: 48.0, dzStop: 2.40, groupX:  0.56 },
+      { id: 'haitam', heightM: 1.94, side: 'left',  worldX: -2.00, worldZ: 64.0, dzStop: 2.45, groupX:  1.70 }
     ];
 
     const GROUP_Z = 79.5;
     const ARCH_Z = 91.0;
 
-    // Dynamically compute camera stop so colleagues stand comfortably inward (~32.5% / ~67.5%)
+    // Dynamically calibrated camera stop so left colleagues stand at ~32.5% and right at ~67.5%
     function getCameraStop(stopIdx) {
-      const w = window.innerWidth;
-      const h = window.innerHeight;
-      const focal = Math.max(h * 0.96, 620);
-
-      if (stopIdx === 0) return { z: 0.0,   x: 0.0, yaw: 0.0 };
+      if (stopIdx === 0) return { z: 0.0, x: 0.0, yaw: 0.0 };
       if (stopIdx === 5) return { z: 75.70, x: 0.0, yaw: 0.0 };
       if (stopIdx === 6) return { z: 83.20, x: 0.0, yaw: 0.0 };
 
       const spec = FIGURE_SPECS[stopIdx - 1];
-      const dzMap = [2.30, 2.25, 2.40, 2.45];
-      const dz = dzMap[stopIdx - 1];
-      const targetScreenX = spec.side === 'right' ? w * 0.675 : w * 0.325;
-      const yaw = spec.side === 'right' ? 0.145 : -0.145;
-      const cosY = Math.cos(-yaw);
-      const sinY = Math.sin(-yaw);
-      const offsetPx = targetScreenX - w * 0.5;
-      // Solve: (dx*cosY - dz*sinY) / (dx*sinY + dz*cosY) = offsetPx / focal
-      const r = offsetPx / focal;
-      const dx = dz * (r * cosY + sinY) / (cosY - r * sinY);
-      return { z: spec.worldZ - dz, x: spec.worldX - dx, yaw };
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const focal = Math.max(h * 0.96, 620);
+      const dz = spec.dzStop;
+      const targetScreenOffset = (spec.side === 'right' ? 0.175 : -0.175) * w; // 67.5% or 32.5%
+      const yaw = spec.side === 'right' ? 0.055 : -0.055;
+      const desiredRx = (targetScreenOffset * dz) / focal;
+      const dx = desiredRx * Math.cos(yaw) + dz * Math.sin(yaw);
+      const camX = spec.worldX - dx;
+
+      return {
+        z: spec.worldZ - dz,
+        x: camX,
+        yaw
+      };
     }
 
     /* ==========================================================================
-       PHOTO-MATCHED HIGH-RES (640x1280) HUMAN ILLUSTRATIONS (OPEN + BLINKING)
+       HIGH-RESOLUTION (640x1280) PHOTO-MATCHED EDITORIAL HUMAN ILLUSTRATIONS
+       (BOTH EYES-OPEN & EYES-CLOSED BLINK SPRITES PER PERSON)
        ========================================================================== */
-    const figureSprites = {}; // { [id]: { open: Canvas, blink: Canvas } }
+    const figureSprites = {};
 
-    function createFigureSprite(id, isBlinking) {
+    function makeSkinGrad(g, x0, y0, x1, y1, hi, mid, sh) {
+      const gr = g.createLinearGradient(x0, y0, x1, y1);
+      gr.addColorStop(0, hi);
+      gr.addColorStop(0.55, mid);
+      gr.addColorStop(1, sh);
+      return gr;
+    }
+
+    function drawEyes(g, cx, cy, eyeSep, eyeW, eyeH, blink, opts = {}) {
+      const {
+        irisColor = '#3A251B',
+        liner = false,
+        winged = false,
+        browColor = '#1E1614',
+        browThick = 4.6,
+        browArch = 6,
+        browYOffset = 18
+      } = opts;
+
+      [-1, 1].forEach(dir => {
+        const ex = cx + dir * eyeSep;
+
+        // Eyebrows
+        g.save();
+        g.strokeStyle = browColor;
+        g.lineWidth = browThick;
+        g.lineCap = 'round';
+        g.beginPath();
+        g.moveTo(ex - dir * (eyeW * 0.85), cy - browYOffset + 1);
+        g.quadraticCurveTo(ex + dir * (eyeW * 0.12), cy - browYOffset - browArch, ex + dir * (eyeW * 0.95), cy - browYOffset + 2);
+        g.stroke();
+        g.restore();
+
+        if (blink) {
+          // Soft closed eyelid curve
+          g.save();
+          g.strokeStyle = liner ? '#100E12' : '#4A362C';
+          g.lineWidth = liner ? 3.2 : 2.4;
+          g.lineCap = 'round';
+          g.beginPath();
+          g.moveTo(ex - eyeW, cy + 1);
+          g.quadraticCurveTo(ex, cy + eyeH * 0.65, ex + eyeW, cy + 1);
+          g.stroke();
+          g.restore();
+        } else {
+          // Sclera
+          g.save();
+          g.fillStyle = '#FBF9F6';
+          g.beginPath();
+          g.ellipse(ex, cy, eyeW, eyeH, 0, 0, Math.PI * 2);
+          g.fill();
+
+          // Iris
+          g.fillStyle = irisColor;
+          g.beginPath();
+          g.arc(ex, cy, eyeH * 0.88, 0, Math.PI * 2);
+          g.fill();
+
+          // Pupil
+          g.fillStyle = '#0D0A0B';
+          g.beginPath();
+          g.arc(ex, cy, eyeH * 0.44, 0, Math.PI * 2);
+          g.fill();
+
+          // Crisp white catchlight
+          g.fillStyle = '#FFFFFF';
+          g.beginPath();
+          g.arc(ex - eyeH * 0.28, cy - eyeH * 0.28, Math.max(1.8, eyeH * 0.26), 0, Math.PI * 2);
+          g.fill();
+
+          // Upper lash line / eyeliner
+          g.strokeStyle = liner ? '#0F0D12' : '#261A16';
+          g.lineWidth = liner ? 3.4 : 2.3;
+          g.lineCap = 'round';
+          g.beginPath();
+          g.moveTo(ex - dir * (eyeW * 0.98), cy + 1);
+          g.quadraticCurveTo(ex, cy - eyeH * 1.12, ex + dir * (eyeW * 1.02), cy + 0.5);
+          if (winged) {
+            g.lineTo(ex + dir * (eyeW * 1.48), cy - eyeH * 0.65);
+          }
+          g.stroke();
+          g.restore();
+        }
+      });
+    }
+
+    function createFigureSprite(id, blink = false) {
       const c = document.createElement('canvas');
       c.width = 640;
       c.height = 1280;
       const g = c.getContext('2d');
-      const cx = 320;
 
-      const drawRim = (pathFn, color = 'rgba(246, 218, 139, 0.70)', width = 3.2) => {
+      const drawRim = (pathFn, color = 'rgba(246, 218, 139, 0.72)', width = 3.4) => {
         g.save();
         g.beginPath();
         pathFn();
@@ -1459,450 +1540,320 @@
         g.restore();
       };
 
-      // Shared helper for crisp editorial eyes
-      const drawEyes = (exL, exR, ey, ew, eh, irisColor, hasLiner, catWing, lashes) => {
-        [exL, exR].forEach((ex, sideIdx) => {
-          const dir = sideIdx === 0 ? -1 : 1;
-          if (isBlinking) {
-            g.strokeStyle = '#2B1D17';
-            g.lineWidth = hasLiner ? 3.2 : 2.3;
-            g.lineCap = 'round';
-            g.beginPath();
-            g.moveTo(ex - ew, ey + 1);
-            g.quadraticCurveTo(ex, ey + eh * 0.85, ex + ew, ey + 1);
-            g.stroke();
-          } else {
-            // Subtle upper eyelid crease
-            g.strokeStyle = 'rgba(70, 44, 34, 0.35)';
-            g.lineWidth = 1.4;
-            g.beginPath();
-            g.moveTo(ex - ew * 0.9, ey - eh * 0.75);
-            g.quadraticCurveTo(ex, ey - eh * 1.55, ex + ew * 0.9, ey - eh * 0.75);
-            g.stroke();
-
-            // Sclera
-            g.fillStyle = '#F3EFEA';
-            g.beginPath();
-            g.moveTo(ex - ew, ey);
-            g.quadraticCurveTo(ex, ey - eh, ex + ew, ey);
-            g.quadraticCurveTo(ex, ey + eh * 0.82, ex - ew, ey);
-            g.closePath();
-            g.fill();
-
-            // Iris
-            g.save();
-            g.clip();
-            g.fillStyle = irisColor;
-            g.beginPath();
-            g.arc(ex, ey - 0.5, eh * 0.76, 0, Math.PI * 2);
-            g.fill();
-            // Pupil
-            g.fillStyle = '#0D0908';
-            g.beginPath();
-            g.arc(ex, ey - 0.5, eh * 0.38, 0, Math.PI * 2);
-            g.fill();
-            // Dual white catchlights
-            g.fillStyle = '#FFFFFF';
-            g.beginPath(); g.arc(ex - eh * 0.24, ey - eh * 0.28, eh * 0.19, 0, Math.PI * 2); g.fill();
-            g.beginPath(); g.arc(ex + eh * 0.22, ey + eh * 0.14, eh * 0.10, 0, Math.PI * 2); g.fill();
-            g.restore();
-
-            // Upper lash line / eyeliner
-            g.strokeStyle = hasLiner ? '#0E0B0C' : '#241814';
-            g.lineWidth = hasLiner ? 3.2 : 2.1;
-            g.lineCap = 'round';
-            g.beginPath();
-            g.moveTo(ex - ew, ey + 0.5);
-            g.quadraticCurveTo(ex, ey - eh * 1.04, ex + ew, ey + 0.5);
-            if (catWing) {
-              g.lineTo(ex + dir * (ew + 7.5), ey - 4.2);
-            } else if (hasLiner) {
-              g.lineTo(ex + dir * (ew + 3.5), ey - 2.0);
-            }
-            g.stroke();
-
-            // Delicate lower rim
-            g.strokeStyle = 'rgba(42, 26, 22, 0.28)';
-            g.lineWidth = 1.1;
-            g.beginPath();
-            g.moveTo(ex - ew * 0.75, ey + 1.5);
-            g.quadraticCurveTo(ex, ey + eh * 0.72, ex + ew * 0.75, ey + 1.5);
-            g.stroke();
-          }
-        });
-      };
-
       if (id === 'hamza') {
         // ======================================================================
-        // HAMZA — Photo-matched: Oval face, warm golden-tan/olive skin, curly
-        // short dark hair on top with clean side fade, slim mustache + small
-        // chin tuft, navy suit, white shirt, pale icy-blue tie, white pocket square
+        // HAMZA — Boy, BRIGHT FAIR / WHITE SKIN TONE (#FBEAE0 / #F2D7C5 / #D9B8A3)
+        // Oval face, short dark curly/textured hair on top + clean side fade,
+        // slim mustache + chin tuft, navy suit blazer, white shirt, pale icy-blue tie,
+        // white pocket square, fitted navy trousers, welcoming gesture
         // ======================================================================
-        const skinGrad = g.createLinearGradient(cx - 52, 85, cx + 52, 225);
-        skinGrad.addColorStop(0, '#D8A984');
-        skinGrad.addColorStop(0.55, '#BE8C67');
-        skinGrad.addColorStop(1, '#8C6245');
+        const skin = makeSkinGrad(g, 272, 95, 368, 225, '#FBEAE0', '#F2D7C5', '#D9B8A3');
 
-        // Shoes
+        // Dark leather dress shoes
         g.fillStyle = '#111520';
-        g.beginPath(); g.ellipse(260, 1246, 36, 17, -0.05, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(380, 1246, 38, 17, 0.08, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(260, 1248, 36, 16, -0.05, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(380, 1248, 38, 16, 0.08, 0, Math.PI * 2); g.fill();
 
-        // Navy trousers
+        // Fitted navy trousers
         const legGrad = g.createLinearGradient(220, 660, 420, 1240);
-        legGrad.addColorStop(0, '#1B2D52'); legGrad.addColorStop(0.55, '#111E3A'); legGrad.addColorStop(1, '#091124');
+        legGrad.addColorStop(0, '#1B2E59'); legGrad.addColorStop(0.5, '#112042'); legGrad.addColorStop(1, '#091228');
         g.fillStyle = legGrad;
         g.beginPath();
-        g.moveTo(238, 660); g.lineTo(402, 660); g.lineTo(398, 1238); g.lineTo(344, 1238);
-        g.lineTo(cx, 790); g.lineTo(296, 1238); g.lineTo(242, 1238); g.closePath(); g.fill();
+        g.moveTo(238, 660); g.lineTo(402, 660); g.lineTo(400, 1242); g.lineTo(346, 1242);
+        g.lineTo(320, 785); g.lineTo(294, 1242); g.lineTo(240, 1242); g.closePath(); g.fill();
 
-        // Tailored dark navy suit blazer
-        const blazerGrad = g.createLinearGradient(175, 250, 465, 710);
-        blazerGrad.addColorStop(0, '#233A68'); blazerGrad.addColorStop(0.5, '#17284D'); blazerGrad.addColorStop(1, '#0D1833');
-        g.fillStyle = blazerGrad;
+        // Tailored navy suit blazer
+        const coatGrad = g.createLinearGradient(175, 250, 465, 720);
+        coatGrad.addColorStop(0, '#223A70'); coatGrad.addColorStop(0.5, '#142650'); coatGrad.addColorStop(1, '#0B1736');
+        g.fillStyle = coatGrad;
         g.beginPath();
-        g.moveTo(265, 248); g.quadraticCurveTo(198, 260, 180, 318);
-        g.lineTo(158, 595); g.lineTo(204, 602); g.lineTo(222, 435);
-        g.lineTo(226, 706); g.lineTo(414, 706); g.lineTo(418, 435);
-        // Welcoming right hand gesture
-        g.lineTo(460, 536); g.lineTo(506, 492); g.lineTo(478, 458); g.lineTo(446, 486);
-        g.lineTo(456, 318); g.quadraticCurveTo(436, 260, 375, 248); g.closePath(); g.fill();
+        g.moveTo(266, 248); g.quadraticCurveTo(198, 262, 180, 320);
+        g.lineTo(158, 595); g.lineTo(204, 604); g.lineTo(222, 436);
+        g.lineTo(226, 708); g.lineTo(414, 708); g.lineTo(418, 436);
+        // Welcoming right-arm gesture
+        g.lineTo(460, 536); g.lineTo(506, 490); g.lineTo(478, 456); g.lineTo(446, 484);
+        g.lineTo(456, 320); g.quadraticCurveTo(438, 262, 374, 248); g.closePath(); g.fill();
 
         // Crisp white dress shirt V
-        g.fillStyle = '#F5F4F0';
-        g.beginPath(); g.moveTo(286, 248); g.lineTo(354, 248); g.lineTo(cx, 430); g.closePath(); g.fill();
+        g.fillStyle = '#F7F7F5';
+        g.beginPath(); g.moveTo(286, 246); g.lineTo(354, 246); g.lineTo(320, 420); g.closePath(); g.fill();
 
-        // Pale icy-blue tie with knot
-        const tieGrad = g.createLinearGradient(cx - 16, 268, cx + 16, 430);
-        tieGrad.addColorStop(0, '#DCE7F5'); tieGrad.addColorStop(1, '#A9C2DE');
+        // Pale icy-blue tie
+        const tieGrad = g.createLinearGradient(305, 258, 335, 418);
+        tieGrad.addColorStop(0, '#DCE9F7'); tieGrad.addColorStop(0.5, '#C4DAEE'); tieGrad.addColorStop(1, '#A3C1DF');
         g.fillStyle = tieGrad;
         g.beginPath();
-        g.moveTo(cx - 11, 266); g.lineTo(cx + 11, 266); g.lineTo(cx + 8, 286); g.lineTo(cx - 8, 286); g.closePath(); g.fill();
+        g.moveTo(310, 262); g.lineTo(330, 262); g.lineTo(327, 282); g.lineTo(313, 282); g.closePath(); g.fill();
         g.beginPath();
-        g.moveTo(cx - 8, 286); g.lineTo(cx + 8, 286); g.lineTo(cx + 16, 412); g.lineTo(cx, 432); g.lineTo(cx - 16, 412); g.closePath(); g.fill();
+        g.moveTo(313, 282); g.lineTo(327, 282); g.lineTo(333, 396); g.lineTo(320, 418); g.lineTo(307, 396); g.closePath(); g.fill();
 
-        // Crisp white pocket square in left breast pocket
-        g.fillStyle = '#F4F4F2';
+        // White pocket square on left chest
+        g.fillStyle = '#F5F6F8';
         g.beginPath();
-        g.moveTo(356, 368); g.lineTo(400, 360); g.lineTo(402, 374); g.lineTo(358, 381); g.closePath(); g.fill();
+        g.moveTo(352, 378); g.lineTo(392, 368); g.lineTo(395, 380); g.lineTo(355, 389); g.closePath(); g.fill();
 
-        // Blazer lapels
-        g.strokeStyle = 'rgba(246, 218, 139, 0.30)'; g.lineWidth = 2.4;
-        g.beginPath(); g.moveTo(282, 250); g.lineTo(266, 355); g.lineTo(cx - 2, 436); g.stroke();
-        g.beginPath(); g.moveTo(358, 250); g.lineTo(374, 355); g.lineTo(cx + 2, 436); g.stroke();
+        // Suit lapels
+        g.strokeStyle = 'rgba(246, 218, 139, 0.34)'; g.lineWidth = 2.6;
+        g.beginPath(); g.moveTo(282, 248); g.lineTo(270, 350); g.lineTo(318, 434); g.stroke();
+        g.beginPath(); g.moveTo(358, 248); g.lineTo(370, 350); g.lineTo(322, 434); g.stroke();
 
-        // Hands
-        g.fillStyle = skinGrad;
-        g.beginPath(); g.ellipse(180, 616, 17, 23, 0.1, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(508, 472, 19, 15, -0.45, 0, Math.PI * 2); g.fill();
+        // Fair-skinned hands
+        g.fillStyle = skin;
+        g.beginPath(); g.ellipse(180, 620, 17, 23, 0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(510, 470, 19, 15, -0.45, 0, Math.PI * 2); g.fill();
 
-        // Neck & Collar
-        g.fillStyle = skinGrad;
-        g.fillRect(298, 206, 44, 52);
-        g.fillStyle = 'rgba(65, 38, 24, 0.26)';
-        g.beginPath(); g.ellipse(cx, 218, 26, 12, 0, 0, Math.PI); g.fill();
+        // Fair-skinned neck, ears & oval head
+        g.fillStyle = skin;
+        g.fillRect(298, 208, 44, 48);
+        g.beginPath(); g.ellipse(271, 162, 9, 16, -0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(369, 162, 9, 16, 0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(320, 156, 48, 62, 0, 0, Math.PI * 2); g.fill();
 
-        // Ears
-        g.fillStyle = '#B88662';
-        g.beginPath(); g.ellipse(cx - 49, 162, 9, 17, -0.1, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(cx + 49, 162, 9, 17, 0.1, 0, Math.PI * 2); g.fill();
+        // Subtle warm cheek glow (keeps fair complexion luminous)
+        g.fillStyle = 'rgba(235, 168, 150, 0.16)';
+        g.beginPath(); g.ellipse(293, 173, 14, 9, 0, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(347, 173, 14, 9, 0, 0, Math.PI * 2); g.fill();
 
-        // Leaner oval face
-        g.fillStyle = skinGrad;
+        // Short dark curly/textured hair on top + clean side fade
+        g.fillStyle = '#241C19';
         g.beginPath();
-        g.moveTo(cx - 46, 146);
-        g.quadraticCurveTo(cx - 48, 96, cx, 92);
-        g.quadraticCurveTo(cx + 48, 96, cx + 46, 146);
-        g.quadraticCurveTo(cx + 44, 198, cx, 216);
-        g.quadraticCurveTo(cx - 44, 198, cx - 46, 146);
-        g.closePath(); g.fill();
-
-        // Tapered side fade + curly short dark hair on top
-        g.fillStyle = 'rgba(24, 18, 16, 0.65)';
-        g.beginPath();
-        g.moveTo(cx - 47, 150); g.lineTo(cx - 48, 118); g.lineTo(cx - 40, 115); g.lineTo(cx - 42, 148); g.closePath(); g.fill();
-        g.beginPath();
-        g.moveTo(cx + 47, 150); g.lineTo(cx + 48, 118); g.lineTo(cx + 40, 115); g.lineTo(cx + 42, 148); g.closePath(); g.fill();
-
-        // Layered organic dark curls on crown
-        g.fillStyle = '#181210';
+        g.moveTo(273, 144); g.quadraticCurveTo(270, 96, 320, 90);
+        g.quadraticCurveTo(370, 96, 367, 144);
+        g.quadraticCurveTo(358, 118, 320, 115);
+        g.quadraticCurveTo(282, 118, 273, 144); g.closePath(); g.fill();
+        // Curly top texture clusters
         const curls = [
-          [cx - 38, 108, 13], [cx - 24, 96, 15], [cx - 8, 90, 16], [cx + 10, 91, 16],
-          [cx + 26, 97, 15], [cx + 39, 109, 12], [cx - 18, 104, 12], [cx, 100, 13], [cx + 18, 104, 12]
+          [288, 102, 13], [304, 95, 14], [322, 93, 15], [340, 96, 14], [354, 104, 12],
+          [296, 108, 11], [316, 105, 12], [335, 107, 11]
         ];
-        curls.forEach(([x, y, r]) => { g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill(); });
-        // Subtle curl highlights
-        g.strokeStyle = 'rgba(217, 179, 95, 0.22)'; g.lineWidth = 1.6;
-        curls.slice(0, 6).forEach(([x, y, r]) => {
-          g.beginPath(); g.arc(x, y, r * 0.68, Math.PI * 1.1, Math.PI * 1.75); g.stroke();
+        curls.forEach(([cx, cy, r]) => {
+          g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill();
         });
 
-        // Defined dark eyebrows
-        g.fillStyle = '#1B1412';
-        g.beginPath(); g.moveTo(cx - 36, 142); g.quadraticCurveTo(cx - 21, 135, cx - 8, 140); g.lineTo(cx - 9, 145); g.quadraticCurveTo(cx - 21, 141, cx - 35, 146); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(cx + 36, 142); g.quadraticCurveTo(cx + 21, 135, cx + 8, 140); g.lineTo(cx + 9, 145); g.quadraticCurveTo(cx + 21, 141, cx + 35, 146); g.closePath(); g.fill();
+        // Facial features: defined dark brows, expressive dark-brown eyes, nose, slim mustache, chin tuft, calm smile
+        drawEyes(g, 320, 154, 19, 10.5, 5.2, blink, {
+          irisColor: '#3B261C',
+          browColor: '#221815',
+          browThick: 4.5,
+          browArch: 4,
+          browYOffset: 15
+        });
 
-        // Calm warm dark brown eyes
-        drawEyes(cx - 21, cx + 21, 154, 11.5, 5.8, '#3B2316', false, false, false);
-
-        // Straight medium nose
-        g.strokeStyle = 'rgba(92, 58, 38, 0.48)'; g.lineWidth = 1.8;
-        g.beginPath(); g.moveTo(cx - 2, 154); g.lineTo(cx - 4, 174); g.quadraticCurveTo(cx, 179, cx + 5, 174); g.stroke();
-
-        // Distinctive SLIM neatly trimmed dark mustache curving slightly at corners
-        g.fillStyle = '#1E1613';
+        // Soft nose bridge & tip
+        g.strokeStyle = 'rgba(170, 126, 104, 0.55)';
+        g.lineWidth = 2.1;
+        g.lineCap = 'round';
         g.beginPath();
-        g.moveTo(cx - 20, 189);
-        g.quadraticCurveTo(cx - 10, 181, cx, 183);
-        g.quadraticCurveTo(cx + 10, 181, cx + 20, 189);
-        g.quadraticCurveTo(cx + 11, 185, cx, 186.5);
-        g.quadraticCurveTo(cx - 11, 185, cx - 20, 189);
-        g.closePath(); g.fill();
+        g.moveTo(318, 158); g.lineTo(315, 176); g.quadraticCurveTo(320, 180, 325, 176);
+        g.stroke();
 
-        // Composed slight smile
-        g.fillStyle = '#A9725B';
+        // Slim neatly trimmed mustache
+        g.strokeStyle = '#2B211D';
+        g.lineWidth = 3.2;
         g.beginPath();
-        g.moveTo(cx - 14, 192);
-        g.quadraticCurveTo(cx, 189, cx + 14, 192);
-        g.quadraticCurveTo(cx, 199, cx - 14, 192);
-        g.closePath(); g.fill();
-        g.strokeStyle = 'rgba(72, 42, 32, 0.55)'; g.lineWidth = 1.4;
-        g.beginPath(); g.moveTo(cx - 14, 192); g.quadraticCurveTo(cx, 195, cx + 14, 192); g.stroke();
+        g.moveTo(304, 187); g.quadraticCurveTo(312, 183, 320, 185);
+        g.quadraticCurveTo(328, 183, 336, 187);
+        g.stroke();
 
-        // Small neat dark chin tuft below lower lip
-        g.fillStyle = 'rgba(28, 20, 17, 0.82)';
-        g.beginPath(); g.ellipse(cx, 207, 9, 3.8, 0, 0, Math.PI * 2); g.fill();
+        // Calm confident slight smile
+        g.strokeStyle = '#B87B6C';
+        g.lineWidth = 2.6;
+        g.beginPath();
+        g.moveTo(305, 194); g.quadraticCurveTo(320, 200, 335, 194);
+        g.stroke();
 
-        // Warm champagne rim light on left-facing edge
+        // Small neat chin tuft
+        g.fillStyle = 'rgba(43, 33, 29, 0.72)';
+        g.beginPath(); g.ellipse(320, 209, 9, 3.2, 0, 0, Math.PI * 2); g.fill();
+
+        // Champagne rim light on left edge (facing avenue lamp)
         drawRim(() => {
-          g.moveTo(cx - 24, 84); g.quadraticCurveTo(cx - 48, 102, cx - 47, 150);
-          g.moveTo(265, 248); g.quadraticCurveTo(198, 260, 180, 318); g.lineTo(158, 595);
-          g.moveTo(226, 706); g.lineTo(242, 1238);
+          g.moveTo(314, 90); g.quadraticCurveTo(270, 96, 272, 152);
+          g.moveTo(266, 248); g.quadraticCurveTo(198, 262, 180, 320); g.lineTo(158, 595);
+          g.moveTo(226, 708); g.lineTo(240, 1242);
         });
-
       } else if (id === 'nada') {
         // ======================================================================
-        // NADA — Photo-matched: Soft oval/heart face, fair-to-light warm peach
-        // skin, glossy jet-black hair slicked back from crisp middle part into
-        // LONG SLEEK LOW PONYTAIL draped over her right shoulder, defined black
-        // liner, DISTINCTLY FULL SCULPTED ROSY-PINK LIPS, sand/beige trench coat
-        // with epaulettes open over black square-neck top, dark midi skirt
+        // NADA — Girl, fair-light warm peach complexion (#F9E4D8 / #EECDBC / #D4AE9A)
+        // Sleek middle-parted jet-black hair pulled into long low ponytail draped over
+        // her right shoulder, sleek black eyeliner, noticeably fuller sculpted rosy-pink lips,
+        // warm sand/beige belted trench coat with epaulettes over black square-neck top
         // ======================================================================
-        const skinGrad = g.createLinearGradient(cx - 48, 88, cx + 48, 222);
-        skinGrad.addColorStop(0, '#F4D5C2');
-        skinGrad.addColorStop(0.58, '#E4BC9F');
-        skinGrad.addColorStop(1, '#BE9176');
+        const skin = makeSkinGrad(g, 276, 98, 364, 224, '#F9E4D8', '#EECDBC', '#D4AE9A');
 
         // Ankle boots
         g.fillStyle = '#141724';
-        g.beginPath(); g.moveTo(262, 1152); g.lineTo(302, 1152); g.lineTo(302, 1248); g.lineTo(250, 1248); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(338, 1152); g.lineTo(378, 1152); g.lineTo(390, 1248); g.lineTo(338, 1248); g.closePath(); g.fill();
+        g.beginPath(); g.moveTo(262, 1158); g.lineTo(302, 1158); g.lineTo(302, 1252); g.lineTo(250, 1252); g.closePath(); g.fill();
+        g.beginPath(); g.moveTo(338, 1158); g.lineTo(378, 1158); g.lineTo(390, 1252); g.lineTo(338, 1252); g.closePath(); g.fill();
 
-        // Calves
+        // Lower calves
         g.fillStyle = '#1B2540';
-        g.fillRect(270, 1012, 26, 146);
-        g.fillRect(344, 1012, 26, 146);
+        g.fillRect(270, 1010, 27, 152);
+        g.fillRect(343, 1010, 27, 152);
 
         // Dark midi skirt
-        const skirtGrad = g.createLinearGradient(215, 640, 425, 1020);
-        skirtGrad.addColorStop(0, '#121E3D'); skirtGrad.addColorStop(1, '#081024');
+        const skirtGrad = g.createLinearGradient(210, 640, 430, 1020);
+        skirtGrad.addColorStop(0, '#131F3E'); skirtGrad.addColorStop(1, '#081024');
         g.fillStyle = skirtGrad;
         g.beginPath();
-        g.moveTo(244, 638); g.lineTo(396, 638); g.lineTo(430, 1022); g.lineTo(210, 1022); g.closePath(); g.fill();
+        g.moveTo(244, 640); g.lineTo(396, 640); g.lineTo(430, 1025); g.lineTo(210, 1025); g.closePath(); g.fill();
 
-        // Warm sand/beige double-breasted trench coat with epaulettes
+        // Warm sand/beige belted trench coat
         const trenchGrad = g.createLinearGradient(185, 250, 455, 900);
-        trenchGrad.addColorStop(0, '#E3D0B4'); trenchGrad.addColorStop(0.55, '#C8B08E'); trenchGrad.addColorStop(1, '#988163');
+        trenchGrad.addColorStop(0, '#E4D2B7'); trenchGrad.addColorStop(0.55, '#CBB390'); trenchGrad.addColorStop(1, '#9E8565');
         g.fillStyle = trenchGrad;
         g.beginPath();
-        g.moveTo(275, 252); g.quadraticCurveTo(218, 268, 200, 322);
-        g.lineTo(176, 554); g.lineTo(218, 560); g.lineTo(238, 435);
-        g.lineTo(248, 526); g.lineTo(202, 902); g.lineTo(438, 902); g.lineTo(392, 526);
+        g.moveTo(274, 250); g.quadraticCurveTo(218, 266, 200, 322);
+        g.lineTo(174, 554); g.lineTo(216, 560); g.lineTo(238, 436);
+        g.lineTo(248, 526); g.lineTo(200, 905); g.lineTo(440, 905); g.lineTo(392, 526);
         // Warm speaking hand gesture
-        g.lineTo(402, 435); g.lineTo(454, 480); g.lineTo(496, 418); g.lineTo(466, 396); g.lineTo(436, 440);
-        g.lineTo(440, 322); g.quadraticCurveTo(422, 268, 365, 252); g.closePath(); g.fill();
+        g.lineTo(402, 436); g.lineTo(454, 482); g.lineTo(498, 418); g.lineTo(468, 396); g.lineTo(436, 442);
+        g.lineTo(440, 322); g.quadraticCurveTo(422, 266, 366, 250); g.closePath(); g.fill();
 
-        // Sleek black square-neck top underneath open trench
-        g.fillStyle = '#121318';
-        g.beginPath(); g.moveTo(286, 328); g.lineTo(354, 328); g.lineTo(350, 504); g.lineTo(290, 504); g.closePath(); g.fill();
+        // Black square-neck top visible under trench lapel
+        g.fillStyle = '#0F1118';
+        g.beginPath();
+        g.moveTo(286, 305); g.lineTo(354, 305); g.lineTo(348, 430); g.lineTo(292, 430); g.closePath(); g.fill();
 
-        // Trench lapels, shoulder epaulettes & dark buttons
-        g.fillStyle = '#D6C1A3';
-        g.beginPath(); g.moveTo(275, 252); g.lineTo(244, 345); g.lineTo(292, 422); g.lineTo(286, 252); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(365, 252); g.lineTo(396, 345); g.lineTo(348, 422); g.lineTo(354, 252); g.closePath(); g.fill();
-        g.strokeStyle = 'rgba(72, 54, 34, 0.35)'; g.lineWidth = 2;
-        g.strokeRect(216, 268, 42, 12);
-        g.strokeRect(382, 268, 42, 12);
-        g.fillStyle = '#241E1A';
-        g.beginPath(); g.arc(252, 274, 4.5, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.arc(388, 274, 4.5, 0, Math.PI * 2); g.fill();
+        // Shoulder epaulettes & dark buttons
+        g.fillStyle = '#D2BC9B';
+        g.strokeStyle = 'rgba(80, 62, 40, 0.35)'; g.lineWidth = 2;
+        g.beginPath(); g.roundRect(216, 258, 56, 16, 6); g.fill(); g.stroke();
+        g.beginPath(); g.roundRect(368, 258, 56, 16, 6); g.fill(); g.stroke();
+        g.fillStyle = '#1C1B1E';
+        g.beginPath(); g.arc(262, 266, 4.5, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.arc(378, 266, 4.5, 0, Math.PI * 2); g.fill();
 
         // Trench belt & gold buckle
-        g.fillStyle = '#8F7656';
-        g.fillRect(244, 504, 152, 22);
-        g.strokeStyle = '#F6DA8B'; g.lineWidth = 2.4;
-        g.strokeRect(308, 504, 24, 22);
+        g.fillStyle = '#8F7552';
+        g.fillRect(242, 508, 156, 22);
+        g.strokeStyle = '#F6DA8B'; g.lineWidth = 2.5;
+        g.strokeRect(308, 508, 24, 22);
+
+        // Trench lapels
+        g.strokeStyle = 'rgba(72, 55, 34, 0.38)'; g.lineWidth = 2.5;
+        g.beginPath(); g.moveTo(280, 252); g.lineTo(292, 424); g.moveTo(360, 252); g.lineTo(348, 424); g.stroke();
 
         // Hands
-        g.fillStyle = skinGrad;
-        g.beginPath(); g.ellipse(196, 574, 14, 20, 0.1, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(492, 400, 15, 19, 0.35, 0, Math.PI * 2); g.fill();
+        g.fillStyle = skin;
+        g.beginPath(); g.ellipse(195, 575, 15, 21, 0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(494, 400, 16, 20, 0.35, 0, Math.PI * 2); g.fill();
 
-        // Neck & upper chest skin
-        g.fillStyle = skinGrad;
-        g.beginPath(); g.moveTo(300, 206); g.lineTo(340, 206); g.lineTo(354, 330); g.lineTo(286, 330); g.closePath(); g.fill();
+        // Neck, ears & soft oval head
+        g.fillStyle = skin;
+        g.fillRect(302, 208, 36, 52);
+        g.beginPath(); g.ellipse(275, 160, 8, 15, -0.08, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(365, 160, 8, 15, 0.08, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(320, 156, 44, 58, 0, 0, Math.PI * 2); g.fill();
 
-        // LONG SLEEK JET-BLACK LOW PONYTAIL draped forward over her right shoulder (viewer's left)
-        const ponyGrad = g.createLinearGradient(220, 175, 275, 455);
-        ponyGrad.addColorStop(0, '#120E12'); ponyGrad.addColorStop(0.55, '#1D171E'); ponyGrad.addColorStop(1, '#0C090C');
-        g.fillStyle = ponyGrad;
+        // Soft rose blush
+        g.fillStyle = 'rgba(236, 138, 146, 0.20)';
+        g.beginPath(); g.ellipse(294, 171, 13, 8, 0, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(346, 171, 13, 8, 0, 0, Math.PI * 2); g.fill();
+
+        // Sleek middle-parted jet-black hair pulled back + long sleek ponytail over her right shoulder (viewer's left)
+        g.fillStyle = '#120E12';
         g.beginPath();
-        g.moveTo(278, 172);
-        g.quadraticCurveTo(234, 250, 212, 345);
-        g.quadraticCurveTo(202, 415, 222, 466);
-        g.quadraticCurveTo(256, 422, 274, 342);
-        g.quadraticCurveTo(288, 262, 294, 198);
-        g.closePath(); g.fill();
-        // Glossy ponytail sheen
-        g.strokeStyle = 'rgba(255, 242, 220, 0.16)'; g.lineWidth = 2.4;
-        g.beginPath(); g.moveTo(266, 210); g.quadraticCurveTo(234, 305, 228, 415); g.stroke();
-
-        // Delicate visible ears
-        g.fillStyle = '#E0B499';
-        g.beginPath(); g.ellipse(cx - 44, 160, 7.5, 14, -0.1, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(cx + 44, 160, 7.5, 14, 0.1, 0, Math.PI * 2); g.fill();
-
-        // Soft oval/heart-shaped face
-        g.fillStyle = skinGrad;
+        g.moveTo(275, 154); g.quadraticCurveTo(273, 94, 320, 90);
+        g.quadraticCurveTo(367, 94, 365, 154);
+        g.quadraticCurveTo(354, 114, 320, 112);
+        g.quadraticCurveTo(286, 114, 275, 154); g.closePath(); g.fill();
+        // Crisp center part highlight
+        g.strokeStyle = 'rgba(249, 228, 216, 0.65)'; g.lineWidth = 1.6;
+        g.beginPath(); g.moveTo(320, 91); g.lineTo(320, 112); g.stroke();
+        // Long sleek ponytail draped over right shoulder (viewer's left)
+        g.fillStyle = '#120E12';
         g.beginPath();
-        g.moveTo(cx - 42, 144);
-        g.quadraticCurveTo(cx - 44, 94, cx, 90);
-        g.quadraticCurveTo(cx + 44, 94, cx + 42, 144);
-        g.quadraticCurveTo(cx + 38, 196, cx, 214);
-        g.quadraticCurveTo(cx - 38, 196, cx - 42, 144);
-        g.closePath(); g.fill();
+        g.moveTo(274, 176); g.quadraticCurveTo(246, 250, 222, 340);
+        g.quadraticCurveTo(208, 410, 232, 468);
+        g.quadraticCurveTo(256, 410, 266, 336);
+        g.quadraticCurveTo(278, 258, 286, 198); g.closePath(); g.fill();
 
-        // Soft rosy cheek blush
-        const blushL = g.createRadialGradient(cx - 24, 172, 2, cx - 24, 172, 18);
-        blushL.addColorStop(0, 'rgba(228, 128, 136, 0.28)'); blushL.addColorStop(1, 'rgba(228, 128, 136, 0)');
-        g.fillStyle = blushL; g.beginPath(); g.arc(cx - 24, 172, 18, 0, Math.PI * 2); g.fill();
-        const blushR = g.createRadialGradient(cx + 24, 172, 2, cx + 24, 172, 18);
-        blushR.addColorStop(0, 'rgba(228, 128, 136, 0.28)'); blushR.addColorStop(1, 'rgba(228, 128, 136, 0)');
-        g.fillStyle = blushR; g.beginPath(); g.arc(cx + 24, 172, 18, 0, Math.PI * 2); g.fill();
-
-        // Glossy jet-black hair slicked smoothly back with CRISP CENTER MIDDLE PART
-        g.fillStyle = '#110D11';
-        g.beginPath();
-        g.moveTo(cx - 43, 148);
-        g.quadraticCurveTo(cx - 46, 86, cx, 82);
-        g.quadraticCurveTo(cx + 46, 86, cx + 43, 148);
-        g.quadraticCurveTo(cx + 36, 108, cx + 2, 102);
-        g.lineTo(cx, 106);
-        g.lineTo(cx - 2, 102);
-        g.quadraticCurveTo(cx - 36, 108, cx - 43, 148);
-        g.closePath(); g.fill();
-        // Crisp center part line
-        g.strokeStyle = 'rgba(235, 198, 178, 0.65)'; g.lineWidth = 1.6;
-        g.beginPath(); g.moveTo(cx, 83); g.lineTo(cx, 106); g.stroke();
-
-        // Cleanly sculpted dark arched eyebrows
-        g.fillStyle = '#1D1517';
-        g.beginPath(); g.moveTo(cx - 34, 141); g.quadraticCurveTo(cx - 20, 133, cx - 7, 139); g.lineTo(cx - 8, 142.5); g.quadraticCurveTo(cx - 20, 137.5, cx - 33, 143.5); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(cx + 34, 141); g.quadraticCurveTo(cx + 20, 133, cx + 7, 139); g.lineTo(cx + 8, 142.5); g.quadraticCurveTo(cx + 20, 137.5, cx + 33, 143.5); g.closePath(); g.fill();
-
-        // Expressive dark brown almond eyes with crisp black eyeliner & subtle wing
-        drawEyes(cx - 19.5, cx + 19.5, 152, 11.2, 5.8, '#2C1B14', true, false, true);
-
-        // Slender refined nose
-        g.strokeStyle = 'rgba(130, 86, 68, 0.42)'; g.lineWidth = 1.5;
-        g.beginPath(); g.moveTo(cx - 1.5, 154); g.lineTo(cx - 3, 172); g.quadraticCurveTo(cx, 176, cx + 3.5, 172); g.stroke();
-
-        // DISTINCTLY FULL, SCULPTED ROSY-PINK LIPS (defined cupid's bow, plump lower lip, glossy sheen)
-        const lipGrad = g.createLinearGradient(cx, 182, cx, 202);
-        lipGrad.addColorStop(0, '#DF6F86');
-        lipGrad.addColorStop(0.48, '#C9546E');
-        lipGrad.addColorStop(1, '#E68398');
-        g.fillStyle = lipGrad;
-        g.beginPath();
-        g.moveTo(cx - 16.5, 189);
-        g.quadraticCurveTo(cx - 8, 182, cx - 3.5, 185);
-        g.quadraticCurveTo(cx, 187.2, cx + 3.5, 185);
-        g.quadraticCurveTo(cx + 8, 182, cx + 16.5, 189);
-        g.quadraticCurveTo(cx + 9, 201.5, cx, 201.5);
-        g.quadraticCurveTo(cx - 9, 201.5, cx - 16.5, 189);
-        g.closePath(); g.fill();
-        // Soft lip parting line & glossy pink-rose sheen
-        g.strokeStyle = 'rgba(120, 36, 56, 0.45)'; g.lineWidth = 1.3;
-        g.beginPath(); g.moveTo(cx - 15.5, 189.5); g.quadraticCurveTo(cx, 192.5, cx + 15.5, 189.5); g.stroke();
-        g.fillStyle = 'rgba(255, 232, 238, 0.52)';
-        g.beginPath(); g.ellipse(cx, 195.5, 7.5, 2.4, 0, 0, Math.PI * 2); g.fill();
-
-        // Warm rim light on right-facing edge
-        drawRim(() => {
-          g.moveTo(cx + 4, 82); g.quadraticCurveTo(cx + 46, 88, cx + 43, 148);
-          g.moveTo(365, 252); g.quadraticCurveTo(422, 268, 440, 322);
-          g.moveTo(392, 526); g.lineTo(438, 902);
+        // Facial features: cleanly shaped dark brows, expressive dark eyes with sleek black eyeliner
+        drawEyes(g, 320, 154, 18.5, 10.5, 5.4, blink, {
+          irisColor: '#2B1B15',
+          liner: true,
+          winged: false,
+          browColor: '#1E1514',
+          browThick: 3.8,
+          browArch: 5.5,
+          browYOffset: 15
         });
 
+        // Delicate nose
+        g.strokeStyle = 'rgba(176, 130, 114, 0.55)'; g.lineWidth = 1.9;
+        g.beginPath(); g.moveTo(319, 158); g.lineTo(317, 174); g.quadraticCurveTo(320, 177, 323, 174); g.stroke();
+
+        // Noticeably fuller sculpted rosy-pink lips with defined cupid's bow + soft glossy sheen
+        g.fillStyle = '#D96D7E';
+        g.beginPath();
+        g.moveTo(302, 191);
+        g.quadraticCurveTo(312, 183, 320, 187.5);
+        g.quadraticCurveTo(328, 183, 338, 191);
+        g.quadraticCurveTo(320, 194, 302, 191);
+        g.closePath(); g.fill();
+        g.fillStyle = '#E58090';
+        g.beginPath();
+        g.moveTo(303, 191);
+        g.quadraticCurveTo(320, 204, 337, 191);
+        g.quadraticCurveTo(320, 194, 303, 191);
+        g.closePath(); g.fill();
+        // Lip gloss highlight
+        g.fillStyle = 'rgba(255, 240, 244, 0.58)';
+        g.beginPath(); g.ellipse(320, 195.5, 8.5, 2.2, 0, 0, Math.PI * 2); g.fill();
+
+        // Warm rim light on right edge
+        drawRim(() => {
+          g.moveTo(324, 90); g.quadraticCurveTo(368, 96, 366, 156);
+          g.moveTo(366, 250); g.quadraticCurveTo(422, 266, 440, 322);
+          g.moveTo(392, 526); g.lineTo(440, 905);
+        });
       } else if (id === 'yousra') {
         // ======================================================================
-        // YOUSRA — Photo-matched: Balanced oval face, light neutral-peach skin,
-        // LONG STRAIGHT-TO-SOFTLY-FLOWING DARK ASH-BLONDE / LIGHT CHESTNUT HAIR
-        // loose over both shoulders with golden-ash highlights & small gold hoops,
-        // THICK BOLD DARK EYEBROWS, SHARP BLACK WINGED CAT-EYE EYELINER,
-        // full glossy warm peach-nude lips, dark navy belted overcoat + portfolio
+        // YOUSRA — Girl, fair-light warm complexion (#F8E2D2 / #ECC9B5 / #D0A992)
+        // Loose long straight dark ash-blonde / light chestnut hair with golden-ash highlights,
+        // small gold hoop earrings, bold dark eyebrows, sharp black winged cat-eye eyeliner,
+        // full glossy peach-nude lips, belted dark navy overcoat, executive portfolio
         // ======================================================================
-        const skinGrad = g.createLinearGradient(cx - 48, 86, cx + 48, 222);
-        skinGrad.addColorStop(0, '#F0CCB5');
-        skinGrad.addColorStop(0.58, '#DFB498');
-        skinGrad.addColorStop(1, '#B8896E');
+        const skin = makeSkinGrad(g, 276, 92, 364, 218, '#F8E2D2', '#ECC9B5', '#D0A992');
 
         // Heels
         g.fillStyle = '#121520';
-        g.beginPath(); g.ellipse(264, 1248, 28, 13, 0, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(376, 1248, 28, 13, 0, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(262, 1250, 28, 13, 0, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(378, 1250, 28, 13, 0, 0, Math.PI * 2); g.fill();
 
-        // Wide-leg dark trousers
-        const trGrad = g.createLinearGradient(215, 645, 425, 1242);
+        // Tailored wide-leg trousers
+        const trGrad = g.createLinearGradient(210, 640, 430, 1244);
         trGrad.addColorStop(0, '#16254A'); trGrad.addColorStop(1, '#081026');
         g.fillStyle = trGrad;
         g.beginPath();
-        g.moveTo(238, 640); g.lineTo(402, 640); g.lineTo(420, 1240); g.lineTo(336, 1240);
-        g.lineTo(cx, 788); g.lineTo(304, 1240); g.lineTo(220, 1240); g.closePath(); g.fill();
+        g.moveTo(236, 640); g.lineTo(404, 640); g.lineTo(420, 1244); g.lineTo(338, 1244);
+        g.lineTo(320, 785); g.lineTo(302, 1244); g.lineTo(220, 1244); g.closePath(); g.fill();
 
-        // Back layer of LONG DARK ASH-BLONDE / LIGHT CHESTNUT HAIR
-        const hairBack = g.createLinearGradient(cx - 85, 95, cx + 85, 390);
-        hairBack.addColorStop(0, '#5A4A3A');
-        hairBack.addColorStop(0.45, '#76614A');
-        hairBack.addColorStop(1, '#4C3D2E');
-        g.fillStyle = hairBack;
+        // Loose long straight dark ash-blonde / light chestnut hair (back layer)
+        const hairGrad = g.createLinearGradient(240, 90, 400, 390);
+        hairGrad.addColorStop(0, '#5A483A'); hairGrad.addColorStop(0.5, '#6F5A47'); hairGrad.addColorStop(1, '#4B3A2E');
+        g.fillStyle = hairGrad;
         g.beginPath();
-        g.moveTo(cx - 48, 118);
-        g.quadraticCurveTo(cx - 82, 235, cx - 76, 385);
-        g.lineTo(cx + 76, 385);
-        g.quadraticCurveTo(cx + 82, 235, cx + 48, 118);
-        g.closePath(); g.fill();
+        g.moveTo(264, 132); g.quadraticCurveTo(236, 250, 240, 376);
+        g.lineTo(400, 376); g.quadraticCurveTo(404, 250, 376, 132); g.closePath(); g.fill();
 
-        // Tailored dark navy belted long overcoat
-        const overGrad = g.createLinearGradient(180, 244, 460, 935);
-        overGrad.addColorStop(0, '#1D2F5C'); overGrad.addColorStop(0.55, '#111F42'); overGrad.addColorStop(1, '#081024');
+        // Structured belted dark navy long overcoat
+        const overGrad = g.createLinearGradient(180, 242, 460, 935);
+        overGrad.addColorStop(0, '#1E3160'); overGrad.addColorStop(0.55, '#111F42'); overGrad.addColorStop(1, '#081024');
         g.fillStyle = overGrad;
         g.beginPath();
-        g.moveTo(272, 244); g.quadraticCurveTo(214, 260, 196, 316);
-        g.lineTo(174, 570); g.lineTo(216, 576); g.lineTo(236, 440);
-        g.lineTo(246, 522); g.lineTo(206, 930); g.lineTo(434, 930); g.lineTo(394, 522);
-        g.lineTo(404, 440); g.lineTo(426, 554); g.lineTo(464, 546); g.lineTo(444, 316);
-        g.quadraticCurveTo(426, 260, 368, 244); g.closePath(); g.fill();
+        g.moveTo(272, 242); g.quadraticCurveTo(212, 258, 196, 314);
+        g.lineTo(174, 570); g.lineTo(216, 576); g.lineTo(236, 438);
+        g.lineTo(246, 520); g.lineTo(204, 932); g.lineTo(436, 932); g.lineTo(394, 520);
+        g.lineTo(404, 438); g.lineTo(428, 554); g.lineTo(466, 546); g.lineTo(444, 314);
+        g.quadraticCurveTo(428, 258, 368, 242); g.closePath(); g.fill();
 
-        // Soft warm neutral blouse underneath
-        g.fillStyle = '#E8D9C8';
-        g.beginPath(); g.moveTo(294, 246); g.lineTo(346, 246); g.lineTo(cx, 378); g.closePath(); g.fill();
-
-        // Belted waist with gold buckle
+        // Gold-buckled belt
         g.fillStyle = '#091229';
         g.fillRect(242, 498, 156, 20);
-        g.strokeStyle = '#F6DA8B'; g.lineWidth = 2.4;
-        g.strokeRect(309, 498, 22, 20);
+        g.strokeStyle = '#F6DA8B'; g.lineWidth = 2.5;
+        g.strokeRect(308, 498, 24, 20);
 
         // Slim executive leather portfolio
         g.fillStyle = '#3B281E';
@@ -1910,257 +1861,187 @@
         g.beginPath(); g.roundRect(148, 526, 80, 114, 8); g.fill(); g.stroke();
 
         // Hands
-        g.fillStyle = skinGrad;
-        g.beginPath(); g.ellipse(192, 580, 14, 19, 0.1, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(446, 566, 14, 19, -0.1, 0, Math.PI * 2); g.fill();
+        g.fillStyle = skin;
+        g.beginPath(); g.ellipse(192, 580, 15, 20, 0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(446, 566, 15, 20, -0.1, 0, Math.PI * 2); g.fill();
 
-        // Neck
-        g.fillStyle = skinGrad;
-        g.fillRect(302, 198, 36, 52);
+        // Neck & balanced oval head
+        g.fillStyle = skin;
+        g.fillRect(302, 200, 36, 48);
+        g.beginPath(); g.ellipse(320, 148, 43, 57, 0, 0, Math.PI * 2); g.fill();
 
-        // Small gold hoop earrings peeking out
+        // Small gold hoop earrings
         g.strokeStyle = '#F6DA8B'; g.lineWidth = 2.6;
-        g.beginPath(); g.arc(cx - 44, 174, 6.5, 0.3, Math.PI * 1.6); g.stroke();
-        g.beginPath(); g.arc(cx + 44, 174, 6.5, -0.6, Math.PI * 0.9); g.stroke();
+        g.beginPath(); g.arc(276, 166, 7, 0.2, Math.PI * 1.4); g.stroke();
+        g.beginPath(); g.arc(364, 166, 7, -0.4, Math.PI * 0.9); g.stroke();
 
-        // Balanced sculpted oval face
-        g.fillStyle = skinGrad;
+        // Soft peach blush
+        g.fillStyle = 'rgba(232, 146, 128, 0.18)';
+        g.beginPath(); g.ellipse(294, 164, 13, 8, 0, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(346, 164, 13, 8, 0, 0, Math.PI * 2); g.fill();
+
+        // Front framing dark ash-blonde hair + golden-ash vertical highlights
+        g.fillStyle = hairGrad;
         g.beginPath();
-        g.moveTo(cx - 43, 140);
-        g.quadraticCurveTo(cx - 44, 90, cx, 86);
-        g.quadraticCurveTo(cx + 44, 90, cx + 43, 140);
-        g.quadraticCurveTo(cx + 40, 192, cx, 210);
-        g.quadraticCurveTo(cx - 40, 192, cx - 43, 140);
-        g.closePath(); g.fill();
-
-        // Soft rose-peach cheek blush
-        const yBlushL = g.createRadialGradient(cx - 24, 168, 2, cx - 24, 168, 17);
-        yBlushL.addColorStop(0, 'rgba(222, 134, 120, 0.24)'); yBlushL.addColorStop(1, 'rgba(222, 134, 120, 0)');
-        g.fillStyle = yBlushL; g.beginPath(); g.arc(cx - 24, 168, 17, 0, Math.PI * 2); g.fill();
-        const yBlushR = g.createRadialGradient(cx + 24, 168, 2, cx + 24, 168, 17);
-        yBlushR.addColorStop(0, 'rgba(222, 134, 120, 0.24)'); yBlushR.addColorStop(1, 'rgba(222, 134, 120, 0)');
-        g.fillStyle = yBlushR; g.beginPath(); g.arc(cx + 24, 168, 17, 0, Math.PI * 2); g.fill();
-
-        // Loose dark ash-blonde / light chestnut hair cascading over both shoulders (front strands)
-        const hairFront = g.createLinearGradient(cx - 75, 80, cx + 75, 390);
-        hairFront.addColorStop(0, '#5E4D3B');
-        hairFront.addColorStop(0.4, '#8A7358');
-        hairFront.addColorStop(0.75, '#6B5743');
-        hairFront.addColorStop(1, '#4E3F30');
-        g.fillStyle = hairFront;
-        // Left cascading side
-        g.beginPath();
-        g.moveTo(cx, 78);
-        g.quadraticCurveTo(cx - 46, 80, cx - 56, 138);
-        g.quadraticCurveTo(cx - 78, 245, cx - 72, 392);
-        g.lineTo(cx - 42, 386);
-        g.quadraticCurveTo(cx - 48, 255, cx - 40, 146);
-        g.quadraticCurveTo(cx - 32, 102, cx, 98);
-        g.closePath(); g.fill();
-        // Right cascading side
-        g.beginPath();
-        g.moveTo(cx, 78);
-        g.quadraticCurveTo(cx + 46, 80, cx + 56, 138);
-        g.quadraticCurveTo(cx + 78, 245, cx + 72, 392);
-        g.lineTo(cx + 42, 386);
-        g.quadraticCurveTo(cx + 48, 255, cx + 40, 146);
-        g.quadraticCurveTo(cx + 32, 102, cx, 98);
-        g.closePath(); g.fill();
-
-        // Vertical dark-blonde / warm ash-gold highlight strands
-        g.strokeStyle = 'rgba(218, 190, 142, 0.34)'; g.lineWidth = 2.2;
-        [-58, -50, 50, 58].forEach(ox => {
-          g.beginPath();
-          g.moveTo(cx + ox * 0.72, 118);
-          g.quadraticCurveTo(cx + ox * 1.1, 240, cx + ox * 1.02, 372);
-          g.stroke();
+        g.moveTo(274, 146); g.quadraticCurveTo(272, 82, 320, 80);
+        g.quadraticCurveTo(368, 82, 366, 146);
+        g.quadraticCurveTo(354, 108, 320, 106);
+        g.quadraticCurveTo(286, 108, 274, 146); g.closePath(); g.fill();
+        // Smooth vertical golden-ash highlights
+        g.strokeStyle = 'rgba(206, 178, 138, 0.42)'; g.lineWidth = 2.4;
+        [256, 266, 374, 384].forEach(hx => {
+          g.beginPath(); g.moveTo(hx, 140); g.lineTo(hx + (hx < 320 ? -8 : 8), 355); g.stroke();
         });
 
-        // THICK, FULL, BOLD DARK BROWN-BLACK NATURAL EYEBROWS
-        g.fillStyle = '#191311';
-        g.beginPath(); g.moveTo(cx - 36, 137); g.quadraticCurveTo(cx - 21, 128, cx - 7, 134); g.lineTo(cx - 8, 140.5); g.quadraticCurveTo(cx - 21, 136, cx - 35, 141.5); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(cx + 36, 137); g.quadraticCurveTo(cx + 21, 128, cx + 7, 134); g.lineTo(cx + 8, 140.5); g.quadraticCurveTo(cx + 21, 136, cx + 35, 141.5); g.closePath(); g.fill();
+        // Bold dark eyebrows + sharp black winged cat-eye eyeliner
+        drawEyes(g, 320, 147, 18.5, 10.5, 5.2, blink, {
+          irisColor: '#36231B',
+          liner: true,
+          winged: true,
+          browColor: '#251B18',
+          browThick: 4.8,
+          browArch: 5,
+          browYOffset: 15
+        });
 
-        // Warm dark brown almond eyes with SHARP BLACK WINGED CAT-EYE EYELINER
-        drawEyes(cx - 20, cx + 20, 149, 11.4, 5.6, '#332016', true, true, true);
+        // Refined nose
+        g.strokeStyle = 'rgba(170, 126, 108, 0.52)'; g.lineWidth = 1.9;
+        g.beginPath(); g.moveTo(319, 151); g.lineTo(317, 168); g.quadraticCurveTo(320, 171, 323, 168); g.stroke();
 
-        // Graceful straight nose
-        g.strokeStyle = 'rgba(130, 86, 68, 0.42)'; g.lineWidth = 1.6;
-        g.beginPath(); g.moveTo(cx - 1.5, 150); g.lineTo(cx - 3, 169); g.quadraticCurveTo(cx, 173, cx + 3.5, 169); g.stroke();
-
-        // Full glossy warm peach-nude / terracotta-rose lips
-        const yLip = g.createLinearGradient(cx, 179, cx, 198);
-        yLip.addColorStop(0, '#CC7D68');
-        yLip.addColorStop(0.5, '#BA6C58');
-        yLip.addColorStop(1, '#D88E78');
-        g.fillStyle = yLip;
+        // Full glossy peach-nude lips
+        g.fillStyle = '#C9836D';
         g.beginPath();
-        g.moveTo(cx - 16, 186);
-        g.quadraticCurveTo(cx - 7.5, 180, cx - 3, 182.5);
-        g.quadraticCurveTo(cx, 184.5, cx + 3, 182.5);
-        g.quadraticCurveTo(cx + 7.5, 180, cx + 16, 186);
-        g.quadraticCurveTo(cx + 8.5, 196.5, cx, 196.5);
-        g.quadraticCurveTo(cx - 8.5, 196.5, cx - 16, 186);
+        g.moveTo(303, 184);
+        g.quadraticCurveTo(312, 177.5, 320, 181);
+        g.quadraticCurveTo(328, 177.5, 337, 184);
+        g.quadraticCurveTo(320, 186.5, 303, 184);
         g.closePath(); g.fill();
-        g.strokeStyle = 'rgba(110, 52, 40, 0.45)'; g.lineWidth = 1.3;
-        g.beginPath(); g.moveTo(cx - 15, 186.5); g.quadraticCurveTo(cx, 188.5, cx + 15, 186.5); g.stroke();
-        g.fillStyle = 'rgba(255, 236, 224, 0.48)';
-        g.beginPath(); g.ellipse(cx, 191.5, 7, 2.2, 0, 0, Math.PI * 2); g.fill();
+        g.fillStyle = '#D9947E';
+        g.beginPath();
+        g.moveTo(304, 184);
+        g.quadraticCurveTo(320, 195.5, 336, 184);
+        g.quadraticCurveTo(320, 186.5, 304, 184);
+        g.closePath(); g.fill();
+        g.fillStyle = 'rgba(255, 240, 232, 0.55)';
+        g.beginPath(); g.ellipse(320, 188, 7.5, 2, 0, 0, Math.PI * 2); g.fill();
 
-        // Warm rim light on left-facing edge
+        // Warm rim light on left edge
         drawRim(() => {
-          g.moveTo(cx - 4, 78); g.quadraticCurveTo(cx - 48, 82, cx - 56, 140);
-          g.moveTo(272, 244); g.quadraticCurveTo(214, 260, 196, 316); g.lineTo(174, 570);
-          g.moveTo(246, 522); g.lineTo(206, 930);
+          g.moveTo(316, 80); g.quadraticCurveTo(272, 86, 266, 148);
+          g.moveTo(272, 242); g.quadraticCurveTo(212, 258, 196, 314); g.lineTo(174, 570);
+          g.moveTo(246, 520); g.lineTo(204, 932);
         });
-
       } else {
         // ======================================================================
-        // HAITAM — Photo-matched: Broad fuller rounded-oval face, strong jawline,
-        // SHORT DARK BROWN HAIR (clearly visible hair, tightly cropped sides,
-        // soft textured volume on top), THICK DARK EYEBROWS, FULL NEATLY TRIMMED
-        // DARK BEARD & CONNECTED MUSTACHE, friendly closed-mouth smile,
-        // tall broad-shouldered dark charcoal/black overcoat over open-collar black shirt
+        // HAITAM — Boy, fair-light warm complexion (#F7E2D4 / #EAC7B2 / #CFA891)
+        // Broad rounded-oval face, visible neat short dark brown cropped hair with light
+        // textured volume on top & tighter cropped sides (not bald), thick dark eyebrows,
+        // neatly trimmed full dark beard & connected mustache, friendly warm smile,
+        // tall broad-shouldered dark charcoal/black tailored long overcoat
         // ======================================================================
-        const skinGrad = g.createLinearGradient(cx - 56, 82, cx + 56, 225);
-        skinGrad.addColorStop(0, '#E0BC9E');
-        skinGrad.addColorStop(0.55, '#C89F80');
-        skinGrad.addColorStop(1, '#987257');
+        const skin = makeSkinGrad(g, 268, 86, 372, 218, '#F7E2D4', '#EAC7B2', '#CFA891');
 
-        // Polished dark leather shoes
-        g.fillStyle = '#10131C';
-        g.beginPath(); g.ellipse(254, 1246, 40, 17, -0.05, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(386, 1246, 40, 17, 0.05, 0, Math.PI * 2); g.fill();
+        // Leather dress shoes
+        g.fillStyle = '#10141E';
+        g.beginPath(); g.ellipse(254, 1248, 40, 16, -0.05, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(386, 1248, 40, 16, 0.05, 0, Math.PI * 2); g.fill();
 
-        // Dark charcoal trousers
-        const hLeg = g.createLinearGradient(215, 700, 425, 1240);
-        hLeg.addColorStop(0, '#1A202E'); hLeg.addColorStop(1, '#0A0D16');
+        // Tailored dark trousers
+        const hLeg = g.createLinearGradient(210, 700, 430, 1242);
+        hLeg.addColorStop(0, '#181E2E'); hLeg.addColorStop(1, '#090C14');
         g.fillStyle = hLeg;
         g.beginPath();
-        g.moveTo(228, 700); g.lineTo(412, 700); g.lineTo(408, 1238); g.lineTo(346, 1238);
-        g.lineTo(cx, 830); g.lineTo(294, 1238); g.lineTo(232, 1238); g.closePath(); g.fill();
+        g.moveTo(228, 700); g.lineTo(412, 700); g.lineTo(408, 1242); g.lineTo(346, 1242);
+        g.lineTo(320, 830); g.lineTo(294, 1242); g.lineTo(232, 1242); g.closePath(); g.fill();
 
         // Tall broad-shouldered dark charcoal/black tailored long overcoat
-        const hCoat = g.createLinearGradient(148, 238, 492, 960);
-        hCoat.addColorStop(0, '#222836'); hCoat.addColorStop(0.5, '#141822'); hCoat.addColorStop(1, '#090C12');
+        const hCoat = g.createLinearGradient(150, 236, 490, 965);
+        hCoat.addColorStop(0, '#222836'); hCoat.addColorStop(0.5, '#151924'); hCoat.addColorStop(1, '#0B0E16');
         g.fillStyle = hCoat;
         g.beginPath();
         g.moveTo(256, 236); g.quadraticCurveTo(174, 250, 154, 312);
-        g.lineTo(136, 628); g.lineTo(184, 634); g.lineTo(204, 446);
-        g.lineTo(200, 956); g.lineTo(440, 956); g.lineTo(436, 446);
-        g.lineTo(456, 634); g.lineTo(504, 628); g.lineTo(486, 312);
+        g.lineTo(136, 628); g.lineTo(186, 634); g.lineTo(204, 446);
+        g.lineTo(200, 960); g.lineTo(440, 960); g.lineTo(436, 446);
+        g.lineTo(454, 634); g.lineTo(504, 628); g.lineTo(486, 312);
         g.quadraticCurveTo(466, 250, 384, 236); g.closePath(); g.fill();
 
-        // Open-collar black/dark-charcoal shirt underneath
-        g.fillStyle = '#0F1218';
-        g.beginPath(); g.moveTo(284, 236); g.lineTo(356, 236); g.lineTo(cx, 378); g.closePath(); g.fill();
-        g.strokeStyle = 'rgba(246, 218, 139, 0.28)'; g.lineWidth = 2.5;
-        g.beginPath(); g.moveTo(280, 238); g.lineTo(262, 348); g.lineTo(cx - 2, 434); g.stroke();
-        g.beginPath(); g.moveTo(360, 238); g.lineTo(378, 348); g.lineTo(cx + 2, 434); g.stroke();
+        // Dark open-collar shirt & coat lapels
+        g.fillStyle = '#0D1018';
+        g.beginPath(); g.moveTo(288, 236); g.lineTo(352, 236); g.lineTo(320, 368); g.closePath(); g.fill();
+        g.strokeStyle = 'rgba(246, 218, 139, 0.32)'; g.lineWidth = 2.8;
+        g.beginPath(); g.moveTo(282, 238); g.lineTo(266, 350); g.lineTo(318, 440); g.stroke();
+        g.beginPath(); g.moveTo(358, 238); g.lineTo(374, 350); g.lineTo(322, 440); g.stroke();
 
         // Hands
-        g.fillStyle = skinGrad;
-        g.beginPath(); g.ellipse(158, 648, 18, 24, 0.08, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(482, 648, 18, 24, -0.08, 0, Math.PI * 2); g.fill();
+        g.fillStyle = skin;
+        g.beginPath(); g.ellipse(160, 650, 18, 24, 0.08, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(480, 650, 18, 24, -0.08, 0, Math.PI * 2); g.fill();
 
-        // Sturdy neck
-        g.fillStyle = skinGrad;
-        g.fillRect(294, 198, 52, 52);
+        // Neck, ears & broad rounded-oval head
+        g.fillStyle = skin;
+        g.fillRect(294, 198, 52, 46);
+        g.beginPath(); g.ellipse(268, 152, 9, 16, -0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(372, 152, 9, 16, 0.1, 0, Math.PI * 2); g.fill();
+        g.beginPath(); g.ellipse(320, 146, 51, 61, 0, 0, Math.PI * 2); g.fill();
 
-        // Ears
-        g.fillStyle = '#C09678';
-        g.beginPath(); g.ellipse(cx - 52, 152, 8.5, 16, -0.08, 0, Math.PI * 2); g.fill();
-        g.beginPath(); g.ellipse(cx + 52, 152, 8.5, 16, 0.08, 0, Math.PI * 2); g.fill();
-
-        // Broad, fuller rounded-oval face with strong jawline
-        g.fillStyle = skinGrad;
+        // Visible neat short dark brown cropped hair (textured volume on top + tighter cropped sides)
+        g.fillStyle = '#332620';
         g.beginPath();
-        g.moveTo(cx - 50, 140);
-        g.quadraticCurveTo(cx - 52, 86, cx, 82);
-        g.quadraticCurveTo(cx + 52, 86, cx + 50, 140);
-        g.quadraticCurveTo(cx + 49, 192, cx, 214);
-        g.quadraticCurveTo(cx - 49, 192, cx - 50, 140);
-        g.closePath(); g.fill();
+        g.moveTo(270, 138); g.quadraticCurveTo(268, 86, 320, 81);
+        g.quadraticCurveTo(372, 86, 370, 138);
+        g.quadraticCurveTo(360, 110, 320, 108);
+        g.quadraticCurveTo(280, 110, 270, 138); g.closePath(); g.fill();
+        // Soft textured crown strokes
+        g.fillStyle = '#3E2F28';
+        [[292, 94, 14], [312, 89, 15], [332, 90, 14], [349, 96, 12]].forEach(([hx, hy, hr]) => {
+          g.beginPath(); g.ellipse(hx, hy, hr, hr * 0.65, 0, 0, Math.PI * 2); g.fill();
+        });
 
-        // SHORT DARK BROWN HAIR (clearly visible volume on top + tightly cropped sides)
-        // Tightly cropped sides/temples
-        g.fillStyle = 'rgba(42, 33, 28, 0.72)';
-        g.beginPath(); g.moveTo(cx - 51, 144); g.lineTo(cx - 51, 108); g.lineTo(cx - 42, 104); g.lineTo(cx - 44, 142); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(cx + 51, 144); g.lineTo(cx + 51, 108); g.lineTo(cx + 42, 104); g.lineTo(cx + 44, 142); g.closePath(); g.fill();
-        // Soft textured dark brown hair volume on top
-        const hHairGrad = g.createLinearGradient(cx - 46, 68, cx + 46, 112);
-        hHairGrad.addColorStop(0, '#3D3028');
-        hHairGrad.addColorStop(0.5, '#2A201B');
-        hHairGrad.addColorStop(1, '#1E1714');
-        g.fillStyle = hHairGrad;
+        // Neatly trimmed full dark beard & connected mustache
+        g.fillStyle = 'rgba(34, 24, 20, 0.86)';
         g.beginPath();
-        g.moveTo(cx - 47, 112);
-        g.quadraticCurveTo(cx - 48, 74, cx, 70);
-        g.quadraticCurveTo(cx + 48, 74, cx + 47, 112);
-        g.quadraticCurveTo(cx + 28, 94, cx, 94);
-        g.quadraticCurveTo(cx - 28, 94, cx - 47, 112);
+        g.moveTo(271, 156);
+        g.quadraticCurveTo(273, 204, 320, 211);
+        g.quadraticCurveTo(367, 204, 369, 156);
+        g.quadraticCurveTo(360, 178, 342, 184);
+        g.quadraticCurveTo(320, 198, 298, 184);
+        g.quadraticCurveTo(280, 178, 271, 156);
         g.closePath(); g.fill();
-
-        // FULL, NEATLY TRIMMED DARK BEARD & CONNECTED MUSTACHE covering jawline, chin & lower cheeks
-        const beardGrad = g.createLinearGradient(cx, 162, cx, 218);
-        beardGrad.addColorStop(0, 'rgba(30, 22, 18, 0.76)');
-        beardGrad.addColorStop(0.45, 'rgba(24, 18, 15, 0.94)');
-        beardGrad.addColorStop(1, '#15100D');
-        g.fillStyle = beardGrad;
+        // Connected mustache
+        g.strokeStyle = 'rgba(34, 24, 20, 0.90)';
+        g.lineWidth = 4.2;
+        g.lineCap = 'round';
         g.beginPath();
-        g.moveTo(cx - 48, 158);
-        g.quadraticCurveTo(cx - 44, 174, cx - 22, 175);
-        g.quadraticCurveTo(cx, 173, cx + 22, 175);
-        g.quadraticCurveTo(cx + 44, 174, cx + 48, 158);
-        g.quadraticCurveTo(cx + 50, 196, cx, 217);
-        g.quadraticCurveTo(cx - 50, 196, cx - 48, 158);
-        g.closePath(); g.fill();
+        g.moveTo(300, 181); g.quadraticCurveTo(310, 174, 320, 177);
+        g.quadraticCurveTo(330, 174, 340, 181);
+        g.stroke();
 
-        // Clear small skin opening around mouth inside beard
-        g.fillStyle = skinGrad;
-        g.beginPath(); g.ellipse(cx, 188, 18, 9.5, 0, 0, Math.PI * 2); g.fill();
+        // Thick dark eyebrows & warm dark eyes
+        drawEyes(g, 320, 144, 20, 10.5, 5.2, blink, {
+          irisColor: '#2E1E17',
+          browColor: '#1E1512',
+          browThick: 5.5,
+          browArch: 3.5,
+          browYOffset: 15
+        });
 
-        // Connected neat mustache
-        g.fillStyle = '#1B1411';
+        // Nose
+        g.strokeStyle = 'rgba(166, 122, 100, 0.55)'; g.lineWidth = 2.2;
+        g.beginPath(); g.moveTo(318, 148); g.lineTo(314, 166); g.quadraticCurveTo(320, 170, 326, 166); g.stroke();
+
+        // Friendly warm smile
+        g.fillStyle = '#D49A89';
         g.beginPath();
-        g.moveTo(cx - 22, 186);
-        g.quadraticCurveTo(cx - 10, 175, cx, 177);
-        g.quadraticCurveTo(cx + 10, 175, cx + 22, 186);
-        g.quadraticCurveTo(cx + 11, 181, cx, 182.5);
-        g.quadraticCurveTo(cx - 11, 181, cx - 22, 186);
-        g.closePath(); g.fill();
+        g.moveTo(303, 185); g.quadraticCurveTo(320, 193, 337, 185);
+        g.quadraticCurveTo(320, 188, 303, 185); g.closePath(); g.fill();
+        g.strokeStyle = '#9C6254'; g.lineWidth = 2.1;
+        g.beginPath(); g.moveTo(303, 185); g.quadraticCurveTo(320, 191, 337, 185); g.stroke();
 
-        // Tidy soul patch under lower lip
-        g.fillStyle = '#1B1411';
-        g.beginPath(); g.ellipse(cx, 199, 6.5, 4, 0, 0, Math.PI * 2); g.fill();
-
-        // THICK, FULL DARK EYEBROWS
-        g.fillStyle = '#191310';
-        g.beginPath(); g.moveTo(cx - 40, 132); g.quadraticCurveTo(cx - 22, 125, cx - 7, 130); g.lineTo(cx - 8, 136.5); g.quadraticCurveTo(cx - 22, 132.5, cx - 39, 137); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(cx + 40, 132); g.quadraticCurveTo(cx + 22, 125, cx + 7, 130); g.lineTo(cx + 8, 136.5); g.quadraticCurveTo(cx + 22, 132.5, cx + 39, 137); g.closePath(); g.fill();
-
-        // Warm deep brown almond eyes
-        drawEyes(cx - 22, cx + 22, 145, 11.8, 5.6, '#2A1912', false, false, false);
-
-        // Medium-broad natural nose
-        g.strokeStyle = 'rgba(105, 68, 48, 0.48)'; g.lineWidth = 1.9;
-        g.beginPath(); g.moveTo(cx - 3, 146); g.lineTo(cx - 6, 166); g.quadraticCurveTo(cx, 172, cx + 6, 166); g.stroke();
-
-        // Full natural rosy-beige lips with friendly closed-mouth smile
-        g.fillStyle = '#B98272';
-        g.beginPath();
-        g.moveTo(cx - 16, 187);
-        g.quadraticCurveTo(cx, 183, cx + 16, 187);
-        g.quadraticCurveTo(cx, 195, cx - 16, 187);
-        g.closePath(); g.fill();
-        g.strokeStyle = 'rgba(72, 42, 34, 0.58)'; g.lineWidth = 1.5;
-        g.beginPath(); g.moveTo(cx - 16, 187); g.quadraticCurveTo(cx, 190.5, cx + 16, 187); g.stroke();
-
-        // Warm rim light on right-facing edge
+        // Warm rim light on right edge
         drawRim(() => {
-          g.moveTo(cx + 4, 70); g.quadraticCurveTo(cx + 50, 76, cx + 51, 140);
+          g.moveTo(324, 81); g.quadraticCurveTo(372, 88, 370, 144);
           g.moveTo(384, 236); g.quadraticCurveTo(466, 250, 486, 312); g.lineTo(504, 628);
-          g.moveTo(436, 446); g.lineTo(440, 956);
+          g.moveTo(436, 446); g.lineTo(440, 960);
         });
       }
 
@@ -2195,7 +2076,7 @@
       canvas.width = Math.floor(window.innerWidth * dpr);
       canvas.height = Math.floor(window.innerHeight * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      // Keep active camera stop inward-centered on resize
+      // Re-calibrate current stop target on resize
       const st = getCameraStop(currentStop);
       targetCamZ = st.z;
       targetCamX = st.x;
@@ -2283,10 +2164,7 @@
 
       ctx.strokeStyle = `rgba(18, 28, 52, ${(0.95 * fade).toFixed(3)})`;
       ctx.lineWidth = Math.max(1.2, 0.09 * base.s);
-      ctx.beginPath();
-      ctx.moveTo(base.x, base.y);
-      ctx.lineTo(top.x, top.y);
-      ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(base.x, base.y); ctx.lineTo(top.x, top.y); ctx.stroke();
 
       const rGlow = Math.max(6, 0.85 * top.s);
       const grad = ctx.createRadialGradient(top.x, top.y, 1, top.x, top.y, rGlow);
@@ -2294,9 +2172,7 @@
       grad.addColorStop(0.35, `rgba(246, 210, 128, ${(0.42 * fade).toFixed(3)})`);
       grad.addColorStop(1, 'rgba(246, 210, 128, 0)');
       ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.arc(top.x, top.y, rGlow, 0, Math.PI * 2);
-      ctx.fill();
+      ctx.beginPath(); ctx.arc(top.x, top.y, rGlow, 0, Math.PI * 2); ctx.fill();
 
       const pool = projectWorld(side * 2.5, 0, lz, w, h, focal, horizonY, eyeY);
       if (pool) {
@@ -2305,9 +2181,7 @@
         pGrad.addColorStop(0, `rgba(246, 214, 138, ${(0.22 * fade).toFixed(3)})`);
         pGrad.addColorStop(1, 'rgba(246, 214, 138, 0)');
         ctx.fillStyle = pGrad;
-        ctx.beginPath();
-        ctx.ellipse(pool.x, pool.y, pr * 1.4, pr * 0.32, 0, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.beginPath(); ctx.ellipse(pool.x, pool.y, pr * 1.4, pr * 0.32, 0, 0, Math.PI * 2); ctx.fill();
       }
     }
 
@@ -2329,19 +2203,14 @@
       hGrad.addColorStop(0.55, 'rgba(217, 179, 95, 0.12)');
       hGrad.addColorStop(1, 'rgba(5, 12, 31, 0)');
       ctx.fillStyle = hGrad;
-      ctx.beginPath();
-      ctx.arc(cx, cy, haloR, 0, Math.PI * 2);
-      ctx.fill();
+      ctx.beginPath(); ctx.arc(cx, cy, haloR, 0, Math.PI * 2); ctx.fill();
 
       ctx.save();
       ctx.fillStyle = '#0D1C3E';
       ctx.strokeStyle = 'rgba(246, 218, 139, 0.72)';
       ctx.lineWidth = Math.max(1.2, 0.08 * pL.s);
       ctx.beginPath();
-      ctx.moveTo(pL.x, pL.y);
-      ctx.lineTo(pTL.x, pTL.y);
-      ctx.lineTo(pTR.x, pTR.y);
-      ctx.lineTo(pR.x, pR.y);
+      ctx.moveTo(pL.x, pL.y); ctx.lineTo(pTL.x, pTL.y); ctx.lineTo(pTR.x, pTR.y); ctx.lineTo(pR.x, pR.y);
       ctx.lineTo(pInR.x, pInR.y);
       ctx.lineTo(pInR.x, pInTop.y + (pInR.y - pInTop.y) * 0.32);
       ctx.quadraticCurveTo(cx, pInTop.y - (pInR.y - pInTop.y) * 0.12, pInL.x, pInTop.y + (pInL.y - pInTop.y) * 0.32);
@@ -2365,19 +2234,20 @@
     }
 
     function drawHumanFigure(spec, wx, wz, isActive, w, h, focal, horizonY, eyeY, now) {
-      const pair = figureSprites[spec.id];
-      if (!pair) return;
+      const set = figureSprites[spec.id];
+      if (!set) return;
       const foot = projectWorld(wx, 0, wz, w, h, focal, horizonY, eyeY);
       const head = projectWorld(wx, spec.heightM, wz, w, h, focal, horizonY, eyeY);
       if (!foot || !head || foot.rz < 0.8 || foot.rz > 62) return;
 
-      // Natural live blinking every ~4.5 seconds (staggered per colleague)
-      const blinkCycle = (now + spec.worldZ * 170) % 4500;
-      const sprite = blinkCycle < 140 ? pair.blink : pair.open;
+      // Natural asynchronous live blink (~150ms every ~4.4s)
+      const blinkCycle = (now + spec.worldZ * 137) % 4400;
+      const isBlinking = blinkCycle > 4250;
+      const sprite = isBlinking ? set.blink : set.open;
 
       const drawH = Math.abs(foot.y - head.y);
       const drawW = drawH * 0.50;
-      const fade = Math.max(0.15, Math.min(1, 1 - (foot.rz - 18) / 48));
+      const fade = Math.max(0.16, Math.min(1, 1 - (foot.rz - 18) / 48));
 
       const breathe = Math.sin(now * 0.0022 + spec.worldZ) * (drawH * 0.004);
       const sway = isActive ? Math.sin(now * 0.0016) * (drawW * 0.011) : 0;
@@ -2390,13 +2260,11 @@
       ctx.fill();
 
       if (isActive) {
-        const sGrad = ctx.createRadialGradient(foot.x, foot.y - drawH * 0.52, 8, foot.x, foot.y - drawH * 0.52, drawH * 0.55);
-        sGrad.addColorStop(0, 'rgba(246, 218, 139, 0.22)');
+        const sGrad = ctx.createRadialGradient(foot.x, foot.y - drawH * 0.54, 8, foot.x, foot.y - drawH * 0.54, drawH * 0.55);
+        sGrad.addColorStop(0, 'rgba(246, 218, 139, 0.24)');
         sGrad.addColorStop(1, 'rgba(246, 218, 139, 0)');
         ctx.fillStyle = sGrad;
-        ctx.beginPath();
-        ctx.arc(foot.x, foot.y - drawH * 0.52, drawH * 0.55, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.beginPath(); ctx.arc(foot.x, foot.y - drawH * 0.54, drawH * 0.55, 0, Math.PI * 2); ctx.fill();
       }
 
       ctx.globalAlpha = fade;
@@ -2436,7 +2304,7 @@
       const eyeY = 1.70 + bobY;
       const horizonY = h * 0.44 + lookY * 16;
 
-      // 1. Twilight Navy-to-Warm-Amber Sky
+      // 1. Twilight Sky
       const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY + 40);
       skyGrad.addColorStop(0, '#040A1A');
       skyGrad.addColorStop(0.55, '#0B1B40');
@@ -2453,7 +2321,7 @@
       ctx.fillStyle = duskGrad;
       ctx.fillRect(0, 0, w, horizonY + 60);
 
-      // 2. Damp Asphalt Avenue & Raised Stone Sidewalks
+      // 2. Ground & Sidewalks
       const gndGrad = ctx.createLinearGradient(0, horizonY, 0, h);
       gndGrad.addColorStop(0, '#0D1529');
       gndGrad.addColorStop(0.35, '#0A1224');
@@ -2490,32 +2358,38 @@
         ctx.beginPath(); ctx.moveTo(pA.x, pA.y); ctx.lineTo(pB.x, pB.y); ctx.stroke();
       }
 
-      // 3. Classic European Haussmann Facades
+      // 3. Buildings
       for (let bz = 84; bz >= Math.max(0, Math.floor(camZ / 11) * 11 - 11); bz -= 11) {
         drawBuildingFacade(-1, bz, bz + 10.6, w, h, focal, horizonY, eyeY);
         drawBuildingFacade(1, bz, bz + 10.6, w, h, focal, horizonY, eyeY);
       }
 
-      // 4. Monumental "30 JANUARY" Arch
+      // 4. 30 JANUARY Arch
       drawMonumentalArch(w, h, focal, horizonY, eyeY);
 
-      // 5. Wrought-Iron Streetlamps
+      // 5. Streetlamps
       for (let lz = 86; lz >= Math.max(4, Math.floor(camZ / 10) * 10); lz -= 10) {
         drawStreetLamp(-1, lz, w, h, focal, horizonY, eyeY);
         drawStreetLamp(1, lz, w, h, focal, horizonY, eyeY);
       }
 
-      // 6. Human Figures (Back to Front)
+      // 6. Human Figures
       const renderList = [];
       if (currentStop === 5 || targetCamZ >= 72) {
-        FIGURE_SPECS.forEach(spec => renderList.push({ spec, wx: spec.groupX, wz: GROUP_Z, active: true }));
+        FIGURE_SPECS.forEach(spec => {
+          renderList.push({ spec, wx: spec.groupX, wz: GROUP_Z, active: true });
+        });
       } else {
-        FIGURE_SPECS.forEach((spec, idx) => renderList.push({ spec, wx: spec.worldX, wz: spec.worldZ, active: currentStop === idx + 1 && !isWalking }));
+        FIGURE_SPECS.forEach((spec, idx) => {
+          renderList.push({ spec, wx: spec.worldX, wz: spec.worldZ, active: currentStop === idx + 1 && !isWalking });
+        });
       }
       renderList.sort((a, b) => b.wz - a.wz);
-      renderList.forEach(item => drawHumanFigure(item.spec, item.wx, item.wz, item.active, w, h, focal, horizonY, eyeY, now));
+      renderList.forEach(item => {
+        drawHumanFigure(item.spec, item.wx, item.wz, item.active, w, h, focal, horizonY, eyeY, now);
+      });
 
-      // 7. Floating Atmospheric Light Motes
+      // 7. Light Motes
       for (const m of motes) {
         m.y += 0.0025;
         if (m.y > 5.5) m.y = 0.4;
@@ -2523,9 +2397,7 @@
         if (!p || p.rz > 65) continue;
         const f = Math.max(0, 1 - p.rz / 65) * m.a;
         ctx.fillStyle = `rgba(246, 218, 139, ${f.toFixed(3)})`;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, Math.max(0.8, m.r * (p.s * 0.004)), 0, Math.PI * 2);
-        ctx.fill();
+        ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(0.8, m.r * (p.s * 0.004)), 0, Math.PI * 2); ctx.fill();
       }
 
       requestAnimationFrame(renderAvenueFrame);
@@ -2614,11 +2486,11 @@
       dot.classList.toggle('show', dirty);
     }
 
-    function normalizeData(data) {
-      if (data && Array.isArray(data.members)) {
-        data.members.forEach(m => { if (!Array.isArray(m.achievements)) m.achievements = []; });
+    function normalizeData(d) {
+      if (d && Array.isArray(d.members)) {
+        d.members.forEach(m => { if (!Array.isArray(m.achievements)) m.achievements = []; });
       }
-      return data;
+      return d;
     }
 
     async function loadInitialData() {
@@ -2745,11 +2617,11 @@
     function nextStop() { if (currentStop < 6) goToStop(currentStop + 1); }
     function prevStop() { if (currentStop > 0) goToStop(currentStop - 1); }
 
-    function openAchievementsEditor(ev, memberIdx) {
-      ev.stopPropagation();
+    function openAchievementsEditor(memberIdx, ev) {
+      if (ev) ev.stopPropagation();
       openDrawer(`member-${memberIdx}`);
       setTimeout(() => {
-        const el = document.getElementById('drawerAchievementsGroup');
+        const el = document.getElementById('achievementsEditorAnchor');
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }, 120);
     }
@@ -2816,26 +2688,26 @@
                 <ul class="pillar-list">${(m.canDo || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>
               </article>
 
-              <article class="pillar-box" data-pillar="achievements" onclick="togglePillarFocus('achievements')">
-                <div class="pillar-head">
-                  <h3 class="pillar-title">Accomplishments &amp; Achievements</h3>
-                  <span class="pillar-badge ${hasAch ? 'verified' : ''}">${hasAch ? 'Verified Impact' : 'To Be Filled'}</span>
-                </div>
-                ${hasAch
-                  ? `<ul class="pillar-list">${m.achievements.map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>`
-                  : `<div class="ach-empty-box">
-                       <span class="ach-empty-text">Ready for incoming team metrics &amp; milestones...</span>
-                       <button class="ach-fill-btn" onclick="openAchievementsEditor(event, ${idx})">+ Fill Data</button>
-                     </div>`
-                }
-              </article>
-
               <article class="pillar-box" data-pillar="support" onclick="togglePillarFocus('support')">
                 <div class="pillar-head">
                   <h3 class="pillar-title">Support Needed</h3>
                   <span class="pillar-badge">Next-Level Push</span>
                 </div>
                 <ul class="pillar-list">${(m.supportNeeded || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>
+              </article>
+
+              <article class="pillar-box" data-pillar="achieve" onclick="togglePillarFocus('achieve')">
+                <div class="pillar-head">
+                  <h3 class="pillar-title">Accomplishments &amp; Achievements</h3>
+                  <span class="pillar-badge ${hasAch ? 'verified' : ''}">${hasAch ? 'Verified Impact' : 'To Be Filled'}</span>
+                </div>
+                ${hasAch
+                  ? `<ul class="pillar-list">${m.achievements.map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>`
+                  : `<div class="tbf-placeholder">
+                       <span>To Be Filled — Add achievements once shared by ${escapeHTML(m.name)}</span>
+                       <button class="tbf-btn" onclick="openAchievementsEditor(${idx}, event)">+ Fill Data</button>
+                     </div>`
+                }
               </article>
             </div>
           </section>
@@ -3057,11 +2929,11 @@
             <div class="pdf-eyebrow">STOP 0${i + 1} / 04 • ${escapeHTML(m.role)}</div>
             <h2 class="pdf-h2">${escapeHTML(m.name)}</h2>
             <p style="font-style:italic; margin-bottom:8px;">${escapeHTML(m.quote)}</p>
-            <div class="pdf-grid-2">
+            <div class="pdf-grid-4">
               <div class="pdf-box"><strong>What They Do</strong><ul>${(m.doing || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
               <div class="pdf-box"><strong>What They Can Do</strong><ul>${(m.canDo || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
-              <div class="pdf-box"><strong>Accomplishments &amp; Achievements</strong>${(m.achievements && m.achievements.length) ? `<ul>${m.achievements.map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>` : '<p style="margin-top:6px; font-style:italic; color:#666;">To Be Filled</p>'}</div>
               <div class="pdf-box"><strong>Support Needed</strong><ul>${(m.supportNeeded || []).map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul></div>
+              <div class="pdf-box"><strong>Accomplishments &amp; Achievements</strong>${(m.achievements || []).length ? `<ul>${m.achievements.map(x => `<li>${escapeHTML(x)}</li>`).join('')}</ul>` : `<p style="margin-top:6px; color:#666; font-style:italic;">To Be Filled</p>`}</div>
             </div>
           </div>
         `).join('')}
@@ -3069,7 +2941,7 @@
           <div class="pdf-eyebrow">TARGET CHARTER • ${escapeHTML(dl.displayDate)}</div>
           <h2 class="pdf-h2">${escapeHTML(dl.headlinePrefix)} ${escapeHTML(dl.displayDate)}</h2>
           <p style="font-size:10pt; margin-bottom:10px;">${escapeHTML(dl.commitmentStatement)}</p>
-          <div class="pdf-grid-2">
+          <div class="pdf-grid-4">
             ${appData.members.map(m => `
               <div class="pdf-box">
                 <strong>${escapeHTML(m.name)}</strong>
@@ -3181,27 +3053,27 @@
           <div class="field-group"><label class="field-label">Quote</label><textarea class="field-textarea" oninput="appData.members[${idx}].quote=this.value; saveLocalDraft(); renderStopUI();">${escapeHTML(m.quote)}</textarea></div>
           ${renderBulletEditor(idx, 'doing', 'What They Do', m.doing, false)}
           ${renderBulletEditor(idx, 'canDo', 'What They Can Do', m.canDo, false)}
-          <div id="drawerAchievementsGroup">
+          ${renderBulletEditor(idx, 'supportNeeded', 'Support Needed', m.supportNeeded, false)}
+          <div id="achievementsEditorAnchor">
             ${renderBulletEditor(idx, 'achievements', 'Accomplishments & Achievements', m.achievements || [], true)}
           </div>
-          ${renderBulletEditor(idx, 'supportNeeded', 'Support Needed', m.supportNeeded, false)}
         `;
       }
     }
 
     function renderBulletEditor(mIdx, key, label, list, allowEmpty) {
-      const items = list || [];
+      const addLabel = key === 'achievements' ? '+ Add Achievement' : '+ Add Item';
       return `
         <div class="field-group">
           <label class="field-label">${escapeHTML(label)}</label>
-          ${items.length === 0 ? `<div style="font-size:11.5px; font-style:italic; color:var(--text-muted);">Empty — displays as "To Be Filled" until you add an item.</div>` : ''}
-          ${items.map((txt, bIdx) => `
+          ${(list || []).length === 0 ? `<div style="font-size:11.5px; color:var(--text-muted); font-style:italic;">Currently empty — shows as "To Be Filled" on the card.</div>` : ''}
+          ${(list || []).map((txt, bIdx) => `
             <div class="bullet-row">
               <input class="field-input" value="${escapeHTML(txt)}" oninput="appData.members[${mIdx}]['${key}'][${bIdx}]=this.value; saveLocalDraft(); renderStopUI();" />
-              <button class="icon-small-btn" onclick="if(${allowEmpty ? 'true' : `appData.members[${mIdx}]['${key}'].length>1`}){appData.members[${mIdx}]['${key}'].splice(${bIdx},1); saveLocalDraft(); renderDrawer(); renderStopUI();}">✕</button>
+              <button class="icon-small-btn" onclick="if(${allowEmpty} || appData.members[${mIdx}]['${key}'].length>1){appData.members[${mIdx}]['${key}'].splice(${bIdx},1); saveLocalDraft(); renderDrawer(); renderStopUI();}">✕</button>
             </div>
           `).join('')}
-          <button class="add-bullet-btn" onclick="if(!appData.members[${mIdx}]['${key}']) appData.members[${mIdx}]['${key}']=[]; appData.members[${mIdx}]['${key}'].push('${allowEmpty ? 'Add verified achievement or metric...' : 'New item...'}'); saveLocalDraft(); renderDrawer(); renderStopUI();">+ Add Item</button>
+          <button class="add-bullet-btn" onclick="if(!Array.isArray(appData.members[${mIdx}]['${key}'])) appData.members[${mIdx}]['${key}']=[]; appData.members[${mIdx}]['${key}'].push(''); saveLocalDraft(); renderDrawer(); renderStopUI();">${addLabel}</button>
         </div>
       `;
     }
